@@ -166,8 +166,10 @@ namespace ArcGIS.Core.Geometry
 
                 var clipGeometry = GeometryEngine.Instance.Union(spatialFilters.Select(e => e.FilterGeometry));
 
+                //if (tablename.Contains("point")) System.Diagnostics.Debugger.Break();
+
                 var clip = (ArcGIS.Core.Geometry.Geometry g) => {
-                    if (g is ArcGIS.Core.Geometry.Polyline polyline) return polyline;
+                    //if (g is ArcGIS.Core.Geometry.Polyline polyline) return polyline;
 
                     if (GeometryEngine.Instance.Disjoint(g, clipGeometry)) return g;
 
@@ -181,30 +183,42 @@ namespace ArcGIS.Core.Geometry
                     //var jsonclipGeometry = clipGeometry.ToJson();
                     //var jsondifference = intersection.ToJson();
 
-                    if (intersection is ArcGIS.Core.Geometry.Polygon polygon) {
-                        if (polygon.ExteriorRingCount > 1) {
-                            ArcGIS.Core.Geometry.Polygon[] polygons = [];
-                            ReadOnlySegmentCollection[] segments = [polygon.Parts[0]];
-                            for (int i = 1; i < polygon.PartCount; i++) {
-                                var p = PolygonBuilderEx.CreatePolygon(polygon.Parts[i]);
-                                if (p.Area < 0)
-                                    segments = [.. segments, polygon.Parts[i]];
-                                else {
+                    if(g is MapPoint) {
+                        if (intersection is ArcGIS.Core.Geometry.MapPoint mappoint)
+                            return mappoint;
+                    }
+                    else if(g is Polyline) {
+                        if(intersection is ArcGIS.Core.Geometry.Polyline polyline)
+                            return polyline;
+                        if (intersection is ArcGIS.Core.Geometry.Multipart)
+                            System.Diagnostics.Debugger.Break();
+                    }else if(g is ArcGIS.Core.Geometry.Polygon) {
+                        if (intersection is ArcGIS.Core.Geometry.Polygon polygon) {
+                            if (polygon.ExteriorRingCount > 1) {
+                                ArcGIS.Core.Geometry.Polygon[] polygons = [];
+                                ReadOnlySegmentCollection[] segments = [polygon.Parts[0]];
+                                for (int i = 1; i < polygon.PartCount; i++) {
+                                    var p = PolygonBuilderEx.CreatePolygon(polygon.Parts[i]);
+                                    if (p.Area < 0)
+                                        segments = [.. segments, polygon.Parts[i]];
+                                    else {
+                                        var _ = PolygonBuilderEx.CreatePolygon(segments);
+                                        polygons = [.. polygons, _];
+                                        segments = [polygon.Parts[i]];
+                                    }
+                                }
+                                if (segments.Any()) {
                                     var _ = PolygonBuilderEx.CreatePolygon(segments);
                                     polygons = [.. polygons, _];
-                                    segments = [polygon.Parts[i]];
                                 }
+                                return g = PolygonBuilderEx.CreatePolygon(polygons);
                             }
-                            if (segments.Any()) {
-                                var _ = PolygonBuilderEx.CreatePolygon(segments);
-                                polygons = [.. polygons, _];
+                            else {
+                                return polygon;
                             }
-                            return g = PolygonBuilderEx.CreatePolygon(polygons);
                         }
-                        else {
-                            return polygon;
-                        }
-                    }
+
+                    }                    
 
                     //System.Diagnostics.Debugger.Break();
 
