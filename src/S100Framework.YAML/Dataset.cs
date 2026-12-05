@@ -24,6 +24,8 @@ namespace S100FC.YAML
 
         public string? UpdateApplicationDate { get; set; } = $"{DateTime.Now:yyyyMMdd}";
 
+        public string? ReferenceDate { get; set; } = $"{DateTime.Now:yyyyMMdd}";
+
         [YamlMember(Alias = "encver", ApplyNamingConventions = false)]
         public string ENCVer { get; set; } = "INT.IHO.S-101.2.0";
 
