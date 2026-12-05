@@ -555,6 +555,8 @@ namespace ArcGIS.Core.Geometry
 
                         var shape = (Polyline)f.shape;
 
+                        
+
                         //shape = (Polyline)clipGeometry(shape);
                         //if (shape.IsEmpty) continue;
 
