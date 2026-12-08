@@ -4,6 +4,7 @@ using ArcGIS.Core.Data;
 using ArcGIS.Core.Internal.CIM;
 using Microsoft.Extensions.Logging;
 using NetTopologySuite.Geometries;
+using NetTopologySuite.IO;
 using NetTopologySuite.Noding;
 using NetTopologySuite.Noding.Snapround;
 using NetTopologySuite.Operation.Buffer.Validate;
@@ -15,6 +16,67 @@ using S100FC.Topology;
 using SpatialProcessing;
 using System.Data;
 using System.Globalization;
+
+namespace ArcGIS.Core.Geometry
+{
+    public static class PolylineExtensions
+    {
+        /// <summary>
+        /// Converts the XY vertices of an empty or single-part, straight-segment polyline using WKT.
+        /// </summary>
+        public static LineString ToNetTopologySuite(this Polyline polyline) {
+            ArgumentNullException.ThrowIfNull(polyline);
+
+            if (!polyline.IsEmpty && polyline.PartCount != 1) {
+                throw new ArgumentException(
+                    "A multipart polyline requires a MultiLineString.",
+                    nameof(polyline));
+            }
+
+            if (polyline.HasCurves) {
+                throw new ArgumentException(
+                    "Densify curved segments before converting to a LineString.",
+                    nameof(polyline));
+            }
+
+            const WktExportFlags flags = WktExportFlags.WktExportLineString
+                | WktExportFlags.WktExportStripZs
+                | WktExportFlags.WktExportStripMs;
+
+            // ArcGIS WKT export requires a non-empty geometry.
+            var wkt = polyline.IsEmpty
+                ? "LINESTRING EMPTY"
+                : GeometryEngine.Instance.ExportToWKT(flags, polyline);
+
+            var reader = new WKTReader { IsOldNtsCoordinateSyntaxAllowed = false };
+            if (reader.Read(wkt) is not LineString lineString)
+                throw new InvalidOperationException("The exported WKT did not contain a LineString.");
+
+            // Geometry WKT does not carry the source spatial reference.
+            lineString.SRID = polyline.SpatialReference?.Wkid ?? 0;
+            return lineString;
+        }
+
+        /// <summary>
+        /// Copies the XY vertices into an ArcGIS Pro polyline in the supplied spatial reference.
+        /// </summary>
+        public static Polyline ToEsriGeometry(this LineString lineString, SpatialReference? spatialReference) {
+            ArgumentNullException.ThrowIfNull(lineString);
+
+            if (lineString.IsEmpty)
+                return new PolylineBuilderEx(spatialReference).ToGeometry();
+
+            var coordinates = new Coordinate2D[lineString.NumPoints];
+
+            for (int i = 0; i < coordinates.Length; i++) {
+                var point = lineString.GetCoordinateN(i);
+                coordinates[i] = new Coordinate2D(point.X, point.Y);
+            }
+
+            return PolylineBuilderEx.CreatePolyline(coordinates, spatialReference);
+        }
+    }
+}
 
 namespace ArcGIS.Core.Geometry
 {
@@ -555,7 +617,7 @@ namespace ArcGIS.Core.Geometry
 
                         var shape = (Polyline)f.shape;
 
-                        
+                        if (f.UID.Equals("{8C80F560-3AA2-4E4F-9805-5A70EEF6CD76}", StringComparison.CurrentCultureIgnoreCase)) System.Diagnostics.Debugger.Break();
 
                         //shape = (Polyline)clipGeometry(shape);
                         //if (shape.IsEmpty) continue;
@@ -564,32 +626,39 @@ namespace ArcGIS.Core.Geometry
                         if (string.IsNullOrEmpty(name))
                             name = string.Empty;
 
-                        LineString[] parts = [];
-                        foreach (var part in shape.Parts) {
-                            var p = PolylineBuilderEx.CreatePolyline(part);
+                        var coordinates = shape.Points.Select(segment => new NetTopologySuite.Geometries.Coordinate(segment.X, segment.Y)).ToArray();
 
-                            var coordinates = p.Points.Select(segment => new NetTopologySuite.Geometries.Coordinate(segment.X, segment.Y)).ToArray();
+                        var linestring = factory.CreateLineString([.. coordinates]);
+                        linestring = (LineString)matrix.Reducer.Reduce(linestring);
+                        linestring = (LineString)TopologyPreservingSimplifier.Simplify(linestring, 0.0);
+                        curves.Add(new S100FC.Topology.Polyline(f.objectid, name, f.code, linestring, name));
 
-                            var linestring = factory.CreateLineString([.. coordinates]);
-                            linestring = (LineString)matrix.Reducer.Reduce(linestring);
-                            linestring = (LineString)TopologyPreservingSimplifier.Simplify(linestring, 0.0);
+                        ////LineString[] parts = [];
+                        ////foreach (var part in shape.Parts) {
+                        ////    var p = PolylineBuilderEx.CreatePolyline(part);
 
-                            if (!linestring.IsSelfIntersections())
-                                parts = [.. parts, linestring];
-                            else {
-                                foreach (var l in SplitAtSelfIntersections(linestring))
-                                    parts = [.. parts, l];
-                            }
-                        }
-                        if (parts.Length == 1) {
-                            curves.Add(new S100FC.Topology.Polyline(f.objectid, name, f.code, parts[0], name));
-                        }
-                        else {
-                            for (int i = 0; i < parts.Length; i++) {
-                                curves.Add(new S100FC.Topology.Polyline(f.objectid, $"{name}:{i}", f.code, parts[i], name));
-                                mapper.Add($"{name}:{i}", name);
-                            }
-                        }
+                        ////    var coordinates = p.Points.Select(segment => new NetTopologySuite.Geometries.Coordinate(segment.X, segment.Y)).ToArray();
+
+                        ////    var linestring = factory.CreateLineString([.. coordinates]);
+                        ////    linestring = (LineString)matrix.Reducer.Reduce(linestring);
+                        ////    linestring = (LineString)TopologyPreservingSimplifier.Simplify(linestring, 0.0);
+
+                        ////    if (!linestring.IsSelfIntersections())
+                        ////        parts = [.. parts, linestring];
+                        ////    else {
+                        ////        foreach (var l in SplitAtSelfIntersections(linestring))
+                        ////            parts = [.. parts, l];
+                        ////    }
+                        ////}
+                        ////if (parts.Length == 1) {
+                        ////    curves.Add(new S100FC.Topology.Polyline(f.objectid, name, f.code, parts[0], name));
+                        ////}
+                        ////else {
+                        ////    for (int i = 0; i < parts.Length; i++) {
+                        ////        curves.Add(new S100FC.Topology.Polyline(f.objectid, $"{name}:{i}", f.code, parts[i], name));
+                        ////        mapper.Add($"{name}:{i}", name);
+                        ////    }
+                        ////}
                     }
                 }
 #if Singletons
