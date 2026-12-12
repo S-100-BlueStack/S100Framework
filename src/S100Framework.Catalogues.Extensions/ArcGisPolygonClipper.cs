@@ -86,9 +86,20 @@ public static class ArcGisPolygonClipper
         return (TGeometry)result;
     }
 
-    private static EsriGeometry ClipMultipart(
-        EsriMultipart source, NtsGeometry mask, IndexedPointInAreaLocator maskLocator,
-        SpatialReference spatialReference, IGeometryEngine engine, WKBReader reader) {
+    /// <summary>
+    /// Clips a polygon and returns one ArcGIS polygon per exterior ring, including its holes.
+    /// An empty clip returns an empty list.
+    /// </summary>
+    public static IReadOnlyList<EsriPolygon> ClipPolygonParts(EsriPolygon source, EsriPolygon clipGeometry) {
+        var clipped = Clip(source, clipGeometry);
+        if (clipped.IsEmpty)
+            return Array.Empty<EsriPolygon>();
+
+        // Splitting by component keeps holes with their shells.
+        return GeometryEngine.Instance.MultipartToSinglePart(clipped).Cast<EsriPolygon>().ToArray();
+    }
+
+    private static EsriGeometry ClipMultipart(EsriMultipart source, NtsGeometry mask, IndexedPointInAreaLocator maskLocator, SpatialReference spatialReference, IGeometryEngine engine, WKBReader reader) {
         var ntsSource = ReadMultipart(engine, reader, source, nameof(source));
 
         // Returning the original also preserves ring and path structure on no-op clips.
@@ -133,8 +144,7 @@ public static class ArcGisPolygonClipper
         return result;
     }
 
-    private static EsriMultipoint ClipMultipoint(
-        EsriMultipoint source, IndexedPointInAreaLocator maskLocator, SpatialReference spatialReference) {
+    private static EsriMultipoint ClipMultipoint(EsriMultipoint source, IndexedPointInAreaLocator maskLocator, SpatialReference spatialReference) {
         // Filtering the original points preserves point order and duplicate coordinates.
         var kept = source.Points.Where(point => IsCovered(maskLocator, point)).ToArray();
 
@@ -181,8 +191,7 @@ public static class ArcGisPolygonClipper
         }
     }
 
-    private static NtsGeometry ReadMultipart(
-        IGeometryEngine engine, WKBReader reader, EsriMultipart source, string parameterName) {
+    private static NtsGeometry ReadMultipart(IGeometryEngine engine, WKBReader reader, EsriMultipart source, string parameterName) {
         // The mask defines an XY footprint, so its Z/M values do not take part in clipping.
         const WkbExportFlags exportFlags = WkbExportFlags.WkbExportStripZs |
                                           WkbExportFlags.WkbExportStripMs;
