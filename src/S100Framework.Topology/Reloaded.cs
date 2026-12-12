@@ -10,6 +10,7 @@ namespace S100FC.Topology
     using NetTopologySuite.Precision;
     using S100Framework.Topology;
     using S100Framework.Topology.Internal;
+    using System.Collections.Concurrent;
     using System.Security.Cryptography;
 
     public interface IMatrixReloaded : IMatrix
@@ -49,12 +50,12 @@ namespace S100FC.Topology
 
         private readonly TopologyBuilder _topologyBuilder;
 
-        private readonly Dictionary<string, PolygonSource> _featureMapperPolygons = [];
+        private readonly HashSet<(string uid, Guid localId, PolygonSource source)> _featureMapperPolygons = [];
         private readonly Dictionary<string, int> _featureMapperLineStrings = [];
 
         private readonly Dictionary<string, int> _featureMapperPoints = [];
 
-        private readonly Dictionary<string, string> _mapping = [];
+        private readonly ConcurrentBag<(string name, string id)> _mapping = new ConcurrentBag<(string, string)>();
 
         private S100FC.Topology.Polygon[] _collapse = [];
 
@@ -322,8 +323,8 @@ namespace S100FC.Topology
 
                     sourceId2FeatureRef.Add(sourceId, compositeCurveId);
                     if (this._featureMapperLineStrings.ContainsValue(sourceId)) {
-                        var id = featureRefs[compositeCurveId].Reverse ? $"RC{featureRefs[compositeCurveId].Id}" : $"C{featureRefs[compositeCurveId].Id}";
-                        this._mapping.Add(this._featureMapperLineStrings.Single(e => e.Value == sourceId).Key, id);
+                        var id = featureRefs[compositeCurveId].Reverse ? $"RC{featureRefs[compositeCurveId].Id}" : $"C{featureRefs[compositeCurveId].Id}";                        
+                        this._mapping.Add((this._featureMapperLineStrings.Single(e => e.Value == sourceId).Key, id));
                     }
                 }
                 else {
@@ -371,7 +372,7 @@ namespace S100FC.Topology
                     sourceId2FeatureRef.Add(sourceId, hashGeometry);
                     if (this._featureMapperLineStrings.ContainsValue(sourceId)) {
                         var id = featureRefs[hashGeometry].Reverse ? $"RC{featureRefs[hashGeometry].Id}" : $"C{featureRefs[hashGeometry].Id}";
-                        this._mapping.Add(this._featureMapperLineStrings.Single(e => e.Value == sourceId).Key, id);
+                        this._mapping.Add((this._featureMapperLineStrings.Single(e => e.Value == sourceId).Key, id));
                     }
                 }
             }
@@ -432,19 +433,20 @@ namespace S100FC.Topology
             this._curves = this._curves.Where(e => idSet.Contains(e.Key)).ToDictionary(e => e.Key, e => e.Value);
 
             foreach (var polygon in this._featureMapperPolygons) {
-                var uid = polygon.Key;
+                var uid = polygon.uid;
 
-                FeatureRef exteriorRing = featureRefs[sourceId2FeatureRef[polygon.Value.ExteriorRing]];
+                FeatureRef exteriorRing = featureRefs[sourceId2FeatureRef[polygon.source.ExteriorRing]];
                 FeatureRef[] interior = [];
-                if (polygon.Value.InteriorRing != default) {
-                    for (int i = 0; i < polygon.Value.InteriorRing.Length; i++) {
-                        var featureRef = featureRefs[sourceId2FeatureRef[polygon.Value.InteriorRing[i]]];
+                if (polygon.source.InteriorRing != default) {
+                    for (int i = 0; i < polygon.source.InteriorRing.Length; i++) {
+                        var featureRef = featureRefs[sourceId2FeatureRef[polygon.source.InteriorRing[i]]];
                         interior = [.. interior, featureRef];
                     }
                 }
 
                 var surface = new SurfaceFeature {
-                    Id = Guid.Parse(uid!).ToStableUInt64(),
+                    //Id = Guid.Parse(uid!).ToStableUInt64(),
+                    Id = polygon.localId.ToStableUInt64(),
                     Exterior = exteriorRing,
                     Interior = interior,
                     Ref = uid,
@@ -453,7 +455,7 @@ namespace S100FC.Topology
                 if (!this._surfaces.ContainsKey(surface.Id))
                     this._surfaces.Add(surface.Id, surface);
 
-                this._mapping.Add(uid, $"S{surface.Id}");
+                this._mapping.Add((uid, $"S{surface.Id}"));
             }
 
             foreach(var point in this._featureMapperPoints) {
@@ -470,7 +472,7 @@ namespace S100FC.Topology
                     this._points.Add(hashGeometry, p);
                 }
 
-                this._mapping.Add(point.Key, $"P{hashGeometry}");
+                this._mapping.Add((point.Key, $"P{hashGeometry}"));
             }
 
             //this._interceptor?.Invoke(6000, [.. this._curves.Select(e => (e.Value.LineString, $"{e.Value.Id}"))],false);
@@ -492,7 +494,7 @@ namespace S100FC.Topology
 
         IEnumerable<SurfaceFeature> IMatrix.Surfaces => this._surfaces.Values;
 
-        IDictionary<string, string> IMatrix.MappingFOID => this._mapping;
+        IDictionary<string, string[]> IMatrix.MappingFOID => this._mapping.GroupBy(e => e.name).ToDictionary(e => e.Key, e => e.Select(f => f.id).ToArray());
 
         public ICollection<string> Collapse => [.. this._collapse.Select(e => e.UID)];
 
@@ -531,7 +533,7 @@ namespace S100FC.Topology
                     continue;
                 }
 
-                //if (surface.ObjectId == 43) System.Diagnostics.Debugger.Break();
+                if (surface.ObjectId == 2117) System.Diagnostics.Debugger.Break();
 
                 var idExteriorRing = this._mixedTopologyNetwork.AddLineString(surface.ExteriorRing);
 
@@ -583,7 +585,7 @@ namespace S100FC.Topology
                 }
 
                 var p = new PolygonSource(idExteriorRing, idInteriorRings);
-                this._featureMapperPolygons.Add(surface.Name, p);
+                this._featureMapperPolygons.Add((surface.UID, Guid.NewGuid(), p));
             }
 
             foreach (var curve in curves) {

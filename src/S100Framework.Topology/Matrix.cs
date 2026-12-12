@@ -37,7 +37,8 @@ namespace S100FC.Topology
 
         private readonly ConcurrentBag<(string Name, LineString LineString, IEnumerable<LineString> LineStrings)> _bagPolylines = [];
 
-        private readonly ConcurrentDictionary<string, string> _mapping = new ConcurrentDictionary<string, string>();
+        //private readonly ConcurrentDictionary<string, string> _mapping = new ConcurrentDictionary<string, string>();
+        private readonly ConcurrentBag<(string name, string id)> _mapping = new ConcurrentBag<(string, string)>();
 
         private readonly ConcurrentBag<SurfaceFeature> _bagSurfaces = [];
 
@@ -767,7 +768,8 @@ namespace S100FC.Topology
                     //}
                 }
                 this._bagSurfaces.Add(surface);
-                this._mapping.GetOrAdd(polygon.Name, $"S{surface.Id}");
+                ////this._mapping.GetOrAdd(polygon.Name, $"S{surface.Id}");
+                this._mapping.Add((polygon.Name, $"S{surface.Id}"));
 
                 //if (polygon.Name.Equals("F10400000382")) {
                 //    //this._interceptor?.Invoke(1000, [.. polygon.ExteriorRing.Select(e => (e, "F10400000382"))]);
@@ -814,7 +816,8 @@ namespace S100FC.Topology
 
                 var curveId = action(polyline.LineStrings, LinearRingOrientation.DontCare, true, () => text, false);
 
-                this._mapping.GetOrAdd(polyline.Name, $"C{curveId.featureRef.Id}");
+                ////this._mapping.GetOrAdd(polyline.Name, $"C{curveId.featureRef.Id}");
+                this._mapping.Add((polyline.Name, $"C{curveId.featureRef.Id}"));
             });
 
             return this;
@@ -926,7 +929,7 @@ namespace S100FC.Topology
 
         IEnumerable<SurfaceFeature> IMatrix.Surfaces => this._bagSurfaces;
 
-        IDictionary<string, string> IMatrix.MappingFOID => this._mapping;
+        IDictionary<string, string[]> IMatrix.MappingFOID => this._mapping.GroupBy(e => e.name).ToDictionary(e => e.Key, e => e.Select(f => f.id).ToArray());
 
         public ICollection<string> Collapse => [];
 

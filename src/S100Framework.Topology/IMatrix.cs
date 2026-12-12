@@ -27,7 +27,7 @@ namespace S100FC.Topology
 
         IEnumerable<SurfaceFeature> Surfaces { get; }
 
-        IDictionary<string, string> MappingFOID { get; }
+        IDictionary<string, string[]> MappingFOID { get; }
 
         ICollection<string> Collapse { get; }
 
