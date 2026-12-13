@@ -266,13 +266,13 @@ namespace ArcGIS.Core.Geometry
 
                                 hits.Add(objectid);
                                 if (shape is Polygon polygon) {
-                                    ////if (polygon.ExteriorRingCount > 1) {
-                                    ////    var parts = GeometryEngine.Instance.MultipartToSinglePart(polygon).Cast<ArcGIS.Core.Geometry.Polygon>();
-                                    ////    foreach (var p in parts) {
-                                    ////        yield return (objectid, _.UID(), code, p);
-                                    ////    }
-                                    ////}
-                                    ////else
+                                    if (polygon.ExteriorRingCount > 1) {
+                                        var parts = GeometryEngine.Instance.MultipartToSinglePart(polygon).Cast<ArcGIS.Core.Geometry.Polygon>();
+                                        foreach (var p in parts) {
+                                            yield return (objectid, _.UID(), code, p);
+                                        }
+                                    }
+                                    else
                                         yield return (objectid, _.UID(), code, shape);
                                 }
                                 else
