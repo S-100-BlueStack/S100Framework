@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using NetTopologySuite.Index.Strtree;
 using NetTopologySuite.IO;
+using NetTopologySuite.Operation.Linemerge;
 using NetTopologySuite.Operation.Union;
 
 using NtsGeometry = NetTopologySuite.Geometries.Geometry;
@@ -116,19 +117,34 @@ namespace ArcGIS.Core.Geometry
                     keys = group.Select(getKey).ToArray();
                 }
 
-                if (group.Count == 1) {
-                    yield return (getGeometry(start), keys);
+                TGeometry firstGeometry = getGeometry(start);
+                if (group.Count == 1 && (firstGeometry is not Polyline polyline || polyline.PartCount == 1)) {
+                    yield return (firstGeometry, keys);
                     continue;
                 }
 
                 NtsGeometry merged = UnaryUnionOp.Union(group.Select(i => geometries[i]));
-                var mergedGeometry = (TGeometry)engine.ImportFromWKB(
-                    WkbImportFlags.WkbImportDefaults,
-                    writer.Write(merged),
-                    spatialReference);
+                if (firstGeometry is not Polyline) {
+                    yield return (ImportGeometry(merged), keys);
+                    continue;
+                }
 
-                yield return (mergedGeometry, keys);
+                // Merge through degree-two nodes and keep each branch as a continuous path.
+                var lineMerger = new LineMerger();
+                lineMerger.Add(merged);
+                var paths = lineMerger.GetMergedLineStrings();
+
+                foreach (NtsGeometry path in paths) {
+                    // Each path belongs to the same connected input group.
+                    string[] pathKeys = paths.Count > 1 && keys.Length > 0 ? (string[])keys.Clone() : keys;
+                    yield return (ImportGeometry(path), pathKeys);
+                }
             }
+
+            TGeometry ImportGeometry(NtsGeometry geometry) => (TGeometry)engine.ImportFromWKB(
+                WkbImportFlags.WkbImportDefaults,
+                writer.Write(geometry),
+                spatialReference);
 
             string DescribeInput(int index) => getKey is null
                 ? $"{typeof(TGeometry).Name} {index}"
