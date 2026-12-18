@@ -12,7 +12,7 @@
 		<RepositoryUrl>https://github.com/S-100-BlueStack/S100Framework</RepositoryUrl>
 		<AssemblyVersion>3.8.4371.0</AssemblyVersion>
 		<Version>3.8.4371</Version>
-		<PackageVersion>3.8.4371.50</PackageVersion>
+		<PackageVersion>3.8.4371.51</PackageVersion>
 		<Configurations>Debug</Configurations>		
 	</PropertyGroup>
 
