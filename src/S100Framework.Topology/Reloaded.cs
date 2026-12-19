@@ -533,7 +533,7 @@ namespace S100FC.Topology
                     continue;
                 }
 
-                if (surface.ObjectId == 2117) System.Diagnostics.Debugger.Break();
+                //if (surface.ObjectId == 2117) System.Diagnostics.Debugger.Break();
 
                 var idExteriorRing = this._mixedTopologyNetwork.AddLineString(surface.ExteriorRing);
 
