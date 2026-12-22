@@ -1,11 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
+﻿using NetTopologySuite.Geometries;
 using NetTopologySuite.Index.Strtree;
 using NetTopologySuite.IO;
 using NetTopologySuite.Operation.Linemerge;
 using NetTopologySuite.Operation.Union;
-
+using System;
+using System.Collections.Generic;
+using System.Linq;
 using NtsCoordinate = NetTopologySuite.Geometries.Coordinate;
 using NtsEnvelope = NetTopologySuite.Geometries.Envelope;
 using NtsGeometry = NetTopologySuite.Geometries.Geometry;
@@ -14,6 +14,25 @@ namespace ArcGIS.Core.Geometry
 {
     public static class GeometryUnion
     {
+        public static NetTopologySuite.Geometries.MultiPolygon UnionPolygon(IReadOnlyList<NetTopologySuite.Geometries.Polygon> polygons) {
+            ArgumentNullException.ThrowIfNull(polygons);
+
+            if (polygons.Count == 0)
+                return GeometryFactory.Default.CreateMultiPolygon();
+
+            GeometryFactory factory = polygons[0].Factory;
+            var union = UnaryUnionOp.Union(polygons, factory);
+
+            if (union.IsEmpty)
+                return factory.CreateMultiPolygon();
+
+            return union switch {
+                NetTopologySuite.Geometries.MultiPolygon multiPolygon => multiPolygon,
+                NetTopologySuite.Geometries.Polygon polygon => factory.CreateMultiPolygon(new[] { polygon }),
+                _ => throw new InvalidOperationException($"Unexpected union result: {union.GeometryType}.")
+            };
+        }
+
         public static List<Polygon> UnionConnectedPolygons(IReadOnlyList<Polygon> polygons) {
             ArgumentNullException.ThrowIfNull(polygons);
 
