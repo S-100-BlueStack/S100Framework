@@ -196,5 +196,7 @@ namespace ArcGIS.Core.Data
         public static string UID(this Feature feature) => $"{feature.GetGlobalID():B}";
 
         public static string UID(this Row row) => $"{row.GetGlobalID():B}";
+
+        public static Geodatabase? GetGeodatabase(this FeatureClass featureClass) => featureClass.GetDatastore() as Geodatabase;
     }
 }
