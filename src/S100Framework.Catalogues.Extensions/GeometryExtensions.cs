@@ -1,21 +1,8 @@
-﻿//#define SKIN_OF_THE_EARTH_ONLY
-
-using ArcGIS.Core.Data;
-using ArcGIS.Core.Internal.CIM;
-using Microsoft.Extensions.Logging;
+﻿using NetTopologySuite.Algorithm;
 using NetTopologySuite.Geometries;
 using NetTopologySuite.IO;
 using NetTopologySuite.Noding;
-using NetTopologySuite.Noding.Snapround;
-using NetTopologySuite.Operation.Buffer.Validate;
-using NetTopologySuite.Operation.Linemerge;
 using NetTopologySuite.Operation.Valid;
-using NetTopologySuite.Simplify;
-using S100FC.S101.FeatureTypes;
-using S100FC.Topology;
-using SpatialProcessing;
-using System.Data;
-using System.Globalization;
 
 namespace ArcGIS.Core.Geometry
 {
@@ -74,6 +61,46 @@ namespace ArcGIS.Core.Geometry
             }
 
             return PolylineBuilderEx.CreatePolyline(coordinates, spatialReference);
+        }
+
+        public static List<LineString> SplitAtIntersections(IReadOnlyList<LineString> lines) {
+            ArgumentNullException.ThrowIfNull(lines);
+
+            var pieces = new List<LineString>();
+            foreach (LineString line in lines)
+                pieces.AddRange(SplitAtSelfIntersections(line));
+
+            return pieces;
+        }
+
+        public static List<LineString> SplitAtSelfIntersections(this LineString line) {
+            ArgumentNullException.ThrowIfNull(line);
+
+            if (line.IsEmpty)
+                return [];
+
+            if (!line.IsValid)
+                throw new ArgumentException("Expected a valid LineString with at least two distinct XY points.", nameof(line));
+
+            if (line.IsSimple)
+                return [line];
+
+            // Node one input at a time to preserve its traversal, including retraced edges.
+            var noder = new MCIndexNoder(new IntersectionAdder(new RobustLineIntersector()));
+            Coordinate[] coordinates = CoordinateArrays.RemoveRepeatedPoints(line.Coordinates);
+            var segment = new NodedSegmentString(coordinates, line);
+            noder.ComputeNodes(new ISegmentString[] { segment });
+
+            var pieces = new List<LineString>();
+            foreach (ISegmentString part in noder.GetNodedSubstrings()) {
+                LineString piece = line.Factory.CreateLineString(part.Coordinates);
+                if (!piece.IsValid || !piece.IsSimple)
+                    throw new InvalidOperationException("Self-noding produced an invalid or non-simple LineString.");
+
+                pieces.Add(piece);
+            }
+
+            return pieces;
         }
     }
 
@@ -135,10 +162,10 @@ namespace ArcGIS.Core.Geometry
             MapPoint? ErrorLocation,
             IReadOnlyList<MapPoint> BoundaryIntersectionLocations)
         {
-            public bool IsValid => ErrorType is null;
+            public bool IsValid => this.ErrorType is null;
 
             public bool ReportsSelfIntersection =>
-                ErrorType is TopologyValidationErrors.SelfIntersection
+                this.ErrorType is TopologyValidationErrors.SelfIntersection
                     or TopologyValidationErrors.RingSelfIntersection;
         }
 
@@ -185,6 +212,86 @@ namespace ArcGIS.Core.Geometry
             }
 
             return new ValidationResult(error.ErrorType, error.Message, errorLocation, boundaryLocations);
+        }
+
+        public static NetTopologySuite.Geometries.Polygon ToNetTopologySuite(this Polygon polygon) {
+            ArgumentNullException.ThrowIfNull(polygon);
+
+            if (polygon.HasCurves) {
+                throw new NotSupportedException(
+                    "ArcGIS polygons with curved segments cannot be converted through WKT.");
+            }
+
+            // ArcGIS WKT export requires a non-empty geometry.
+            string wkt = polygon.IsEmpty
+                ? "POLYGON EMPTY"
+                : GeometryEngine.Instance.ExportToWKT(WktExportFlags.WktExportDefaults, polygon);
+
+            var geometry = new WKTReader().Read(wkt);
+            var result = geometry switch {
+                NetTopologySuite.Geometries.Polygon singlePolygon => singlePolygon,
+                NetTopologySuite.Geometries.MultiPolygon multiPolygon when multiPolygon.NumGeometries == 1 =>
+                    (NetTopologySuite.Geometries.Polygon)multiPolygon.GetGeometryN(0),
+                NetTopologySuite.Geometries.MultiPolygon => throw new ArgumentException(
+                    "The polygon has multiple exterior rings and requires an NTS MultiPolygon.", nameof(polygon)),
+                _ => throw new InvalidOperationException($"Unexpected WKT geometry type: {geometry.GeometryType}.")
+            };
+
+            // ArcGIS supplies the spatial reference outside the geometry WKT.
+            result.SRID = polygon.SpatialReference?.Wkid ?? 0;
+            return result;
+        }
+
+        public static Polygon ToEsriPolygon(this NetTopologySuite.Geometries.Polygon polygon, SpatialReference spatialReference) {
+            ArgumentNullException.ThrowIfNull(polygon);
+            ArgumentNullException.ThrowIfNull(spatialReference);
+
+            // The default WKT writer is XY only; include Z and M when present.
+            var writer = new WKTWriter(4) {
+                OutputOrdinates = NetTopologySuite.Geometries.Ordinates.XYZM
+            };
+
+            string wkt = writer.Write(polygon);
+            var geometry = GeometryEngine.Instance.ImportFromWKT(
+                WktImportFlags.WktImportDefaults,
+                wkt,
+                spatialReference);
+
+            return geometry is Polygon esriPolygon
+                ? esriPolygon
+                : throw new InvalidOperationException($"Unexpected WKT geometry type: {geometry.GeometryType}.");
+        }
+    }
+
+    public static class GeometryExtensions
+    {
+        public static NetTopologySuite.Geometries.Geometry ToNetTopologySuite(this Geometry geometry) {
+            ArgumentNullException.ThrowIfNull(geometry);
+
+            string emptyWkt = geometry switch {
+                MapPoint => "POINT EMPTY",
+                Multipoint => "MULTIPOINT EMPTY",
+                Polyline => "LINESTRING EMPTY",
+                Polygon => "POLYGON EMPTY",
+                _ => throw new NotSupportedException(
+                    $"Conversion of ArcGIS geometry type '{geometry.GetType().Name}' is not supported.")
+            };
+
+            if (geometry is Multipart multipart && multipart.HasCurves) {
+                throw new NotSupportedException(
+                    "ArcGIS geometries with curved segments cannot be converted through WKT.");
+            }
+
+            // ArcGIS WKT export requires a non-empty geometry.
+            string wkt = geometry.IsEmpty
+                ? emptyWkt
+                : GeometryEngine.Instance.ExportToWKT(WktExportFlags.WktExportDefaults, geometry);
+
+            NetTopologySuite.Geometries.Geometry result = new WKTReader().Read(wkt);
+
+            // ArcGIS supplies the spatial reference outside the geometry WKT.
+            result.SRID = geometry.SpatialReference?.Wkid ?? 0;
+            return result;
         }
     }
 }
