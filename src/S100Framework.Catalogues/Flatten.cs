@@ -268,7 +268,7 @@ namespace S100FC
         /// Primitive is returned as a separate enum value for its own database column.
         /// </summary>
         /// <exception cref="InvalidOperationException">The binding has no Primitive value.</exception>
-        public static void FlattenFields(this featureBinding binding, out string roleType, out string role, out string? featureType, out string featureId, out string? association, out Primitives primitive) {
+        public static void FlattenFields(this featureBinding binding, out string roleType, out string role, out string? featureType, out string featureId, out string? attributeBindings, out Primitives primitive) {
             ArgumentNullException.ThrowIfNull(binding);
             primitive = binding.Primitive
                 ?? throw new InvalidOperationException("The binding must have a Primitive value to flatten it into a non-nullable Primitives field.");
@@ -277,9 +277,10 @@ namespace S100FC
             role = binding.role;
             featureType = binding.featureType;
             featureId = binding.featureId;
-            association = binding.association is null
+            attributeBindings = binding.association is null
                 ? null
-                : SerializeFlattened((JObject)CreateAssociation(binding.association), includeNullAndEmptyValues: true);
+                : FlattenAttributes(binding.association!.attributeBindings, binding.association!.attributeBindingsCatalogue);
+                //: SerializeFlattened((JObject)CreateAssociation(binding.association), includeNullAndEmptyValues: true);            
         }
 
         /// <summary>
@@ -288,20 +289,18 @@ namespace S100FC
         /// Supply a concrete type only when generated attribute properties are required.
         /// Primitive is supplied separately and is not read from the association JSON.
         /// </summary>
-        public static featureBinding UnflattenFeatureBinding(string roleType, string role, string? featureType, string featureId, string? association, Primitives primitive, Type? associationType = null) {
+        public static featureBinding UnflattenFeatureBinding(string roleType, string role, string? featureType, string featureId, string? attributeBindings, Primitives primitive, Type? associationType = null) {
             ArgumentNullException.ThrowIfNull(roleType);
             ArgumentNullException.ThrowIfNull(role);
             ArgumentNullException.ThrowIfNull(featureId);
             ValidateAssociationType(associationType);
-
-            var associationJson = ParseAssociation(association);
 
             var json = new JsonObject {
                 ["roleType"] = roleType,
                 ["role"] = role,
                 ["featureType"] = featureType,
                 ["featureId"] = featureId,
-                ["association"] = associationJson,
+                ["association"] = ParseAssociation(attributeBindings),
             };
             var binding = new featureBinding { Primitive = primitive };
             PopulateObject(binding, json, associationType);
@@ -309,16 +308,17 @@ namespace S100FC
         }
 
         /// <summary>Maps one information binding to plain text columns and a flattened association.</summary>
-        public static void FlattenFields(this informationBinding binding, out string roleType, out string role, out string? informationType, out string informationId, out string? association) {
+        public static void FlattenFields(this informationBinding binding, out string roleType, out string role, out string? informationType, out string informationId, out string? attributeBindings) {
             ArgumentNullException.ThrowIfNull(binding);
 
             roleType = binding.roleType;
             role = binding.role;
             informationType = binding.informationType;
             informationId = binding.informationId;
-            association = binding.association is null
+            attributeBindings = binding.association is null
                 ? null
-                : SerializeFlattened((JObject)CreateAssociation(binding.association), includeNullAndEmptyValues: true);
+                : FlattenAttributes(binding.association!.attributeBindings, binding.association!.attributeBindingsCatalogue);
+                //: SerializeFlattened((JObject)CreateAssociation(binding.association), includeNullAndEmptyValues: true);
         }
 
         /// <summary>
@@ -326,7 +326,7 @@ namespace S100FC
         /// Omit associationType for a generic association backed by attributeBindings.
         /// Supply a concrete type only when generated attribute properties are required.
         /// </summary>
-        public static informationBinding UnflattenInformationBinding(string roleType, string role, string? informationType, string informationId, string? association, Type? associationType = null) {
+        public static informationBinding UnflattenInformationBinding(string roleType, string role, string? informationType, string informationId, string? attributeBindings, Type? associationType = null) {
             ArgumentNullException.ThrowIfNull(roleType);
             ArgumentNullException.ThrowIfNull(role);
             ArgumentNullException.ThrowIfNull(informationId);
@@ -337,7 +337,7 @@ namespace S100FC
                 ["role"] = role,
                 ["informationType"] = informationType,
                 ["informationId"] = informationId,
-                ["association"] = ParseAssociation(association),
+                ["association"] = ParseAssociation(attributeBindings),
             };
             var binding = new informationBinding();
             PopulateObject(binding, json, associationType);
