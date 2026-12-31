@@ -65,7 +65,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Call Sign";
 		[JsonIgnore]
 		public override int sourceIdentifier => callSign._sourceIdentifier;
-		public const int _sourceIdentifier = 271;
+		public const int _sourceIdentifier = 1148;
 
 		public static implicit operator callSign(String? value) => new callSign { value = value };
 	}
@@ -420,7 +420,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Communication Channel";
 		[JsonIgnore]
 		public override int sourceIdentifier => communicationChannel._sourceIdentifier;
-		public const int _sourceIdentifier = 74;
+		public const int _sourceIdentifier = 1149;
 
 		public static implicit operator communicationChannel(String? value) => new communicationChannel { value = value };
 	}
@@ -462,7 +462,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Contact Instructions";
 		[JsonIgnore]
 		public override int sourceIdentifier => contactInstructions._sourceIdentifier;
-		public const int _sourceIdentifier = 76;
+		public const int _sourceIdentifier = 1150;
 
 		public static implicit operator contactInstructions(String? value) => new contactInstructions { value = value };
 	}
@@ -542,7 +542,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Date Variable";
 		[JsonIgnore]
 		public override int sourceIdentifier => dateVariable._sourceIdentifier;
-		public const int _sourceIdentifier = 82;
+		public const int _sourceIdentifier = 1151;
 
 		public static implicit operator dateVariable(String? value) => new dateVariable { value = value };
 	}
@@ -607,7 +607,7 @@ namespace S100FC.S122.SimpleAttributes
 	}
 
 	/// <summary>
-	/// An identifier which is an instance of a particular, named scheme
+	/// An identifier which is an instance of a particular, named designation scheme.
 	/// </summary>
 	public class designationIdentifier : S100FC.TextAttribute
 	{
@@ -617,13 +617,13 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Designation Identifier";
 		[JsonIgnore]
 		public override int sourceIdentifier => designationIdentifier._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1324;
 
 		public static implicit operator designationIdentifier(String? value) => new designationIdentifier { value = value };
 	}
 
 	/// <summary>
-	/// An official name, title or description. This can be an identifier itself, or an identifier which is an instance of a named designation scheme.
+	/// The name of a scheme under which an identifier is defined.
 	/// </summary>
 	public class designationScheme : S100FC.TextAttribute
 	{
@@ -633,7 +633,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Designation Scheme";
 		[JsonIgnore]
 		public override int sourceIdentifier => designationScheme._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1325;
 
 		public static implicit operator designationScheme(String? value) => new designationScheme { value = value };
 	}
@@ -658,6 +658,8 @@ namespace S100FC.S122.SimpleAttributes
 	/// <summary>
 	/// A numeric measure of the spatial separation between two locations.
 	/// </summary>
+	[PrecisionConstraint(1)]
+	[RangeConstraintReal(0.0d, double.MaxValue, Closure.gtSemiInterval)]
 	public class distance : S100FC.RealAttribute
 	{
 		[JsonIgnore]
@@ -682,7 +684,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "File Locator";
 		[JsonIgnore]
 		public override int sourceIdentifier => fileLocator._sourceIdentifier;
-		public const int _sourceIdentifier = 101;
+		public const int _sourceIdentifier = 1157;
 
 		public static implicit operator fileLocator(String? value) => new fileLocator { value = value };
 	}
@@ -698,7 +700,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "File Reference";
 		[JsonIgnore]
 		public override int sourceIdentifier => fileReference._sourceIdentifier;
-		public const int _sourceIdentifier = 102;
+		public const int _sourceIdentifier = 1158;
 
 		public static implicit operator fileReference(String? value) => new fileReference { value = value };
 	}
@@ -715,7 +717,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Frequency Shore Station Receives";
 		[JsonIgnore]
 		public override int sourceIdentifier => frequencyShoreStationReceives._sourceIdentifier;
-		public const int _sourceIdentifier = 924;
+		public const int _sourceIdentifier = 1159;
 
 		public static implicit operator frequencyShoreStationReceives(int? value) => new frequencyShoreStationReceives { value = value };
 	}
@@ -732,7 +734,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Frequency Shore Station Transmits";
 		[JsonIgnore]
 		public override int sourceIdentifier => frequencyShoreStationTransmits._sourceIdentifier;
-		public const int _sourceIdentifier = 925;
+		public const int _sourceIdentifier = 1160;
 
 		public static implicit operator frequencyShoreStationTransmits(int? value) => new frequencyShoreStationTransmits { value = value };
 	}
@@ -748,7 +750,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Headline";
 		[JsonIgnore]
 		public override int sourceIdentifier => headline._sourceIdentifier;
-		public const int _sourceIdentifier = 108;
+		public const int _sourceIdentifier = 1161;
 
 		public static implicit operator headline(String? value) => new headline { value = value };
 	}
@@ -766,7 +768,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Horizontal Distance Uncertainty";
 		[JsonIgnore]
 		public override int sourceIdentifier => horizontalDistanceUncertainty._sourceIdentifier;
-		public const int _sourceIdentifier = 837;
+		public const int _sourceIdentifier = 1216;
 
 		public static implicit operator horizontalDistanceUncertainty(decimal? value) => new horizontalDistanceUncertainty { value = value };
 	}
@@ -838,7 +840,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Language";
 		[JsonIgnore]
 		public override int sourceIdentifier => language._sourceIdentifier;
-		public const int _sourceIdentifier = 120;
+		public const int _sourceIdentifier = 1169;
 
 		public static implicit operator language(String? value) => new language { value = value };
 	}
@@ -882,7 +884,7 @@ namespace S100FC.S122.SimpleAttributes
 	}
 
 	/// <summary>
-	/// The largest intended viewing scale for the data.
+	/// The value considered by the Data Producer to be the maximum (largest) scale at which the data is to be displayed before it can be considered to be “grossly overscaled”.
 	/// </summary>
 	[RangeConstraintInteger(1, int.MaxValue, Closure.geSemiInterval)]
 	public class maximumDisplayScale : S100FC.IntegerAttribute
@@ -893,7 +895,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Maximum Display Scale";
 		[JsonIgnore]
 		public override int sourceIdentifier => maximumDisplayScale._sourceIdentifier;
-		public const int _sourceIdentifier = 936;
+		public const int _sourceIdentifier = 1237;
 
 		public static implicit operator maximumDisplayScale(int? value) => new maximumDisplayScale { value = value };
 	}
@@ -932,13 +934,13 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Minimum Display Scale";
 		[JsonIgnore]
 		public override int sourceIdentifier => minimumDisplayScale._sourceIdentifier;
-		public const int _sourceIdentifier = 941;
+		public const int _sourceIdentifier = 1222;
 
 		public static implicit operator minimumDisplayScale(int? value) => new minimumDisplayScale { value = value };
 	}
 
 	/// <summary>
-	/// The Maritime Mobile Service Identity (MMSI) Code is formed of a series of nine digits which are transmitted over the radio path in order to uniquely identify ship stations, ship earth stations,coast stations, coast earth stations, and group calls. These identities are formed in such a way that the identity or part thereof can be used by telephone and telex subscribers connected to the general telecommunications network principally to call ships automatically.
+	/// The Maritime Mobile Service Identity (MMSI) Code is formed of a series of nine digits which are transmitted over the radio path in order to uniquely identify ship stations, ship earth stations, coast stations, coast earth stations, and group calls. These identities are formed in such a way that the identity or part thereof can be used by telephone and telex subscribers connected to the general telecommunications network principally to call ships automatically.
 	/// </summary>
 	public class mMSICode : S100FC.TextAttribute
 	{
@@ -948,7 +950,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "MMSI Code";
 		[JsonIgnore]
 		public override int sourceIdentifier => mMSICode._sourceIdentifier;
-		public const int _sourceIdentifier = 131;
+		public const int _sourceIdentifier = 1175;
 
 		public static implicit operator mMSICode(String? value) => new mMSICode { value = value };
 	}
@@ -964,7 +966,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Name";
 		[JsonIgnore]
 		public override int sourceIdentifier => name._sourceIdentifier;
-		public const int _sourceIdentifier = 134;
+		public const int _sourceIdentifier = 1176;
 
 		public static implicit operator name(String? value) => new name { value = value };
 	}
@@ -980,7 +982,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Name of Resource";
 		[JsonIgnore]
 		public override int sourceIdentifier => nameOfResource._sourceIdentifier;
-		public const int _sourceIdentifier = 135;
+		public const int _sourceIdentifier = 1177;
 
 		public static implicit operator nameOfResource(String? value) => new nameOfResource { value = value };
 	}
@@ -1009,7 +1011,7 @@ namespace S100FC.S122.SimpleAttributes
 	}
 
 	/// <summary>
-	/// Code for function performed by the online resource (ISO 19115)
+	/// Code for function performed by the online resource.
 	/// </summary>
 	public class onlineFunction : S100FC.EnumerationAttribute
 	{
@@ -1019,7 +1021,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Online Function";
 		[JsonIgnore]
 		public override int sourceIdentifier => onlineFunction._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 577;
 		public onlineFunction() {}
 		[JsonIgnore]
 		public override listedValue[] listedValues => [
@@ -1039,7 +1041,7 @@ namespace S100FC.S122.SimpleAttributes
 	}
 
 	/// <summary>
-	/// Detailed text description of what the online resource is/does (ISO 19115)
+	/// Detailed text description of what the online resource is/does.
 	/// </summary>
 	public class onlineResourceDescription : S100FC.TextAttribute
 	{
@@ -1049,7 +1051,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Online Resource Description";
 		[JsonIgnore]
 		public override int sourceIdentifier => onlineResourceDescription._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 579;
 
 		public static implicit operator onlineResourceDescription(String? value) => new onlineResourceDescription { value = value };
 	}
@@ -1074,6 +1076,8 @@ namespace S100FC.S122.SimpleAttributes
 	/// <summary>
 	/// The best estimate of the accuracy of a bearing.
 	/// </summary>
+	[PrecisionConstraint(3)]
+	[RangeConstraintReal(0.000d, 360.000d, Closure.closedInterval)]
 	public class orientationUncertainty : S100FC.RealAttribute
 	{
 		[JsonIgnore]
@@ -1082,7 +1086,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Orientation Uncertainty";
 		[JsonIgnore]
 		public override int sourceIdentifier => orientationUncertainty._sourceIdentifier;
-		public const int _sourceIdentifier = 859;
+		public const int _sourceIdentifier = 1224;
 
 		public static implicit operator orientationUncertainty(decimal? value) => new orientationUncertainty { value = value };
 	}
@@ -1090,6 +1094,8 @@ namespace S100FC.S122.SimpleAttributes
 	/// <summary>
 	/// The angular distance measured from true north to the major axis of the feature.
 	/// </summary>
+	[PrecisionConstraint(1)]
+	[RangeConstraintReal(0.0d, 360.0d, Closure.closedInterval)]
 	public class orientationValue : S100FC.RealAttribute
 	{
 		[JsonIgnore]
@@ -1098,13 +1104,13 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Orientation Value";
 		[JsonIgnore]
 		public override int sourceIdentifier => orientationValue._sourceIdentifier;
-		public const int _sourceIdentifier = 860;
+		public const int _sourceIdentifier = 1180;
 
 		public static implicit operator orientationValue(decimal? value) => new orientationValue { value = value };
 	}
 
 	/// <summary>
-	/// Indicates whether a pictorial representation of the feature is available.
+	/// The file name of an externally referenced picture file.
 	/// </summary>
 	public class pictorialRepresentation : S100FC.TextAttribute
 	{
@@ -1114,7 +1120,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Pictorial Representation";
 		[JsonIgnore]
 		public override int sourceIdentifier => pictorialRepresentation._sourceIdentifier;
-		public const int _sourceIdentifier = 142;
+		public const int _sourceIdentifier = 1181;
 
 		public static implicit operator pictorialRepresentation(String? value) => new pictorialRepresentation { value = value };
 	}
@@ -1301,6 +1307,7 @@ namespace S100FC.S122.SimpleAttributes
 	/// <summary>
 	/// The minimum scale at which the feature may be used for example for ECDIS presentation.
 	/// </summary>
+	[RangeConstraintInteger(999, 19999999, Closure.closedInterval)]
 	public class scaleMinimum : S100FC.IntegerAttribute
 	{
 		[JsonIgnore]
@@ -1309,7 +1316,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Scale Minimum";
 		[JsonIgnore]
 		public override int sourceIdentifier => scaleMinimum._sourceIdentifier;
-		public const int _sourceIdentifier = 958;
+		public const int _sourceIdentifier = 1186;
 
 		public static implicit operator scaleMinimum(int? value) => new scaleMinimum { value = value };
 	}
@@ -1325,7 +1332,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Source";
 		[JsonIgnore]
 		public override int sourceIdentifier => source._sourceIdentifier;
-		public const int _sourceIdentifier = 220;
+		public const int _sourceIdentifier = 1228;
 
 		public static implicit operator source(String? value) => new source { value = value };
 	}
@@ -1435,7 +1442,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Telecommunication Identifier";
 		[JsonIgnore]
 		public override int sourceIdentifier => telecommunicationIdentifier._sourceIdentifier;
-		public const int _sourceIdentifier = 174;
+		public const int _sourceIdentifier = 1199;
 
 		public static implicit operator telecommunicationIdentifier(String? value) => new telecommunicationIdentifier { value = value };
 	}
@@ -1479,7 +1486,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Text";
 		[JsonIgnore]
 		public override int sourceIdentifier => text._sourceIdentifier;
-		public const int _sourceIdentifier = 176;
+		public const int _sourceIdentifier = 1200;
 
 		public static implicit operator text(String? value) => new text { value = value };
 	}
@@ -1616,7 +1623,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Uncertainty Fixed";
 		[JsonIgnore]
 		public override int sourceIdentifier => uncertaintyFixed._sourceIdentifier;
-		public const int _sourceIdentifier = 885;
+		public const int _sourceIdentifier = 1231;
 
 		public static implicit operator uncertaintyFixed(decimal? value) => new uncertaintyFixed { value = value };
 	}
@@ -1624,6 +1631,8 @@ namespace S100FC.S122.SimpleAttributes
 	/// <summary>
 	/// The factor to be applied to the variable component of an uncertainty equation so as to provide the best estimate of the variable horizontal or vertical accuracy component for positions, depths, heights, vertical distances and vertical clearances.
 	/// </summary>
+	[PrecisionConstraint(2)]
+	[RangeConstraintReal(0.00d, 1.00d, Closure.openInterval)]
 	public class uncertaintyVariableFactor : S100FC.RealAttribute
 	{
 		[JsonIgnore]
@@ -1632,7 +1641,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Uncertainty Variable Factor";
 		[JsonIgnore]
 		public override int sourceIdentifier => uncertaintyVariableFactor._sourceIdentifier;
-		public const int _sourceIdentifier = 886;
+		public const int _sourceIdentifier = 1232;
 
 		public static implicit operator uncertaintyVariableFactor(decimal? value) => new uncertaintyVariableFactor { value = value };
 	}
@@ -1664,7 +1673,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Vessels Characteristics";
 		[JsonIgnore]
 		public override int sourceIdentifier => vesselsCharacteristics._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 711;
 		public vesselsCharacteristics() {}
 		[JsonIgnore]
 		public override listedValue[] listedValues => [
@@ -1739,7 +1748,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Action or Activity";
 		[JsonIgnore]
 		public override int sourceIdentifier => actionOrActivity._sourceIdentifier;
-		public const int _sourceIdentifier = 974;
+		public const int _sourceIdentifier = 1373;
 		public static listedValue[] _listedValues => [
 				new listedValue("Navigating With a Pilot", "Carrying a qualified pilot as part of the vessel navigation team.",1),
 				new listedValue("Entering Port", "Navigating a vessel into a port.",2),
@@ -1832,7 +1841,7 @@ namespace S100FC.S122.SimpleAttributes
 		public override string S100FC_name => "Category of Vessel";
 		[JsonIgnore]
 		public override int sourceIdentifier => categoryOfVessel._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 979;
 		public static listedValue[] _listedValues => [
 				new listedValue("General Cargo Vessel", "A vessel which is designed for carrying general cargo, e.g. boxes, sacks.",1),
 				new listedValue("Container Carrier", "A vessel designed to carry ISO containers.",2),
@@ -1876,9 +1885,9 @@ namespace S100FC.S122.ComplexAttributes
 
 		#region Attributes
 		[JsonIgnore]
-		public String? deliveryPoint {
-			set { base.SetAttribute(new deliveryPoint { value = value }); }
-			get { return base.GetAttributeValue<deliveryPoint>(nameof(deliveryPoint))?.value; }
+		public String?[] deliveryPoint {
+			set { base.SetAttribute("deliveryPoint", [.. value.Select(e=> new deliveryPoint { value = e })]); }
+			get { return base.GetAttributeValues<deliveryPoint>(nameof(deliveryPoint)).Select(e=>e.value).ToArray(); }
 		}
 		[JsonIgnore]
 		public String? cityName {
@@ -1908,7 +1917,7 @@ namespace S100FC.S122.ComplexAttributes
 				new attributeBindingDefinition {
 					attribute = nameof(deliveryPoint),
 					lower = 0,
-					upper = 1,
+					upper = 2147483647,
 					order = 0,
 					CreateInstance = () => new deliveryPoint(),
 				},
@@ -1956,7 +1965,7 @@ namespace S100FC.S122.ComplexAttributes
 		public override string S100FC_name => "Designation";
 		[JsonIgnore]
 		public override int sourceIdentifier => designation._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1326;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2029,7 +2038,7 @@ namespace S100FC.S122.ComplexAttributes
 		public override string S100FC_name => "Feature Name";
 		[JsonIgnore]
 		public override int sourceIdentifier => featureName._sourceIdentifier;
-		public const int _sourceIdentifier = 1129;
+		public const int _sourceIdentifier = 1253;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2090,7 +2099,7 @@ namespace S100FC.S122.ComplexAttributes
 		public override string S100FC_name => "Fixed Date Range";
 		[JsonIgnore]
 		public override int sourceIdentifier => fixedDateRange._sourceIdentifier;
-		public const int _sourceIdentifier = 798;
+		public const int _sourceIdentifier = 1241;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2234,7 +2243,7 @@ namespace S100FC.S122.ComplexAttributes
 		public override string S100FC_name => "Information";
 		[JsonIgnore]
 		public override int sourceIdentifier => information._sourceIdentifier;
-		public const int _sourceIdentifier = 234;
+		public const int _sourceIdentifier = 1130;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2318,7 +2327,7 @@ namespace S100FC.S122.ComplexAttributes
 		public override string S100FC_name => "Online Resource";
 		[JsonIgnore]
 		public override int sourceIdentifier => onlineResource._sourceIdentifier;
-		public const int _sourceIdentifier = 243;
+		public const int _sourceIdentifier = 1321;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2568,6 +2577,54 @@ namespace S100FC.S122.ComplexAttributes
 					upper = 1,
 					order = 2,
 					CreateInstance = () => new headline(),
+				},
+			];
+
+		#endregion
+	}
+
+	/// <summary>
+	/// Provides an indication of the vertical and horizontal positional uncertainty of bathymetric data, optionally within a specified date range.
+	/// </summary>
+	public class spatialAccuracy : S100FC.ComplexAttribute
+	{
+		[JsonIgnore]
+		public override string S100FC_code => nameof(spatialAccuracy);
+		[JsonIgnore]
+		public override string S100FC_name => "Spatial Accuracy";
+		[JsonIgnore]
+		public override int sourceIdentifier => spatialAccuracy._sourceIdentifier;
+		public const int _sourceIdentifier = 985;
+
+		#region Attributes
+		[JsonIgnore]
+		public fixedDateRange? fixedDateRange {
+			set { base.SetAttribute(value); }
+			get { return base.GetAttributeValue<fixedDateRange>(nameof(fixedDateRange)); }
+		}
+		[JsonIgnore]
+		public horizontalPositionUncertainty? horizontalPositionUncertainty {
+			set { base.SetAttribute(value); }
+			get { return base.GetAttributeValue<horizontalPositionUncertainty>(nameof(horizontalPositionUncertainty)); }
+		}
+		#endregion
+
+		#region Catalogue
+		[JsonIgnore]
+		public override attributeBindingDefinition[] attributeBindingsCatalogue => [
+				new attributeBindingDefinition {
+					attribute = nameof(fixedDateRange),
+					lower = 0,
+					upper = 1,
+					order = 0,
+					CreateInstance = () => new fixedDateRange(),
+				},
+				new attributeBindingDefinition {
+					attribute = nameof(horizontalPositionUncertainty),
+					lower = 0,
+					upper = 1,
+					order = 1,
+					CreateInstance = () => new horizontalPositionUncertainty(),
 				},
 			];
 
@@ -2953,54 +3010,6 @@ namespace S100FC.S122.ComplexAttributes
 	}
 
 	/// <summary>
-	/// The best estimate of the vertical accuracy of depths, heights, vertical distances and vertical clearances.
-	/// </summary>
-	public class verticalUncertainty : S100FC.ComplexAttribute
-	{
-		[JsonIgnore]
-		public override string S100FC_code => nameof(verticalUncertainty);
-		[JsonIgnore]
-		public override string S100FC_name => "Vertical Uncertainty";
-		[JsonIgnore]
-		public override int sourceIdentifier => verticalUncertainty._sourceIdentifier;
-		public const int _sourceIdentifier = 261;
-
-		#region Attributes
-		[JsonIgnore]
-		public decimal? uncertaintyFixed {
-			set { base.SetAttribute(new uncertaintyFixed { value = value }); }
-			get { return base.GetAttributeValue<uncertaintyFixed>(nameof(uncertaintyFixed))?.value; }
-		}
-		[JsonIgnore]
-		public decimal? uncertaintyVariableFactor {
-			set { base.SetAttribute(new uncertaintyVariableFactor { value = value }); }
-			get { return base.GetAttributeValue<uncertaintyVariableFactor>(nameof(uncertaintyVariableFactor))?.value; }
-		}
-		#endregion
-
-		#region Catalogue
-		[JsonIgnore]
-		public override attributeBindingDefinition[] attributeBindingsCatalogue => [
-				new attributeBindingDefinition {
-					attribute = nameof(uncertaintyFixed),
-					lower = 1,
-					upper = 1,
-					order = 0,
-					CreateInstance = () => new uncertaintyFixed(),
-				},
-				new attributeBindingDefinition {
-					attribute = nameof(uncertaintyVariableFactor),
-					lower = 0,
-					upper = 1,
-					order = 1,
-					CreateInstance = () => new uncertaintyVariableFactor(),
-				},
-			];
-
-		#endregion
-	}
-
-	/// <summary>
 	/// Combinations of values of measurable characteristics or dimensions of vessels, used to specify size and tonnage ranges.
 	/// </summary>
 	public class vesselMeasurementsSpecification : S100FC.ComplexAttribute
@@ -3293,66 +3302,6 @@ namespace S100FC.S122.ComplexAttributes
 		#endregion
 	}
 
-	/// <summary>
-	/// Provides an indication of the vertical and horizontal positional uncertainty of bathymetric data, optionally within a specified date range.
-	/// </summary>
-	public class spatialAccuracy : S100FC.ComplexAttribute
-	{
-		[JsonIgnore]
-		public override string S100FC_code => nameof(spatialAccuracy);
-		[JsonIgnore]
-		public override string S100FC_name => "Spatial Accuracy";
-		[JsonIgnore]
-		public override int sourceIdentifier => spatialAccuracy._sourceIdentifier;
-		public const int _sourceIdentifier = 985;
-
-		#region Attributes
-		[JsonIgnore]
-		public fixedDateRange? fixedDateRange {
-			set { base.SetAttribute(value); }
-			get { return base.GetAttributeValue<fixedDateRange>(nameof(fixedDateRange)); }
-		}
-		[JsonIgnore]
-		public horizontalPositionUncertainty? horizontalPositionUncertainty {
-			set { base.SetAttribute(value); }
-			get { return base.GetAttributeValue<horizontalPositionUncertainty>(nameof(horizontalPositionUncertainty)); }
-		}
-		[JsonIgnore]
-		public verticalUncertainty? verticalUncertainty {
-			set { base.SetAttribute(value); }
-			get { return base.GetAttributeValue<verticalUncertainty>(nameof(verticalUncertainty)); }
-		}
-		#endregion
-
-		#region Catalogue
-		[JsonIgnore]
-		public override attributeBindingDefinition[] attributeBindingsCatalogue => [
-				new attributeBindingDefinition {
-					attribute = nameof(fixedDateRange),
-					lower = 0,
-					upper = 1,
-					order = 0,
-					CreateInstance = () => new fixedDateRange(),
-				},
-				new attributeBindingDefinition {
-					attribute = nameof(horizontalPositionUncertainty),
-					lower = 0,
-					upper = 1,
-					order = 1,
-					CreateInstance = () => new horizontalPositionUncertainty(),
-				},
-				new attributeBindingDefinition {
-					attribute = nameof(verticalUncertainty),
-					lower = 0,
-					upper = 1,
-					order = 2,
-					CreateInstance = () => new verticalUncertainty(),
-				},
-			];
-
-		#endregion
-	}
-
 }
 
 namespace S100FC.S122.InformationAssociation
@@ -3361,14 +3310,14 @@ namespace S100FC.S122.InformationAssociation
 	using S100FC.S122.ComplexAttributes;
 
 	/// <summary>
-	/// A feature association for the binding between at least one instance of a geo feature and an instance of an information type.
+	/// an information association for the binding between at least one instance of a geo feature and an instance of an information type.
 	/// </summary>
 	public class AdditionalInformation : S100FC.association
 	{
 		public static string role => "theInformation";
 		public AdditionalInformation() {
 			base.S100FC_code = nameof(AdditionalInformation);
-			base.S100FC_name = "Additional information";
+			base.S100FC_name = "Additional Information";
 		}
 
 		#region Catalogue
@@ -3383,7 +3332,7 @@ namespace S100FC.S122.InformationAssociation
 		public static string role => "theAuthority";
 		public AuthorityContact() {
 			base.S100FC_code = nameof(AuthorityContact);
-			base.S100FC_name = "Authority contact";
+			base.S100FC_name = "Authority Contact";
 		}
 
 		#region Catalogue
@@ -3398,7 +3347,7 @@ namespace S100FC.S122.InformationAssociation
 		public static string role => "theAuthority_srvHrs";
 		public AuthorityHours() {
 			base.S100FC_code = nameof(AuthorityHours);
-			base.S100FC_name = "Authority hours";
+			base.S100FC_name = "Authority Hours";
 		}
 
 		#region Catalogue
@@ -3428,7 +3377,7 @@ namespace S100FC.S122.InformationAssociation
 		public static string role => "theServiceHours_nsdy";
 		public ExceptionalWorkday() {
 			base.S100FC_code = nameof(ExceptionalWorkday);
-			base.S100FC_name = "Exceptional workday";
+			base.S100FC_name = "Exceptional Workday";
 		}
 
 		#region Catalogue
@@ -3443,7 +3392,7 @@ namespace S100FC.S122.InformationAssociation
 		public static string role => "responsibleAuthority";
 		public ProtectedAreaAuthority() {
 			base.S100FC_code = nameof(ProtectedAreaAuthority);
-			base.S100FC_name = "Protected area authority";
+			base.S100FC_name = "Protected Area Authority";
 		}
 
 		#region Catalogue
@@ -3458,7 +3407,7 @@ namespace S100FC.S122.InformationAssociation
 		public static string role => "organisationRelatedRxN";
 		public RelatedOrganisation() {
 			base.S100FC_code = nameof(RelatedOrganisation);
-			base.S100FC_name = "Related organisation";
+			base.S100FC_name = "Related Organisation";
 		}
 
 		#region Catalogue
@@ -3473,7 +3422,7 @@ namespace S100FC.S122.InformationAssociation
 		public static string role => "theApplicableRxN";
 		public InclusionType() {
 			base.S100FC_code = nameof(InclusionType);
-			base.S100FC_name = "InclusionType";
+			base.S100FC_name = "Inclusion Type";
 		}
 
 		#region Attributes
@@ -3543,7 +3492,7 @@ namespace S100FC.S122.InformationAssociation
 		public static string role => "controlAuthority";
 		public ServiceControl() {
 			base.S100FC_code = nameof(ServiceControl);
-			base.S100FC_name = "Service control";
+			base.S100FC_name = "Service Control";
 		}
 
 		#region Catalogue
@@ -3580,7 +3529,7 @@ namespace S100FC.S122.FeatureAssociation
 		public static string[] roles => ["thePositionProvider","theCartographicText"];
 		public TextAssociation() {
 			base.S100FC_code = nameof(TextAssociation);
-			base.S100FC_name = "Text association";
+			base.S100FC_name = "Text Association";
 		}
 
 		#region Catalogue
@@ -3738,7 +3687,7 @@ namespace S100FC.S122.InformationTypes
 
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => AbstractRxN.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. InformationType.informationBindingsDefinitions,
 				.. InformationType.informationBindingsDefinitions,
 				new informationBindingDefinition {
 					roleType = "association",
@@ -3769,10 +3718,12 @@ namespace S100FC.S122.InformationTypes
 		public static informationBinding<InformationAssociation.InclusionType> InclusionType => new informationBinding<InformationAssociation.InclusionType> {
 			roleType = "association",
 			role = "isApplicableTo",
+			informationType = "AbstractRxN",
 		};
 		public static informationBinding<InformationAssociation.RelatedOrganisation> RelatedOrganisation => new informationBinding<InformationAssociation.RelatedOrganisation> {
 			roleType = "association",
 			role = "theOrganisation",
+			informationType = "AbstractRxN",
 		};
 
 		#endregion
@@ -3939,7 +3890,7 @@ namespace S100FC.S122.InformationTypes
 
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => Applicability.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. InformationType.informationBindingsDefinitions,
 				.. InformationType.informationBindingsDefinitions,
 				new informationBindingDefinition {
 					roleType = "association",
@@ -3958,6 +3909,7 @@ namespace S100FC.S122.InformationTypes
 		public static informationBinding<InformationAssociation.InclusionType> InclusionType => new informationBinding<InformationAssociation.InclusionType> {
 			roleType = "association",
 			role = "theApplicableRxN",
+			informationType = "Applicability",
 		};
 
 		#endregion
@@ -4012,7 +3964,7 @@ namespace S100FC.S122.InformationTypes
 
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => Authority.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. InformationType.informationBindingsDefinitions,
 				.. InformationType.informationBindingsDefinitions,
 				new informationBindingDefinition {
 					roleType = "association",
@@ -4055,14 +4007,17 @@ namespace S100FC.S122.InformationTypes
 		public static informationBinding<InformationAssociation.AuthorityContact> AuthorityContact => new informationBinding<InformationAssociation.AuthorityContact> {
 			roleType = "association",
 			role = "theContactDetails",
+			informationType = "Authority",
 		};
 		public static informationBinding<InformationAssociation.RelatedOrganisation> RelatedOrganisation => new informationBinding<InformationAssociation.RelatedOrganisation> {
 			roleType = "association",
 			role = "organisationRelatedRxN",
+			informationType = "Authority",
 		};
 		public static informationBinding<InformationAssociation.AuthorityHours> AuthorityHours => new informationBinding<InformationAssociation.AuthorityHours> {
 			roleType = "association",
 			role = "theServiceHours",
+			informationType = "Authority",
 		};
 
 		#endregion
@@ -4237,7 +4192,7 @@ namespace S100FC.S122.InformationTypes
 
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => ContactDetails.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. InformationType.informationBindingsDefinitions,
 				.. InformationType.informationBindingsDefinitions,
 				new informationBindingDefinition {
 					roleType = "association",
@@ -4256,6 +4211,7 @@ namespace S100FC.S122.InformationTypes
 		public static informationBinding<InformationAssociation.AuthorityContact> AuthorityContact => new informationBinding<InformationAssociation.AuthorityContact> {
 			roleType = "association",
 			role = "theAuthority",
+			informationType = "ContactDetails",
 		};
 
 		#endregion
@@ -4277,7 +4233,7 @@ namespace S100FC.S122.InformationTypes
 		#region Catalogue
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => NauticalInformation.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. AbstractRxN.informationBindingsDefinitions,
 			];
 
 		#endregion
@@ -4343,7 +4299,7 @@ namespace S100FC.S122.InformationTypes
 
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => NonStandardWorkingDay.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. InformationType.informationBindingsDefinitions,
 			];
 
 		#endregion
@@ -4365,7 +4321,7 @@ namespace S100FC.S122.InformationTypes
 		#region Catalogue
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => Recommendations.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. AbstractRxN.informationBindingsDefinitions,
 			];
 
 		#endregion
@@ -4387,7 +4343,7 @@ namespace S100FC.S122.InformationTypes
 		#region Catalogue
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => Regulations.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. AbstractRxN.informationBindingsDefinitions,
 			];
 
 		#endregion
@@ -4409,7 +4365,7 @@ namespace S100FC.S122.InformationTypes
 		#region Catalogue
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => Restrictions.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. AbstractRxN.informationBindingsDefinitions,
 			];
 
 		#endregion
@@ -4463,7 +4419,7 @@ namespace S100FC.S122.InformationTypes
 
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => ServiceHours.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. InformationType.informationBindingsDefinitions,
 				.. InformationType.informationBindingsDefinitions,
 				new informationBindingDefinition {
 					roleType = "association",
@@ -4494,10 +4450,12 @@ namespace S100FC.S122.InformationTypes
 		public static informationBinding<InformationAssociation.ExceptionalWorkday> ExceptionalWorkday => new informationBinding<InformationAssociation.ExceptionalWorkday> {
 			roleType = "association",
 			role = "partialWorkingDay",
+			informationType = "ServiceHours",
 		};
 		public static informationBinding<InformationAssociation.AuthorityHours> AuthorityHours => new informationBinding<InformationAssociation.AuthorityHours> {
 			roleType = "association",
 			role = "theAuthority_srvHrs",
+			informationType = "ServiceHours",
 		};
 
 		#endregion
@@ -4597,6 +4555,11 @@ namespace S100FC.S122.FeatureTypes
 			get { return base.GetAttributeValues<periodicDateRange>(nameof(periodicDateRange)); }
 		}
 		[JsonIgnore]
+		public int? scaleMinimum {
+			set { base.SetAttribute(new scaleMinimum { value = value }); }
+			get { return base.GetAttributeValue<scaleMinimum>(nameof(scaleMinimum))?.value; }
+		}
+		[JsonIgnore]
 		public graphic?[] graphic {
 			set { base.SetAttribute("graphic", value); }
 			get { return base.GetAttributeValues<graphic>(nameof(graphic)); }
@@ -4645,24 +4608,31 @@ namespace S100FC.S122.FeatureTypes
 					CreateInstance = () => new periodicDateRange(),
 				},
 				new attributeBindingDefinition {
+					attribute = nameof(scaleMinimum),
+					lower = 0,
+					upper = 1,
+					order = 4,
+					CreateInstance = () => new scaleMinimum(),
+				},
+				new attributeBindingDefinition {
 					attribute = nameof(graphic),
 					lower = 0,
 					upper = 2147483647,
-					order = 4,
+					order = 5,
 					CreateInstance = () => new graphic(),
 				},
 				new attributeBindingDefinition {
 					attribute = nameof(sourceIndication),
 					lower = 0,
 					upper = 2147483647,
-					order = 5,
+					order = 6,
 					CreateInstance = () => new sourceIndication(),
 				},
 				new attributeBindingDefinition {
 					attribute = nameof(textContent),
 					lower = 0,
 					upper = 2147483647,
-					order = 6,
+					order = 7,
 					CreateInstance = () => new textContent(),
 				},
 			];
@@ -4711,14 +4681,17 @@ namespace S100FC.S122.FeatureTypes
 		public static informationBinding<InformationAssociation.PermissionType> PermissionType => new informationBinding<InformationAssociation.PermissionType> {
 			roleType = "association",
 			role = "permission",
+			informationType = "FeatureType",
 		};
 		public static informationBinding<InformationAssociation.AssociatedRxN> AssociatedRxN => new informationBinding<InformationAssociation.AssociatedRxN> {
 			roleType = "association",
 			role = "theRxN",
+			informationType = "FeatureType",
 		};
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "FeatureType",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => FeatureType.featureBindingsDefinitions;
@@ -4734,6 +4707,7 @@ namespace S100FC.S122.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "FeatureType",
 					},
 				},
 			];
@@ -4798,12 +4772,12 @@ namespace S100FC.S122.FeatureTypes
 
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => InformationArea.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. FeatureType.informationBindingsDefinitions,
 			];
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => InformationArea.featureBindingsDefinitions;
 
-		public static featureBindingDefinition[] featureBindingsDefinitions => [
+		public static new featureBindingDefinition[] featureBindingsDefinitions => [.. FeatureType.featureBindingsDefinitions,
 			];
 
 		#endregion
@@ -4899,7 +4873,7 @@ namespace S100FC.S122.FeatureTypes
 					lower = 0,
 					upper = 2147483647,
 					order = 4,
-					permitedValues = [1,2,3,4,5,6,7,9,18,28,13,14],
+					permitedValues = [1,2,3,4,5,6,7,9,18,28,13,14,18,28],
 					CreateInstance = () => new status(),
 				},
 				new attributeBindingDefinition {
@@ -4913,7 +4887,7 @@ namespace S100FC.S122.FeatureTypes
 
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => MarineProtectedArea.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. FeatureType.informationBindingsDefinitions,
 				.. FeatureType.informationBindingsDefinitions,
 				new informationBindingDefinition {
 					roleType = "association",
@@ -4932,11 +4906,12 @@ namespace S100FC.S122.FeatureTypes
 		public static informationBinding<InformationAssociation.ProtectedAreaAuthority> ProtectedAreaAuthority => new informationBinding<InformationAssociation.ProtectedAreaAuthority> {
 			roleType = "association",
 			role = "responsibleAuthority",
+			informationType = "MarineProtectedArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => MarineProtectedArea.featureBindingsDefinitions;
 
-		public static featureBindingDefinition[] featureBindingsDefinitions => [
+		public static new featureBindingDefinition[] featureBindingsDefinitions => [.. FeatureType.featureBindingsDefinitions,
 			];
 
 		#endregion
@@ -4956,7 +4931,7 @@ namespace S100FC.S122.FeatureTypes
 		public override string S100FC_name => "Restricted Area";
 		[JsonIgnore]
 		public override int sourceIdentifier => RestrictedArea._sourceIdentifier;
-		public const int _sourceIdentifier = 375;
+		public const int _sourceIdentifier = 645;
 
 		#region Attributes
 		[JsonIgnore]
@@ -5001,19 +4976,19 @@ namespace S100FC.S122.FeatureTypes
 					lower = 0,
 					upper = 2147483647,
 					order = 2,
-					permitedValues = [1,2,3,4,5,6,7,9,18,28,13,14],
+					permitedValues = [1,2,3,4,5,6,7,9,18,28,13,14,18,28],
 					CreateInstance = () => new status(),
 				},
 			];
 
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => RestrictedArea.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. FeatureType.informationBindingsDefinitions,
 			];
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => RestrictedArea.featureBindingsDefinitions;
 
-		public static featureBindingDefinition[] featureBindingsDefinitions => [
+		public static new featureBindingDefinition[] featureBindingsDefinitions => [.. FeatureType.featureBindingsDefinitions,
 			];
 
 		#endregion
@@ -5038,7 +5013,7 @@ namespace S100FC.S122.FeatureTypes
 		#region Catalogue
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => VesselTrafficServiceArea.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. FeatureType.informationBindingsDefinitions,
 				.. FeatureType.informationBindingsDefinitions,
 				new informationBindingDefinition {
 					roleType = "association",
@@ -5057,11 +5032,12 @@ namespace S100FC.S122.FeatureTypes
 		public static informationBinding<InformationAssociation.ServiceControl> ServiceControl => new informationBinding<InformationAssociation.ServiceControl> {
 			roleType = "association",
 			role = "controlAuthority",
+			informationType = "VesselTrafficServiceArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => VesselTrafficServiceArea.featureBindingsDefinitions;
 
-		public static featureBindingDefinition[] featureBindingsDefinitions => [
+		public static new featureBindingDefinition[] featureBindingsDefinitions => [.. FeatureType.featureBindingsDefinitions,
 			];
 
 		#endregion
@@ -5081,7 +5057,7 @@ namespace S100FC.S122.FeatureTypes
 		public override string S100FC_name => "Data Coverage";
 		[JsonIgnore]
 		public override int sourceIdentifier => DataCoverage._sourceIdentifier;
-		public const int _sourceIdentifier = 187;
+		public const int _sourceIdentifier = 661;
 
 		#region Attributes
 		[JsonIgnore]
@@ -5319,9 +5295,9 @@ namespace S100FC.S122.FeatureTypes
 			get { return base.GetAttributeValue<textRotation>(nameof(textRotation))?.value; }
 		}
 		[JsonIgnore]
-		public int?[] textType {
-			set { base.SetAttribute("textType", [.. value.Select(e=> new textType { value = e })]); }
-			get { return base.GetAttributeValues<textType>(nameof(textType)).Select(e=>e.value).ToArray(); }
+		public int? textType {
+			set { base.SetAttribute(new textType { value = value }); }
+			get { return base.GetAttributeValue<textType>(nameof(textType))?.value; }
 		}
 		[JsonIgnore]
 		public int? scaleMinimum {
@@ -5357,7 +5333,7 @@ namespace S100FC.S122.FeatureTypes
 				new attributeBindingDefinition {
 					attribute = nameof(textType),
 					lower = 1,
-					upper = 2,
+					upper = 1,
 					order = 3,
 					permitedValues = [1],
 					CreateInstance = () => new textType(),
@@ -5389,6 +5365,7 @@ namespace S100FC.S122.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "composition",
 						role = "thePositionProvider",
+						featureType = "TextPlacement",
 					},
 				},
 			];
@@ -5421,8 +5398,8 @@ namespace S100FC.S122
 		public static string Scope => "";
 		public static string ProductId => "S-122";
 		public static Version Version => new Version("2.0.0");
-		public static DateOnly VersionDate => DateOnly.ParseExact("2026-01-16", "yyyy-MM-dd");
-		public static string[] ComplexTypes => ["contactAddress","designation","featureName","fixedDateRange","frequencyPair","horizontalPositionUncertainty","information","onlineResource","orientation","periodicDateRange","rxNCode","sourceIndication","surveyDateRange","telecommunications","textContent","timeIntervalsByDayOfWeek","verticalUncertainty","vesselMeasurementsSpecification","bearingInformation","graphic","scheduleByDayOfWeek","spatialAccuracy"];
+		public static DateOnly VersionDate => DateOnly.ParseExact("2026-09-01", "yyyy-MM-dd");
+		public static string[] ComplexTypes => ["contactAddress","designation","featureName","fixedDateRange","frequencyPair","horizontalPositionUncertainty","information","onlineResource","orientation","periodicDateRange","rxNCode","spatialAccuracy","sourceIndication","surveyDateRange","telecommunications","textContent","timeIntervalsByDayOfWeek","vesselMeasurementsSpecification","bearingInformation","graphic","scheduleByDayOfWeek"];
 		public static string[] InformationAssociationTypes => ["AdditionalInformation","AuthorityContact","AuthorityHours","AssociatedRxN","ExceptionalWorkday","ProtectedAreaAuthority","RelatedOrganisation","InclusionType","PermissionType","ServiceControl","SpatialAssociation"];
 		public static string[] FeatureAssociationTypes => ["TextAssociation"];
 		public static string[] InformationTypes => ["InformationType","AbstractRxN","Applicability","Authority","ContactDetails","NauticalInformation","NonStandardWorkingDay","Recommendations","Regulations","Restrictions","ServiceHours","SpatialQuality"];
@@ -5453,9 +5430,9 @@ namespace S100FC.S122
 			new definitionReference(422, "IHOREG", "FeatureType", "Feature Type", [Primitives.noGeometry], typeof(FeatureType)),
 			new definitionReference(315, "IHOREG", "InformationArea", "Information Area", [Primitives.surface], typeof(InformationArea)),
 			new definitionReference(586, "IHOREG", "MarineProtectedArea", "Marine Protected Area", [Primitives.curve,Primitives.surface], typeof(MarineProtectedArea)),
-			new definitionReference(375, "IHOREG", "RestrictedArea", "Restricted Area", [Primitives.surface], typeof(RestrictedArea)),
+			new definitionReference(645, "IHOREG", "RestrictedArea", "Restricted Area", [Primitives.surface], typeof(RestrictedArea)),
 			new definitionReference(362, "IHOREG", "VesselTrafficServiceArea", "Vessel Traffic Service Area", [Primitives.surface], typeof(VesselTrafficServiceArea)),
-			new definitionReference(187, "IHOREG", "DataCoverage", "Data Coverage", [Primitives.surface], typeof(DataCoverage)),
+			new definitionReference(661, "IHOREG", "DataCoverage", "Data Coverage", [Primitives.surface], typeof(DataCoverage)),
 			new definitionReference(186, "IHOREG", "QualityOfNonBathymetricData", "Quality of Non-Bathymetric Data", [Primitives.surface], typeof(QualityOfNonBathymetricData)),
 			new definitionReference(662, "IHOREG", "TextPlacement", "Text Placement", [Primitives.point], typeof(TextPlacement)),
 		];
@@ -5623,17 +5600,16 @@ namespace S100FC.S122
 					typeInfo.PolymorphismOptions.DerivedTypes.Add(new System.Text.Json.Serialization.Metadata.JsonDerivedType(typeof(orientation), typeDiscriminator: "orientation"));
 					typeInfo.PolymorphismOptions.DerivedTypes.Add(new System.Text.Json.Serialization.Metadata.JsonDerivedType(typeof(periodicDateRange), typeDiscriminator: "periodicDateRange"));
 					typeInfo.PolymorphismOptions.DerivedTypes.Add(new System.Text.Json.Serialization.Metadata.JsonDerivedType(typeof(rxNCode), typeDiscriminator: "rxNCode"));
+					typeInfo.PolymorphismOptions.DerivedTypes.Add(new System.Text.Json.Serialization.Metadata.JsonDerivedType(typeof(spatialAccuracy), typeDiscriminator: "spatialAccuracy"));
 					typeInfo.PolymorphismOptions.DerivedTypes.Add(new System.Text.Json.Serialization.Metadata.JsonDerivedType(typeof(sourceIndication), typeDiscriminator: "sourceIndication"));
 					typeInfo.PolymorphismOptions.DerivedTypes.Add(new System.Text.Json.Serialization.Metadata.JsonDerivedType(typeof(surveyDateRange), typeDiscriminator: "surveyDateRange"));
 					typeInfo.PolymorphismOptions.DerivedTypes.Add(new System.Text.Json.Serialization.Metadata.JsonDerivedType(typeof(telecommunications), typeDiscriminator: "telecommunications"));
 					typeInfo.PolymorphismOptions.DerivedTypes.Add(new System.Text.Json.Serialization.Metadata.JsonDerivedType(typeof(textContent), typeDiscriminator: "textContent"));
 					typeInfo.PolymorphismOptions.DerivedTypes.Add(new System.Text.Json.Serialization.Metadata.JsonDerivedType(typeof(timeIntervalsByDayOfWeek), typeDiscriminator: "timeIntervalsByDayOfWeek"));
-					typeInfo.PolymorphismOptions.DerivedTypes.Add(new System.Text.Json.Serialization.Metadata.JsonDerivedType(typeof(verticalUncertainty), typeDiscriminator: "verticalUncertainty"));
 					typeInfo.PolymorphismOptions.DerivedTypes.Add(new System.Text.Json.Serialization.Metadata.JsonDerivedType(typeof(vesselMeasurementsSpecification), typeDiscriminator: "vesselMeasurementsSpecification"));
 					typeInfo.PolymorphismOptions.DerivedTypes.Add(new System.Text.Json.Serialization.Metadata.JsonDerivedType(typeof(bearingInformation), typeDiscriminator: "bearingInformation"));
 					typeInfo.PolymorphismOptions.DerivedTypes.Add(new System.Text.Json.Serialization.Metadata.JsonDerivedType(typeof(graphic), typeDiscriminator: "graphic"));
 					typeInfo.PolymorphismOptions.DerivedTypes.Add(new System.Text.Json.Serialization.Metadata.JsonDerivedType(typeof(scheduleByDayOfWeek), typeDiscriminator: "scheduleByDayOfWeek"));
-					typeInfo.PolymorphismOptions.DerivedTypes.Add(new System.Text.Json.Serialization.Metadata.JsonDerivedType(typeof(spatialAccuracy), typeDiscriminator: "spatialAccuracy"));
 				}
 			});
 			jsonSerializerOptions.TypeInfoResolver = resolver;

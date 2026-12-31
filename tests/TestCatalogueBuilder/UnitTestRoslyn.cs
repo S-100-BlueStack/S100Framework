@@ -119,7 +119,7 @@ namespace TestAttributes
 
         [Fact]
         public void Test_S122_Build() {
-            var ps = XDocument.Load(System.IO.Path.Combine(this._iho, @"S-122-Product-Specification-Development\FC\122_FC_2.0.0.20260116.xml"));
+            var ps = XDocument.Load(System.IO.Path.Combine(this._iho, @"S-122-Product-Specification-Development\FC\122_FC_2.0.0.20260901.xml"));
 
             var roslyn = this.RoslynBuilder(ps);
 
@@ -130,7 +130,7 @@ namespace TestAttributes
 
         [Fact]
         public void Test_S123_Build() {
-            var ps = XDocument.Load(System.IO.Path.Combine(this._iho, @"S-123-Product-Specification-Development\FC\S-123_FC_Ed.2.0.0_20260118.xml"));
+            var ps = XDocument.Load(System.IO.Path.Combine(this._iho, @"S-123-Product-Specification-Development\FC\S-123_FC_Ed.2.0.0_20260901.xml"));
 
             var roslyn = this.RoslynBuilder(ps);
 
@@ -163,7 +163,7 @@ namespace TestAttributes
 
         [Fact]
         public void Test_S127_Build() {
-            var ps = XDocument.Load(System.IO.Path.Combine(this._iho, @"S-127-Product-Specification-Development\FC\127_FC_2.0.0.20251207.xml"));
+            var ps = XDocument.Load(System.IO.Path.Combine(this._iho, @"S-127-Product-Specification-Development\FC\127_FC_2.0.0.20260901.xml"));
 
             var roslyn = this.RoslynBuilder(ps);
 
@@ -185,7 +185,7 @@ namespace TestAttributes
 
         [Fact]
         public void Test_S131_Build() {
-            var ps = XDocument.Load(System.IO.Path.Combine(this._iho, @"S-131-Product-Specification-Development\FC\131_FC_2.0.0.20260107.xml"));
+            var ps = XDocument.Load(System.IO.Path.Combine(this._iho, @"S-131-Product-Specification-Development\FC\131_FC.xml"));
 
             var roslyn = this.RoslynBuilder(ps);
 
@@ -1159,7 +1159,10 @@ namespace TestAttributes
                 roslyn.AppendLine();
                 //var informationBindings = element.XPathSelectElements("S100FC:informationBinding", xmlNamespaceManager);
                 var informationBindings = host.informationBindings();
-                roslyn.AppendLine($"\t\tpublic static informationBindingDefinition[] informationBindingsDefinitions => [");
+                if (superType is not null)
+                    roslyn.AppendLine($"\t\tpublic static new informationBindingDefinition[] informationBindingsDefinitions => [.. {superType.Value}.informationBindingsDefinitions,");
+                else
+                    roslyn.AppendLine($"\t\tpublic static informationBindingDefinition[] informationBindingsDefinitions => [");
                 if (informationBindings.Any()) {
                     //roslyn.AppendLine("\t\t[JsonIgnore]");
                     //roslyn.AppendLine($"\t\tpublic override informationBindingDefinition[] informationBindingsCatalogue => {code}.informationBindingsCatalogue;");
@@ -1206,6 +1209,7 @@ namespace TestAttributes
                     roslyn.AppendLine($"\t\tpublic static informationBinding<InformationAssociation.{association}> {association} => new informationBinding<InformationAssociation.{association}> {{");
                     roslyn.AppendLine($"\t\t\troleType = \"{roleType}\",");
                     roslyn.AppendLine($"\t\t\trole = \"{role}\",");
+                    roslyn.AppendLine($"\t\t\tinformationType = \"{code}\",");
                     roslyn.AppendLine($"\t\t}};");
 
                     host.informationAssociationCreators.Add($"\"{code}::{association}\" => {code}.{association},");
@@ -1219,7 +1223,10 @@ namespace TestAttributes
                 roslyn.AppendLine($"\t\tpublic override featureBindingDefinition[] GetFeatureBindingsDefinitions() => {code}.featureBindingsDefinitions;");
                 roslyn.AppendLine();
                 var featureBindings = element.XPathSelectElements("S100FC:featureBinding", xmlNamespaceManager);
-                roslyn.AppendLine($"\t\tpublic static featureBindingDefinition[] featureBindingsDefinitions => [");
+                if (superType is not null)
+                    roslyn.AppendLine($"\t\tpublic static new featureBindingDefinition[] featureBindingsDefinitions => [.. {superType.Value}.featureBindingsDefinitions,");
+                else
+                    roslyn.AppendLine($"\t\tpublic static featureBindingDefinition[] featureBindingsDefinitions => [");
                 if (featureBindings.Any()) {
                     //roslyn.AppendLine("\t\t[JsonIgnore]");
                     //roslyn.AppendLine($"\t\tpublic override featureBindingDefinition[] featureBindingsCatalogue => [");
@@ -1250,6 +1257,7 @@ namespace TestAttributes
                         roslyn.AppendLine($"\t\t\t\t\tCreateInstance = () => new featureBinding<FeatureAssociation.{association}>() {{");
                         roslyn.AppendLine($"\t\t\t\t\t\troleType = \"{roleType}\",");
                         roslyn.AppendLine($"\t\t\t\t\t\trole = \"{role}\",");
+                        roslyn.AppendLine($"\t\t\t\t\t\tfeatureType = \"{code}\",");
                         roslyn.AppendLine($"\t\t\t\t\t}},");
 
                         roslyn.AppendLine($"\t\t\t\t}},");
@@ -1269,6 +1277,7 @@ namespace TestAttributes
 
                         if (knownBindings.Contains(association)) continue;
                         knownBindings.Add(association);
+
                         roslyn.AppendLine($"\t\tpublic static featureBinding<FeatureAssociation.{association}> {association}(string role) => new featureBinding<FeatureAssociation.{association}> {{");
                         roslyn.AppendLine($"\t\t\troleType = featureBindingsDefinitions.Single(binding => binding.association.Equals(\"{association}\") && binding.role.Equals(role)).roleType,");
                         roslyn.AppendLine($"\t\t\trole = role,");

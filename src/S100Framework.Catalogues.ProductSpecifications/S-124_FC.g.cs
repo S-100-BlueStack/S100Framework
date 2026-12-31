@@ -2012,6 +2012,7 @@ namespace S100FC.S124.InformationTypes
 		public static informationBinding<InformationAssociation.navwarnReferences> navwarnReferences => new informationBinding<InformationAssociation.navwarnReferences> {
 			roleType = "association",
 			role = "theWarning",
+			informationType = "References",
 		};
 
 		#endregion
@@ -2167,6 +2168,7 @@ namespace S100FC.S124.InformationTypes
 		public static informationBinding<InformationAssociation.navwarnReferences> navwarnReferences => new informationBinding<InformationAssociation.navwarnReferences> {
 			roleType = "association",
 			role = "theReferences",
+			informationType = "NavwarnPreamble",
 		};
 
 		#endregion
@@ -2336,6 +2338,7 @@ namespace S100FC.S124.FeatureTypes
 		public static informationBinding<InformationAssociation.navwarnPreambleContent> navwarnPreambleContent => new informationBinding<InformationAssociation.navwarnPreambleContent> {
 			roleType = "association",
 			role = "header",
+			informationType = "NavwarnPart",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => NavwarnPart.featureBindingsDefinitions;
@@ -2351,6 +2354,7 @@ namespace S100FC.S124.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.areaAffected>() {
 						roleType = "association",
 						role = "affects",
+						featureType = "NavwarnPart",
 					},
 				},
 				new featureBindingDefinition {
@@ -2363,6 +2367,7 @@ namespace S100FC.S124.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "thePositionProvider",
+						featureType = "NavwarnPart",
 					},
 				},
 			];
@@ -2413,6 +2418,7 @@ namespace S100FC.S124.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.areaAffected>() {
 						roleType = "association",
 						role = "impacts",
+						featureType = "NavwarnAreaAffected",
 					},
 				},
 			];
@@ -2526,6 +2532,7 @@ namespace S100FC.S124.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "TextPlacement",
 					},
 				},
 			];

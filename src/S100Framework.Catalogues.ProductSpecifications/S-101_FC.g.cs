@@ -8610,6 +8610,7 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "QualityOfNonBathymetricData",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => QualityOfNonBathymetricData.featureBindingsDefinitions;
@@ -8625,6 +8626,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "QualityOfNonBathymetricData",
 					},
 				},
 			];
@@ -8752,6 +8754,7 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "DataCoverage",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => DataCoverage.featureBindingsDefinitions;
@@ -8843,6 +8846,7 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "NavigationalSystemOfMarks",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => NavigationalSystemOfMarks.featureBindingsDefinitions;
@@ -8858,6 +8862,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "NavigationalSystemOfMarks",
 					},
 				},
 			];
@@ -8974,6 +8979,7 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "LocalDirectionOfBuoyage",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => LocalDirectionOfBuoyage.featureBindingsDefinitions;
@@ -8989,6 +8995,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "LocalDirectionOfBuoyage",
 					},
 				},
 			];
@@ -9178,10 +9185,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.QualityOfBathymetricDataComposition> QualityOfBathymetricDataComposition => new informationBinding<InformationAssociation.QualityOfBathymetricDataComposition> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "QualityOfBathymetricData",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "QualityOfBathymetricData",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => QualityOfBathymetricData.featureBindingsDefinitions;
@@ -9197,6 +9206,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "QualityOfBathymetricData",
 					},
 				},
 			];
@@ -9289,6 +9299,7 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SoundingDatum",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SoundingDatum.featureBindingsDefinitions;
@@ -9304,6 +9315,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SoundingDatum",
 					},
 				},
 			];
@@ -9396,6 +9408,7 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "VerticalDatumOfData",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => VerticalDatumOfData.featureBindingsDefinitions;
@@ -9411,6 +9424,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "VerticalDatumOfData",
 					},
 				},
 			];
@@ -9686,6 +9700,7 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "QualityOfSurvey",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => QualityOfSurvey.featureBindingsDefinitions;
@@ -9701,6 +9716,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "QualityOfSurvey",
 					},
 				},
 			];
@@ -9841,6 +9857,7 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "UpdateInformation",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => UpdateInformation.featureBindingsDefinitions;
@@ -9856,6 +9873,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdateAggregation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "UpdateInformation",
 					},
 				},
 				new featureBindingDefinition {
@@ -9868,6 +9886,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdateAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "UpdateInformation",
 					},
 				},
 				new featureBindingDefinition {
@@ -9880,6 +9899,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdatedObject",
+						featureType = "UpdateInformation",
 					},
 				},
 				new featureBindingDefinition {
@@ -9892,6 +9912,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "UpdateInformation",
 					},
 				},
 			];
@@ -10035,10 +10056,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "MagneticVariation",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "MagneticVariation",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => MagneticVariation.featureBindingsDefinitions;
@@ -10054,6 +10077,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "MagneticVariation",
 					},
 				},
 			];
@@ -10193,10 +10217,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "LocalMagneticAnomaly",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "LocalMagneticAnomaly",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => LocalMagneticAnomaly.featureBindingsDefinitions;
@@ -10212,6 +10238,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "LocalMagneticAnomaly",
 					},
 				},
 				new featureBindingDefinition {
@@ -10224,6 +10251,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "LocalMagneticAnomaly",
 					},
 				},
 			];
@@ -10419,10 +10447,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Coastline",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Coastline",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Coastline.featureBindingsDefinitions;
@@ -10438,6 +10468,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Coastline",
 					},
 				},
 				new featureBindingDefinition {
@@ -10450,6 +10481,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Coastline",
 					},
 				},
 			];
@@ -10607,10 +10639,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "LandArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "LandArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => LandArea.featureBindingsDefinitions;
@@ -10626,6 +10660,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.IslandAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "LandArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -10638,6 +10673,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "LandArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -10650,6 +10686,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "LandArea",
 					},
 				},
 			];
@@ -10773,10 +10810,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "IslandGroup",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "IslandGroup",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => IslandGroup.featureBindingsDefinitions;
@@ -10792,6 +10831,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.IslandAggregation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "IslandGroup",
 					},
 				},
 				new featureBindingDefinition {
@@ -10804,6 +10844,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.IslandAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "IslandGroup",
 					},
 				},
 				new featureBindingDefinition {
@@ -10816,6 +10857,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "IslandGroup",
 					},
 				},
 				new featureBindingDefinition {
@@ -10828,6 +10870,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "IslandGroup",
 					},
 				},
 			];
@@ -10976,10 +11019,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "LandElevation",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "LandElevation",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => LandElevation.featureBindingsDefinitions;
@@ -10995,6 +11040,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "LandElevation",
 					},
 				},
 				new featureBindingDefinition {
@@ -11007,6 +11053,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "LandElevation",
 					},
 				},
 			];
@@ -11139,10 +11186,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "River",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "River",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => River.featureBindingsDefinitions;
@@ -11158,6 +11207,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "River",
 					},
 				},
 				new featureBindingDefinition {
@@ -11170,6 +11220,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "River",
 					},
 				},
 			];
@@ -11301,10 +11352,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Rapids",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Rapids",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Rapids.featureBindingsDefinitions;
@@ -11320,6 +11373,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Rapids",
 					},
 				},
 				new featureBindingDefinition {
@@ -11332,6 +11386,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Rapids",
 					},
 				},
 			];
@@ -11476,10 +11531,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Waterfall",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Waterfall",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Waterfall.featureBindingsDefinitions;
@@ -11495,6 +11552,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Waterfall",
 					},
 				},
 				new featureBindingDefinition {
@@ -11507,6 +11565,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Waterfall",
 					},
 				},
 			];
@@ -11651,10 +11710,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Lake",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Lake",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Lake.featureBindingsDefinitions;
@@ -11670,6 +11731,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Lake",
 					},
 				},
 				new featureBindingDefinition {
@@ -11682,6 +11744,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Lake",
 					},
 				},
 			];
@@ -11840,10 +11903,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "LandRegion",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "LandRegion",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => LandRegion.featureBindingsDefinitions;
@@ -11859,6 +11924,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "LandRegion",
 					},
 				},
 				new featureBindingDefinition {
@@ -11871,6 +11937,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "LandRegion",
 					},
 				},
 			];
@@ -12052,10 +12119,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Vegetation",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Vegetation",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Vegetation.featureBindingsDefinitions;
@@ -12071,6 +12140,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Vegetation",
 					},
 				},
 				new featureBindingDefinition {
@@ -12083,6 +12153,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Vegetation",
 					},
 				},
 			];
@@ -12301,10 +12372,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "IceArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "IceArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => IceArea.featureBindingsDefinitions;
@@ -12320,6 +12393,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "IceArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -12332,6 +12406,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "IceArea",
 					},
 				},
 			];
@@ -12515,10 +12590,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SlopingGround",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SlopingGround",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SlopingGround.featureBindingsDefinitions;
@@ -12534,6 +12611,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SlopingGround",
 					},
 				},
 				new featureBindingDefinition {
@@ -12546,6 +12624,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SlopingGround",
 					},
 				},
 			];
@@ -12741,10 +12820,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SlopeTopline",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SlopeTopline",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SlopeTopline.featureBindingsDefinitions;
@@ -12760,6 +12841,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SlopeTopline",
 					},
 				},
 				new featureBindingDefinition {
@@ -12772,6 +12854,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SlopeTopline",
 					},
 				},
 			];
@@ -12891,10 +12974,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Tideway",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Tideway",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Tideway.featureBindingsDefinitions;
@@ -12910,6 +12995,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Tideway",
 					},
 				},
 				new featureBindingDefinition {
@@ -12922,6 +13008,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Tideway",
 					},
 				},
 			];
@@ -13140,10 +13227,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "BuiltUpArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "BuiltUpArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => BuiltUpArea.featureBindingsDefinitions;
@@ -13159,6 +13248,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "BuiltUpArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -13171,6 +13261,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "BuiltUpArea",
 					},
 				},
 			];
@@ -13490,10 +13581,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Building",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Building",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Building.featureBindingsDefinitions;
@@ -13509,6 +13602,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "Building",
 					},
 				},
 				new featureBindingDefinition {
@@ -13521,6 +13615,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Building",
 					},
 				},
 				new featureBindingDefinition {
@@ -13533,6 +13628,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Building",
 					},
 				},
 				new featureBindingDefinition {
@@ -13545,6 +13641,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Building",
 					},
 				},
 				new featureBindingDefinition {
@@ -13557,6 +13654,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Building",
 					},
 				},
 			];
@@ -13751,10 +13849,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "AirportAirfield",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "AirportAirfield",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => AirportAirfield.featureBindingsDefinitions;
@@ -13770,6 +13870,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "AirportAirfield",
 					},
 				},
 				new featureBindingDefinition {
@@ -13782,6 +13883,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "AirportAirfield",
 					},
 				},
 			];
@@ -13964,10 +14066,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Runway",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Runway",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Runway.featureBindingsDefinitions;
@@ -13983,6 +14087,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Runway",
 					},
 				},
 				new featureBindingDefinition {
@@ -13995,6 +14100,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Runway",
 					},
 				},
 			];
@@ -14177,10 +14283,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Helipad",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Helipad",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Helipad.featureBindingsDefinitions;
@@ -14196,6 +14304,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "composition",
 						role = "theStructure",
+						featureType = "Helipad",
 					},
 				},
 				new featureBindingDefinition {
@@ -14208,6 +14317,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Helipad",
 					},
 				},
 				new featureBindingDefinition {
@@ -14220,6 +14330,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Helipad",
 					},
 				},
 			];
@@ -14532,10 +14643,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Bridge",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Bridge",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Bridge.featureBindingsDefinitions;
@@ -14551,6 +14664,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.BridgeAggregation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "Bridge",
 					},
 				},
 				new featureBindingDefinition {
@@ -14563,6 +14677,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "Bridge",
 					},
 				},
 				new featureBindingDefinition {
@@ -14575,6 +14690,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Bridge",
 					},
 				},
 				new featureBindingDefinition {
@@ -14587,6 +14703,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Bridge",
 					},
 				},
 				new featureBindingDefinition {
@@ -14599,6 +14716,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Bridge",
 					},
 				},
 			];
@@ -14785,10 +14903,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SpanFixed",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SpanFixed",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SpanFixed.featureBindingsDefinitions;
@@ -14804,6 +14924,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.BridgeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "SpanFixed",
 					},
 				},
 				new featureBindingDefinition {
@@ -14816,6 +14937,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "SpanFixed",
 					},
 				},
 				new featureBindingDefinition {
@@ -14828,6 +14950,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "SpanFixed",
 					},
 				},
 				new featureBindingDefinition {
@@ -14840,6 +14963,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SpanFixed",
 					},
 				},
 				new featureBindingDefinition {
@@ -14852,6 +14976,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SpanFixed",
 					},
 				},
 			];
@@ -15044,10 +15169,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SpanOpening",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SpanOpening",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SpanOpening.featureBindingsDefinitions;
@@ -15063,6 +15190,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.BridgeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "SpanOpening",
 					},
 				},
 				new featureBindingDefinition {
@@ -15075,6 +15203,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "SpanOpening",
 					},
 				},
 				new featureBindingDefinition {
@@ -15087,6 +15216,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "SpanOpening",
 					},
 				},
 				new featureBindingDefinition {
@@ -15099,6 +15229,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SpanOpening",
 					},
 				},
 				new featureBindingDefinition {
@@ -15111,6 +15242,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SpanOpening",
 					},
 				},
 			];
@@ -15454,10 +15586,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Conveyor",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Conveyor",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Conveyor.featureBindingsDefinitions;
@@ -15473,6 +15607,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "Conveyor",
 					},
 				},
 				new featureBindingDefinition {
@@ -15485,6 +15620,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Conveyor",
 					},
 				},
 				new featureBindingDefinition {
@@ -15497,6 +15633,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Conveyor",
 					},
 				},
 				new featureBindingDefinition {
@@ -15509,6 +15646,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Conveyor",
 					},
 				},
 			];
@@ -15785,10 +15923,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "CableOverhead",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "CableOverhead",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => CableOverhead.featureBindingsDefinitions;
@@ -15804,6 +15944,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "CableOverhead",
 					},
 				},
 				new featureBindingDefinition {
@@ -15816,6 +15957,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "CableOverhead",
 					},
 				},
 				new featureBindingDefinition {
@@ -15828,6 +15970,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "CableOverhead",
 					},
 				},
 			];
@@ -16089,10 +16232,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "PipelineOverhead",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "PipelineOverhead",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => PipelineOverhead.featureBindingsDefinitions;
@@ -16108,6 +16253,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "PipelineOverhead",
 					},
 				},
 				new featureBindingDefinition {
@@ -16120,6 +16266,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "PipelineOverhead",
 					},
 				},
 				new featureBindingDefinition {
@@ -16132,6 +16279,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "PipelineOverhead",
 					},
 				},
 				new featureBindingDefinition {
@@ -16144,6 +16292,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "PipelineOverhead",
 					},
 				},
 			];
@@ -16459,10 +16608,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "PylonBridgeSupport",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "PylonBridgeSupport",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => PylonBridgeSupport.featureBindingsDefinitions;
@@ -16478,6 +16629,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.BridgeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "PylonBridgeSupport",
 					},
 				},
 				new featureBindingDefinition {
@@ -16490,6 +16642,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RoofedStructureAggregation>() {
 						roleType = "aggregation",
 						role = "theRoofedStructure",
+						featureType = "PylonBridgeSupport",
 					},
 				},
 				new featureBindingDefinition {
@@ -16502,6 +16655,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "PylonBridgeSupport",
 					},
 				},
 				new featureBindingDefinition {
@@ -16514,6 +16668,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "PylonBridgeSupport",
 					},
 				},
 				new featureBindingDefinition {
@@ -16526,6 +16681,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "PylonBridgeSupport",
 					},
 				},
 				new featureBindingDefinition {
@@ -16538,6 +16694,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "PylonBridgeSupport",
 					},
 				},
 			];
@@ -16824,10 +16981,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "FenceWall",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "FenceWall",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => FenceWall.featureBindingsDefinitions;
@@ -16843,6 +17002,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "FenceWall",
 					},
 				},
 				new featureBindingDefinition {
@@ -16855,6 +17015,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "FenceWall",
 					},
 				},
 			];
@@ -17024,10 +17185,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Railway",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Railway",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Railway.featureBindingsDefinitions;
@@ -17043,6 +17206,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Railway",
 					},
 				},
 				new featureBindingDefinition {
@@ -17055,6 +17219,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Railway",
 					},
 				},
 			];
@@ -17238,10 +17403,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Road",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Road",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Road.featureBindingsDefinitions;
@@ -17257,6 +17424,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Road",
 					},
 				},
 				new featureBindingDefinition {
@@ -17269,6 +17437,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Road",
 					},
 				},
 			];
@@ -17475,10 +17644,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Tunnel",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Tunnel",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Tunnel.featureBindingsDefinitions;
@@ -17494,6 +17665,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Tunnel",
 					},
 				},
 				new featureBindingDefinition {
@@ -17506,6 +17678,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Tunnel",
 					},
 				},
 			];
@@ -17838,10 +18011,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Landmark",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Landmark",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Landmark.featureBindingsDefinitions;
@@ -17857,6 +18032,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "Landmark",
 					},
 				},
 				new featureBindingDefinition {
@@ -17869,6 +18045,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Landmark",
 					},
 				},
 				new featureBindingDefinition {
@@ -17881,6 +18058,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Landmark",
 					},
 				},
 				new featureBindingDefinition {
@@ -17893,6 +18071,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "Landmark",
 					},
 				},
 				new featureBindingDefinition {
@@ -17905,6 +18084,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Landmark",
 					},
 				},
 				new featureBindingDefinition {
@@ -17917,6 +18097,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Landmark",
 					},
 				},
 			];
@@ -18265,10 +18446,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SiloTank",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SiloTank",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SiloTank.featureBindingsDefinitions;
@@ -18284,6 +18467,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "SiloTank",
 					},
 				},
 				new featureBindingDefinition {
@@ -18296,6 +18480,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "SiloTank",
 					},
 				},
 				new featureBindingDefinition {
@@ -18308,6 +18493,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "SiloTank",
 					},
 				},
 				new featureBindingDefinition {
@@ -18320,6 +18506,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SiloTank",
 					},
 				},
 				new featureBindingDefinition {
@@ -18332,6 +18519,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SiloTank",
 					},
 				},
 			];
@@ -18687,10 +18875,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "WindTurbine",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "WindTurbine",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => WindTurbine.featureBindingsDefinitions;
@@ -18706,6 +18896,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "WindTurbine",
 					},
 				},
 				new featureBindingDefinition {
@@ -18718,6 +18909,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "WindTurbine",
 					},
 				},
 				new featureBindingDefinition {
@@ -18730,6 +18922,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "WindTurbine",
 					},
 				},
 				new featureBindingDefinition {
@@ -18742,6 +18935,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "WindTurbine",
 					},
 				},
 			];
@@ -19006,10 +19200,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "FortifiedStructure",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "FortifiedStructure",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => FortifiedStructure.featureBindingsDefinitions;
@@ -19025,6 +19221,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "FortifiedStructure",
 					},
 				},
 				new featureBindingDefinition {
@@ -19037,6 +19234,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "FortifiedStructure",
 					},
 				},
 				new featureBindingDefinition {
@@ -19049,6 +19247,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "FortifiedStructure",
 					},
 				},
 				new featureBindingDefinition {
@@ -19061,6 +19260,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "FortifiedStructure",
 					},
 				},
 				new featureBindingDefinition {
@@ -19073,6 +19273,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "FortifiedStructure",
 					},
 				},
 			];
@@ -19353,10 +19554,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "ProductionStorageArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "ProductionStorageArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => ProductionStorageArea.featureBindingsDefinitions;
@@ -19372,6 +19575,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "ProductionStorageArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -19384,6 +19588,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "ProductionStorageArea",
 					},
 				},
 			];
@@ -19529,10 +19734,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Checkpoint",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Checkpoint",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Checkpoint.featureBindingsDefinitions;
@@ -19548,6 +19755,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Checkpoint",
 					},
 				},
 				new featureBindingDefinition {
@@ -19560,6 +19768,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Checkpoint",
 					},
 				},
 			];
@@ -19840,10 +20049,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Hulk",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Hulk",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Hulk.featureBindingsDefinitions;
@@ -19859,6 +20070,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "Hulk",
 					},
 				},
 				new featureBindingDefinition {
@@ -19871,6 +20083,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Hulk",
 					},
 				},
 				new featureBindingDefinition {
@@ -19883,6 +20096,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Hulk",
 					},
 				},
 				new featureBindingDefinition {
@@ -19895,6 +20109,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Hulk",
 					},
 				},
 			];
@@ -20172,10 +20387,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Pile",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Pile",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Pile.featureBindingsDefinitions;
@@ -20191,6 +20408,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "Pile",
 					},
 				},
 				new featureBindingDefinition {
@@ -20203,6 +20421,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Pile",
 					},
 				},
 				new featureBindingDefinition {
@@ -20215,6 +20434,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Pile",
 					},
 				},
 				new featureBindingDefinition {
@@ -20227,6 +20447,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "Pile",
 					},
 				},
 				new featureBindingDefinition {
@@ -20239,6 +20460,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Pile",
 					},
 				},
 				new featureBindingDefinition {
@@ -20251,6 +20473,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Pile",
 					},
 				},
 			];
@@ -20485,10 +20708,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Dyke",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Dyke",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Dyke.featureBindingsDefinitions;
@@ -20504,6 +20729,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Dyke",
 					},
 				},
 				new featureBindingDefinition {
@@ -20516,6 +20742,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Dyke",
 					},
 				},
 			];
@@ -20835,10 +21062,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "ShorelineConstruction",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "ShorelineConstruction",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => ShorelineConstruction.featureBindingsDefinitions;
@@ -20854,6 +21083,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "ShorelineConstruction",
 					},
 				},
 				new featureBindingDefinition {
@@ -20866,6 +21096,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "ShorelineConstruction",
 					},
 				},
 				new featureBindingDefinition {
@@ -20878,6 +21109,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "ShorelineConstruction",
 					},
 				},
 				new featureBindingDefinition {
@@ -20890,6 +21122,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "ShorelineConstruction",
 					},
 				},
 			];
@@ -21266,10 +21499,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "StructureOverNavigableWater",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "StructureOverNavigableWater",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => StructureOverNavigableWater.featureBindingsDefinitions;
@@ -21285,6 +21520,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "StructureOverNavigableWater",
 					},
 				},
 				new featureBindingDefinition {
@@ -21297,6 +21533,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RoofedStructureAggregation>() {
 						roleType = "association",
 						role = "theSupport",
+						featureType = "StructureOverNavigableWater",
 					},
 				},
 				new featureBindingDefinition {
@@ -21309,6 +21546,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "StructureOverNavigableWater",
 					},
 				},
 				new featureBindingDefinition {
@@ -21321,6 +21559,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "StructureOverNavigableWater",
 					},
 				},
 				new featureBindingDefinition {
@@ -21333,6 +21572,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "StructureOverNavigableWater",
 					},
 				},
 			];
@@ -21528,10 +21768,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Causeway",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Causeway",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Causeway.featureBindingsDefinitions;
@@ -21547,6 +21789,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Causeway",
 					},
 				},
 				new featureBindingDefinition {
@@ -21559,6 +21802,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Causeway",
 					},
 				},
 			];
@@ -21765,10 +22009,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Canal",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Canal",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Canal.featureBindingsDefinitions;
@@ -21784,6 +22030,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Canal",
 					},
 				},
 				new featureBindingDefinition {
@@ -21796,6 +22043,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Canal",
 					},
 				},
 			];
@@ -21951,10 +22199,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "DistanceMark",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "DistanceMark",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => DistanceMark.featureBindingsDefinitions;
@@ -21970,6 +22220,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "composition",
 						role = "theStructure",
+						featureType = "DistanceMark",
 					},
 				},
 				new featureBindingDefinition {
@@ -21982,6 +22233,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "DistanceMark",
 					},
 				},
 				new featureBindingDefinition {
@@ -21994,6 +22246,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "DistanceMark",
 					},
 				},
 			];
@@ -22243,10 +22496,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Gate",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Gate",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Gate.featureBindingsDefinitions;
@@ -22262,6 +22517,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Gate",
 					},
 				},
 				new featureBindingDefinition {
@@ -22274,6 +22530,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Gate",
 					},
 				},
 			];
@@ -22545,10 +22802,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Dam",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Dam",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Dam.featureBindingsDefinitions;
@@ -22564,6 +22823,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Dam",
 					},
 				},
 				new featureBindingDefinition {
@@ -22576,6 +22836,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Dam",
 					},
 				},
 			];
@@ -22894,10 +23155,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Crane",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Crane",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Crane.featureBindingsDefinitions;
@@ -22913,6 +23176,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "Crane",
 					},
 				},
 				new featureBindingDefinition {
@@ -22925,6 +23189,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Crane",
 					},
 				},
 				new featureBindingDefinition {
@@ -22937,6 +23202,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Crane",
 					},
 				},
 				new featureBindingDefinition {
@@ -22949,6 +23215,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Crane",
 					},
 				},
 			];
@@ -23199,10 +23466,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Berth",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Berth",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Berth.featureBindingsDefinitions;
@@ -23218,6 +23487,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.MooringTrotAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Berth",
 					},
 				},
 				new featureBindingDefinition {
@@ -23230,6 +23500,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Berth",
 					},
 				},
 				new featureBindingDefinition {
@@ -23242,6 +23513,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Berth",
 					},
 				},
 			];
@@ -23552,10 +23824,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Dolphin",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Dolphin",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Dolphin.featureBindingsDefinitions;
@@ -23571,6 +23845,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "Dolphin",
 					},
 				},
 				new featureBindingDefinition {
@@ -23583,6 +23858,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Dolphin",
 					},
 				},
 				new featureBindingDefinition {
@@ -23595,6 +23871,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Dolphin",
 					},
 				},
 				new featureBindingDefinition {
@@ -23607,6 +23884,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Dolphin",
 					},
 				},
 				new featureBindingDefinition {
@@ -23619,6 +23897,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Dolphin",
 					},
 				},
 			];
@@ -23824,10 +24103,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Bollard",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Bollard",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Bollard.featureBindingsDefinitions;
@@ -23843,6 +24124,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "composition",
 						role = "theStructure",
+						featureType = "Bollard",
 					},
 				},
 				new featureBindingDefinition {
@@ -23855,6 +24137,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Bollard",
 					},
 				},
 				new featureBindingDefinition {
@@ -23867,6 +24150,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Bollard",
 					},
 				},
 			];
@@ -24137,10 +24421,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "DryDock",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "DryDock",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => DryDock.featureBindingsDefinitions;
@@ -24156,6 +24442,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "DryDock",
 					},
 				},
 				new featureBindingDefinition {
@@ -24168,6 +24455,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "DryDock",
 					},
 				},
 			];
@@ -24484,10 +24772,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "FloatingDock",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "FloatingDock",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => FloatingDock.featureBindingsDefinitions;
@@ -24503,6 +24793,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "FloatingDock",
 					},
 				},
 				new featureBindingDefinition {
@@ -24515,6 +24806,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "FloatingDock",
 					},
 				},
 				new featureBindingDefinition {
@@ -24527,6 +24819,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "FloatingDock",
 					},
 				},
 				new featureBindingDefinition {
@@ -24539,6 +24832,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "FloatingDock",
 					},
 				},
 			];
@@ -24765,10 +25059,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Pontoon",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Pontoon",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Pontoon.featureBindingsDefinitions;
@@ -24784,6 +25080,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.BridgeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Pontoon",
 					},
 				},
 				new featureBindingDefinition {
@@ -24796,6 +25093,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "Pontoon",
 					},
 				},
 				new featureBindingDefinition {
@@ -24808,6 +25106,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Pontoon",
 					},
 				},
 				new featureBindingDefinition {
@@ -24820,6 +25119,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Pontoon",
 					},
 				},
 				new featureBindingDefinition {
@@ -24832,6 +25132,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Pontoon",
 					},
 				},
 			];
@@ -25074,10 +25375,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "DockArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "DockArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => DockArea.featureBindingsDefinitions;
@@ -25093,6 +25396,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "DockArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -25105,6 +25409,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "DockArea",
 					},
 				},
 			];
@@ -25299,10 +25604,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Gridiron",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Gridiron",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Gridiron.featureBindingsDefinitions;
@@ -25318,6 +25625,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Gridiron",
 					},
 				},
 				new featureBindingDefinition {
@@ -25330,6 +25638,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Gridiron",
 					},
 				},
 			];
@@ -25522,10 +25831,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "LockBasin",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "LockBasin",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => LockBasin.featureBindingsDefinitions;
@@ -25541,6 +25852,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "LockBasin",
 					},
 				},
 				new featureBindingDefinition {
@@ -25553,6 +25865,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "LockBasin",
 					},
 				},
 			];
@@ -25684,10 +25997,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "MooringTrot",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "MooringTrot",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => MooringTrot.featureBindingsDefinitions;
@@ -25703,6 +26018,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.MooringTrotAggregation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "MooringTrot",
 					},
 				},
 				new featureBindingDefinition {
@@ -25715,6 +26031,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "MooringTrot",
 					},
 				},
 				new featureBindingDefinition {
@@ -25727,6 +26044,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "MooringTrot",
 					},
 				},
 			];
@@ -25863,10 +26181,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SeaAreaNamedWaterArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SeaAreaNamedWaterArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SeaAreaNamedWaterArea.featureBindingsDefinitions;
@@ -25882,6 +26202,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SeaAreaNamedWaterArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -25894,6 +26215,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SeaAreaNamedWaterArea",
 					},
 				},
 			];
@@ -26062,10 +26384,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "TidalStreamFloodEbb",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "TidalStreamFloodEbb",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => TidalStreamFloodEbb.featureBindingsDefinitions;
@@ -26081,6 +26405,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "TidalStreamFloodEbb",
 					},
 				},
 				new featureBindingDefinition {
@@ -26093,6 +26418,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "TidalStreamFloodEbb",
 					},
 				},
 			];
@@ -26273,10 +26599,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "CurrentNonGravitational",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "CurrentNonGravitational",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => CurrentNonGravitational.featureBindingsDefinitions;
@@ -26292,6 +26620,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "CurrentNonGravitational",
 					},
 				},
 				new featureBindingDefinition {
@@ -26304,6 +26633,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "CurrentNonGravitational",
 					},
 				},
 			];
@@ -26436,10 +26766,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "WaterTurbulence",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "WaterTurbulence",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => WaterTurbulence.featureBindingsDefinitions;
@@ -26455,6 +26787,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "WaterTurbulence",
 					},
 				},
 				new featureBindingDefinition {
@@ -26467,6 +26800,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "WaterTurbulence",
 					},
 				},
 			];
@@ -26622,10 +26956,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "TidalStreamPanelData",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "TidalStreamPanelData",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => TidalStreamPanelData.featureBindingsDefinitions;
@@ -26641,6 +26977,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "TidalStreamPanelData",
 					},
 				},
 				new featureBindingDefinition {
@@ -26653,6 +26990,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "TidalStreamPanelData",
 					},
 				},
 			];
@@ -26823,10 +27161,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Sounding",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Sounding",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Sounding.featureBindingsDefinitions;
@@ -26842,6 +27182,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Sounding",
 					},
 				},
 				new featureBindingDefinition {
@@ -26854,6 +27195,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Sounding",
 					},
 				},
 			];
@@ -27072,10 +27414,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "DredgedArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "DredgedArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => DredgedArea.featureBindingsDefinitions;
@@ -27091,6 +27435,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "DredgedArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -27103,6 +27448,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "DredgedArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -27115,6 +27461,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "DredgedArea",
 					},
 				},
 			];
@@ -27250,10 +27597,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SweptArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SweptArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SweptArea.featureBindingsDefinitions;
@@ -27269,6 +27618,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "SweptArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -27281,6 +27631,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SweptArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -27293,6 +27644,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SweptArea",
 					},
 				},
 			];
@@ -27416,10 +27768,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "DepthContour",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "DepthContour",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => DepthContour.featureBindingsDefinitions;
@@ -27435,6 +27789,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "DepthContour",
 					},
 				},
 			];
@@ -27550,10 +27905,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "DepthArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "DepthArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => DepthArea.featureBindingsDefinitions;
@@ -27569,6 +27926,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "DepthArea",
 					},
 				},
 			];
@@ -27685,10 +28043,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "DepthNoBottomFound",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "DepthNoBottomFound",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => DepthNoBottomFound.featureBindingsDefinitions;
@@ -27704,6 +28064,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "DepthNoBottomFound",
 					},
 				},
 			];
@@ -27795,10 +28156,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "UnsurveyedArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "UnsurveyedArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => UnsurveyedArea.featureBindingsDefinitions;
@@ -27814,6 +28177,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "UnsurveyedArea",
 					},
 				},
 			];
@@ -27954,10 +28318,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SeabedArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SeabedArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SeabedArea.featureBindingsDefinitions;
@@ -27973,6 +28339,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SeabedArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -27985,6 +28352,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SeabedArea",
 					},
 				},
 			];
@@ -28117,10 +28485,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "WeedKelp",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "WeedKelp",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => WeedKelp.featureBindingsDefinitions;
@@ -28136,6 +28506,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "WeedKelp",
 					},
 				},
 				new featureBindingDefinition {
@@ -28148,6 +28519,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "WeedKelp",
 					},
 				},
 			];
@@ -28267,10 +28639,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Seagrass",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Seagrass",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Seagrass.featureBindingsDefinitions;
@@ -28286,6 +28660,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Seagrass",
 					},
 				},
 				new featureBindingDefinition {
@@ -28298,6 +28673,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Seagrass",
 					},
 				},
 			];
@@ -28417,10 +28793,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Sandwave",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Sandwave",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Sandwave.featureBindingsDefinitions;
@@ -28436,6 +28814,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Sandwave",
 					},
 				},
 			];
@@ -28551,10 +28930,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Spring",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Spring",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Spring.featureBindingsDefinitions;
@@ -28570,6 +28951,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Spring",
 					},
 				},
 				new featureBindingDefinition {
@@ -28582,6 +28964,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Spring",
 					},
 				},
 			];
@@ -28827,10 +29210,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "UnderwaterAwashRock",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "UnderwaterAwashRock",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => UnderwaterAwashRock.featureBindingsDefinitions;
@@ -28846,6 +29231,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "UnderwaterAwashRock",
 					},
 				},
 				new featureBindingDefinition {
@@ -28858,6 +29244,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "UnderwaterAwashRock",
 					},
 				},
 			];
@@ -29160,10 +29547,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Wreck",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Wreck",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Wreck.featureBindingsDefinitions;
@@ -29179,6 +29568,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "Wreck",
 					},
 				},
 				new featureBindingDefinition {
@@ -29191,6 +29581,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Wreck",
 					},
 				},
 				new featureBindingDefinition {
@@ -29203,6 +29594,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Wreck",
 					},
 				},
 			];
@@ -29535,10 +29927,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Obstruction",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Obstruction",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Obstruction.featureBindingsDefinitions;
@@ -29554,6 +29948,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.MooringTrotAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Obstruction",
 					},
 				},
 				new featureBindingDefinition {
@@ -29566,6 +29961,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Obstruction",
 					},
 				},
 				new featureBindingDefinition {
@@ -29578,6 +29974,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Obstruction",
 					},
 				},
 			];
@@ -29784,10 +30181,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "FoulGround",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "FoulGround",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => FoulGround.featureBindingsDefinitions;
@@ -29803,6 +30202,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "FoulGround",
 					},
 				},
 				new featureBindingDefinition {
@@ -29815,6 +30215,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "FoulGround",
 					},
 				},
 			];
@@ -29934,10 +30335,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "DiscolouredWater",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "DiscolouredWater",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => DiscolouredWater.featureBindingsDefinitions;
@@ -29953,6 +30356,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "DiscolouredWater",
 					},
 				},
 			];
@@ -30143,10 +30547,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "FishingFacility",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "FishingFacility",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => FishingFacility.featureBindingsDefinitions;
@@ -30162,6 +30568,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "FishingFacility",
 					},
 				},
 				new featureBindingDefinition {
@@ -30174,6 +30581,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "FishingFacility",
 					},
 				},
 				new featureBindingDefinition {
@@ -30186,6 +30594,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "FishingFacility",
 					},
 				},
 				new featureBindingDefinition {
@@ -30198,6 +30607,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "FishingFacility",
 					},
 				},
 			];
@@ -30487,10 +30897,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "MarineFarmCulture",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "MarineFarmCulture",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => MarineFarmCulture.featureBindingsDefinitions;
@@ -30506,6 +30918,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "MarineFarmCulture",
 					},
 				},
 				new featureBindingDefinition {
@@ -30518,6 +30931,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "MarineFarmCulture",
 					},
 				},
 			];
@@ -30812,10 +31226,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "OffshorePlatform",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "OffshorePlatform",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => OffshorePlatform.featureBindingsDefinitions;
@@ -30831,6 +31247,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "OffshorePlatform",
 					},
 				},
 				new featureBindingDefinition {
@@ -30843,6 +31260,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "OffshorePlatform",
 					},
 				},
 				new featureBindingDefinition {
@@ -30855,6 +31273,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "OffshorePlatform",
 					},
 				},
 				new featureBindingDefinition {
@@ -30867,6 +31286,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "OffshorePlatform",
 					},
 				},
 			];
@@ -31057,10 +31477,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "CableSubmarine",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "CableSubmarine",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => CableSubmarine.featureBindingsDefinitions;
@@ -31076,6 +31498,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.MooringTrotAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "CableSubmarine",
 					},
 				},
 				new featureBindingDefinition {
@@ -31088,6 +31511,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "CableSubmarine",
 					},
 				},
 				new featureBindingDefinition {
@@ -31100,6 +31524,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "CableSubmarine",
 					},
 				},
 			];
@@ -31286,10 +31711,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "CableArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "CableArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => CableArea.featureBindingsDefinitions;
@@ -31305,6 +31732,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "CableArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -31317,6 +31745,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "CableArea",
 					},
 				},
 			];
@@ -31585,10 +32014,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "PipelineSubmarineOnLand",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "PipelineSubmarineOnLand",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => PipelineSubmarineOnLand.featureBindingsDefinitions;
@@ -31604,6 +32035,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "PipelineSubmarineOnLand",
 					},
 				},
 				new featureBindingDefinition {
@@ -31616,6 +32048,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "PipelineSubmarineOnLand",
 					},
 				},
 			];
@@ -31811,10 +32244,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SubmarinePipelineArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SubmarinePipelineArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SubmarinePipelineArea.featureBindingsDefinitions;
@@ -31830,6 +32265,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SubmarinePipelineArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -31842,6 +32278,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SubmarinePipelineArea",
 					},
 				},
 			];
@@ -32124,10 +32561,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "OffshoreProductionArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "OffshoreProductionArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => OffshoreProductionArea.featureBindingsDefinitions;
@@ -32143,6 +32582,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "OffshoreProductionArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -32155,6 +32595,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "OffshoreProductionArea",
 					},
 				},
 			];
@@ -32336,10 +32777,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "NavigationLine",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "NavigationLine",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => NavigationLine.featureBindingsDefinitions;
@@ -32355,6 +32798,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "NavigationLine",
 					},
 				},
 				new featureBindingDefinition {
@@ -32367,6 +32811,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "NavigationLine",
 					},
 				},
 			];
@@ -32622,10 +33067,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "RecommendedTrack",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "RecommendedTrack",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => RecommendedTrack.featureBindingsDefinitions;
@@ -32641,6 +33088,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "RecommendedTrack",
 					},
 				},
 				new featureBindingDefinition {
@@ -32653,6 +33101,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "RecommendedTrack",
 					},
 				},
 				new featureBindingDefinition {
@@ -32665,6 +33114,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "RecommendedTrack",
 					},
 				},
 				new featureBindingDefinition {
@@ -32677,6 +33127,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "RecommendedTrack",
 					},
 				},
 			];
@@ -32828,10 +33279,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "RangeSystem",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "RangeSystem",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => RangeSystem.featureBindingsDefinitions;
@@ -32847,6 +33300,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "RangeSystem",
 					},
 				},
 				new featureBindingDefinition {
@@ -32859,6 +33313,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "RangeSystem",
 					},
 				},
 				new featureBindingDefinition {
@@ -32871,6 +33326,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "RangeSystem",
 					},
 				},
 				new featureBindingDefinition {
@@ -32883,6 +33339,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "RangeSystem",
 					},
 				},
 				new featureBindingDefinition {
@@ -32895,6 +33352,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "RangeSystem",
 					},
 				},
 			];
@@ -33146,10 +33604,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Fairway",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Fairway",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Fairway.featureBindingsDefinitions;
@@ -33165,6 +33625,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Fairway",
 					},
 				},
 				new featureBindingDefinition {
@@ -33177,6 +33638,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "association",
 						role = "theAuxiliaryFeature",
+						featureType = "Fairway",
 					},
 				},
 				new featureBindingDefinition {
@@ -33189,6 +33651,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Fairway",
 					},
 				},
 				new featureBindingDefinition {
@@ -33201,6 +33664,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Fairway",
 					},
 				},
 			];
@@ -33364,10 +33828,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "FairwaySystem",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "FairwaySystem",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => FairwaySystem.featureBindingsDefinitions;
@@ -33383,6 +33849,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "FairwaySystem",
 					},
 				},
 				new featureBindingDefinition {
@@ -33395,6 +33862,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAggregation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "FairwaySystem",
 					},
 				},
 				new featureBindingDefinition {
@@ -33407,6 +33875,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "FairwaySystem",
 					},
 				},
 				new featureBindingDefinition {
@@ -33419,6 +33888,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "FairwaySystem",
 					},
 				},
 			];
@@ -33670,10 +34140,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "RecommendedRouteCentreline",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "RecommendedRouteCentreline",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => RecommendedRouteCentreline.featureBindingsDefinitions;
@@ -33689,6 +34161,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "RecommendedRouteCentreline",
 					},
 				},
 				new featureBindingDefinition {
@@ -33701,6 +34174,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "RecommendedRouteCentreline",
 					},
 				},
 				new featureBindingDefinition {
@@ -33713,6 +34187,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "RecommendedRouteCentreline",
 					},
 				},
 				new featureBindingDefinition {
@@ -33725,6 +34200,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "RecommendedRouteCentreline",
 					},
 				},
 			];
@@ -33952,10 +34428,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "TwoWayRoutePart",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "TwoWayRoutePart",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => TwoWayRoutePart.featureBindingsDefinitions;
@@ -33971,6 +34449,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TwoWayRouteAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "TwoWayRoutePart",
 					},
 				},
 				new featureBindingDefinition {
@@ -33983,6 +34462,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TrafficSeparationSchemeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "TwoWayRoutePart",
 					},
 				},
 				new featureBindingDefinition {
@@ -33995,6 +34475,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "TwoWayRoutePart",
 					},
 				},
 			];
@@ -34142,10 +34623,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "TwoWayRoute",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "TwoWayRoute",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => TwoWayRoute.featureBindingsDefinitions;
@@ -34161,6 +34644,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "TwoWayRoute",
 					},
 				},
 				new featureBindingDefinition {
@@ -34173,6 +34657,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TwoWayRouteAggregation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "TwoWayRoute",
 					},
 				},
 				new featureBindingDefinition {
@@ -34185,6 +34670,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TrafficSeparationSchemeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "TwoWayRoute",
 					},
 				},
 				new featureBindingDefinition {
@@ -34197,6 +34683,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "TwoWayRoute",
 					},
 				},
 				new featureBindingDefinition {
@@ -34209,6 +34696,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "TwoWayRoute",
 					},
 				},
 			];
@@ -34365,10 +34853,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "RecommendedTrafficLanePart",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "RecommendedTrafficLanePart",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => RecommendedTrafficLanePart.featureBindingsDefinitions;
@@ -34384,6 +34874,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "RecommendedTrafficLanePart",
 					},
 				},
 			];
@@ -34623,10 +35114,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "DeepWaterRouteCentreline",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "DeepWaterRouteCentreline",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => DeepWaterRouteCentreline.featureBindingsDefinitions;
@@ -34642,6 +35135,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.DeepWaterRouteAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "DeepWaterRouteCentreline",
 					},
 				},
 				new featureBindingDefinition {
@@ -34654,6 +35148,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TrafficSeparationSchemeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "DeepWaterRouteCentreline",
 					},
 				},
 				new featureBindingDefinition {
@@ -34666,6 +35161,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "DeepWaterRouteCentreline",
 					},
 				},
 				new featureBindingDefinition {
@@ -34678,6 +35174,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "DeepWaterRouteCentreline",
 					},
 				},
 			];
@@ -34942,10 +35439,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "DeepWaterRoutePart",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "DeepWaterRoutePart",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => DeepWaterRoutePart.featureBindingsDefinitions;
@@ -34961,6 +35460,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.DeepWaterRouteAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "DeepWaterRoutePart",
 					},
 				},
 				new featureBindingDefinition {
@@ -34973,6 +35473,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TrafficSeparationSchemeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "DeepWaterRoutePart",
 					},
 				},
 				new featureBindingDefinition {
@@ -34985,6 +35486,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "DeepWaterRoutePart",
 					},
 				},
 				new featureBindingDefinition {
@@ -34997,6 +35499,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "DeepWaterRoutePart",
 					},
 				},
 			];
@@ -35148,10 +35651,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "DeepWaterRoute",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "DeepWaterRoute",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => DeepWaterRoute.featureBindingsDefinitions;
@@ -35167,6 +35672,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "DeepWaterRoute",
 					},
 				},
 				new featureBindingDefinition {
@@ -35179,6 +35685,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.DeepWaterRouteAggregation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "DeepWaterRoute",
 					},
 				},
 				new featureBindingDefinition {
@@ -35191,6 +35698,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TrafficSeparationSchemeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "DeepWaterRoute",
 					},
 				},
 				new featureBindingDefinition {
@@ -35203,6 +35711,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "DeepWaterRoute",
 					},
 				},
 				new featureBindingDefinition {
@@ -35215,6 +35724,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "DeepWaterRoute",
 					},
 				},
 			];
@@ -35384,10 +35894,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "InshoreTrafficZone",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "InshoreTrafficZone",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => InshoreTrafficZone.featureBindingsDefinitions;
@@ -35403,6 +35915,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TrafficSeparationSchemeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "InshoreTrafficZone",
 					},
 				},
 				new featureBindingDefinition {
@@ -35415,6 +35928,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "InshoreTrafficZone",
 					},
 				},
 			];
@@ -35596,10 +36110,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "PrecautionaryArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "PrecautionaryArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => PrecautionaryArea.featureBindingsDefinitions;
@@ -35615,6 +36131,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TrafficSeparationSchemeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "PrecautionaryArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -35627,6 +36144,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "PrecautionaryArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -35639,6 +36157,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "PrecautionaryArea",
 					},
 				},
 			];
@@ -35812,10 +36331,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "TrafficSeparationSchemeLanePart",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "TrafficSeparationSchemeLanePart",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => TrafficSeparationSchemeLanePart.featureBindingsDefinitions;
@@ -35831,6 +36352,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TrafficSeparationSchemeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "TrafficSeparationSchemeLanePart",
 					},
 				},
 				new featureBindingDefinition {
@@ -35843,6 +36365,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "TrafficSeparationSchemeLanePart",
 					},
 				},
 			];
@@ -35975,10 +36498,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SeparationZoneOrLine",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SeparationZoneOrLine",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SeparationZoneOrLine.featureBindingsDefinitions;
@@ -35994,6 +36519,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TrafficSeparationSchemeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "SeparationZoneOrLine",
 					},
 				},
 				new featureBindingDefinition {
@@ -36006,6 +36532,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SeparationZoneOrLine",
 					},
 				},
 			];
@@ -36138,10 +36665,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "TrafficSeparationSchemeBoundary",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "TrafficSeparationSchemeBoundary",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => TrafficSeparationSchemeBoundary.featureBindingsDefinitions;
@@ -36157,6 +36686,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TrafficSeparationSchemeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "TrafficSeparationSchemeBoundary",
 					},
 				},
 				new featureBindingDefinition {
@@ -36169,6 +36699,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "TrafficSeparationSchemeBoundary",
 					},
 				},
 			];
@@ -36326,10 +36857,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "TrafficSeparationSchemeCrossing",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "TrafficSeparationSchemeCrossing",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => TrafficSeparationSchemeCrossing.featureBindingsDefinitions;
@@ -36345,6 +36878,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TrafficSeparationSchemeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "TrafficSeparationSchemeCrossing",
 					},
 				},
 				new featureBindingDefinition {
@@ -36357,6 +36891,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "TrafficSeparationSchemeCrossing",
 					},
 				},
 			];
@@ -36514,10 +37049,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "TrafficSeparationSchemeRoundabout",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "TrafficSeparationSchemeRoundabout",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => TrafficSeparationSchemeRoundabout.featureBindingsDefinitions;
@@ -36533,6 +37070,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TrafficSeparationSchemeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "TrafficSeparationSchemeRoundabout",
 					},
 				},
 				new featureBindingDefinition {
@@ -36545,6 +37083,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "TrafficSeparationSchemeRoundabout",
 					},
 				},
 			];
@@ -36700,10 +37239,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "TrafficSeparationScheme",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "TrafficSeparationScheme",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => TrafficSeparationScheme.featureBindingsDefinitions;
@@ -36719,6 +37260,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "TrafficSeparationScheme",
 					},
 				},
 				new featureBindingDefinition {
@@ -36731,6 +37273,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TrafficSeparationSchemeAggregation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "TrafficSeparationScheme",
 					},
 				},
 				new featureBindingDefinition {
@@ -36743,6 +37286,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TrafficSeparationSchemeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "TrafficSeparationScheme",
 					},
 				},
 				new featureBindingDefinition {
@@ -36755,6 +37299,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.CautionAreaAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "TrafficSeparationScheme",
 					},
 				},
 				new featureBindingDefinition {
@@ -36767,6 +37312,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "TrafficSeparationScheme",
 					},
 				},
 				new featureBindingDefinition {
@@ -36779,6 +37325,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "TrafficSeparationScheme",
 					},
 				},
 			];
@@ -36934,10 +37481,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "ArchipelagicSeaLaneArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "ArchipelagicSeaLaneArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => ArchipelagicSeaLaneArea.featureBindingsDefinitions;
@@ -36953,6 +37502,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.ASLAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "ArchipelagicSeaLaneArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -36965,6 +37515,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "ArchipelagicSeaLaneArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -36977,6 +37528,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "ArchipelagicSeaLaneArea",
 					},
 				},
 			];
@@ -37124,10 +37676,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "ArchipelagicSeaLaneAxis",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "ArchipelagicSeaLaneAxis",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => ArchipelagicSeaLaneAxis.featureBindingsDefinitions;
@@ -37143,6 +37697,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.ASLAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "ArchipelagicSeaLaneAxis",
 					},
 				},
 				new featureBindingDefinition {
@@ -37155,6 +37710,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "ArchipelagicSeaLaneAxis",
 					},
 				},
 				new featureBindingDefinition {
@@ -37167,6 +37723,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "ArchipelagicSeaLaneAxis",
 					},
 				},
 			];
@@ -37314,10 +37871,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "ArchipelagicSeaLane",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "ArchipelagicSeaLane",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => ArchipelagicSeaLane.featureBindingsDefinitions;
@@ -37333,6 +37892,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "ArchipelagicSeaLane",
 					},
 				},
 				new featureBindingDefinition {
@@ -37345,6 +37905,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.ASLAggregation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "ArchipelagicSeaLane",
 					},
 				},
 				new featureBindingDefinition {
@@ -37357,6 +37918,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.CautionAreaAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "ArchipelagicSeaLane",
 					},
 				},
 				new featureBindingDefinition {
@@ -37369,6 +37931,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "ArchipelagicSeaLane",
 					},
 				},
 				new featureBindingDefinition {
@@ -37381,6 +37944,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "ArchipelagicSeaLane",
 					},
 				},
 			];
@@ -37586,10 +38150,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "RadioCallingInPoint",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "RadioCallingInPoint",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => RadioCallingInPoint.featureBindingsDefinitions;
@@ -37605,6 +38171,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "RadioCallingInPoint",
 					},
 				},
 				new featureBindingDefinition {
@@ -37617,6 +38184,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "RadioCallingInPoint",
 					},
 				},
 			];
@@ -37786,10 +38354,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "FerryRoute",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "FerryRoute",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => FerryRoute.featureBindingsDefinitions;
@@ -37805,6 +38375,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "FerryRoute",
 					},
 				},
 				new featureBindingDefinition {
@@ -37817,6 +38388,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "FerryRoute",
 					},
 				},
 			];
@@ -37961,10 +38533,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "RadarLine",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "RadarLine",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => RadarLine.featureBindingsDefinitions;
@@ -37980,6 +38554,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "RadarLine",
 					},
 				},
 				new featureBindingDefinition {
@@ -37992,6 +38567,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "RadarLine",
 					},
 				},
 			];
@@ -38148,10 +38724,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "RadarRange",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "RadarRange",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => RadarRange.featureBindingsDefinitions;
@@ -38167,6 +38745,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "RadarRange",
 					},
 				},
 				new featureBindingDefinition {
@@ -38179,6 +38758,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "RadarRange",
 					},
 				},
 			];
@@ -38384,10 +38964,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "RadarStation",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "RadarStation",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => RadarStation.featureBindingsDefinitions;
@@ -38403,6 +38985,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "RadarStation",
 					},
 				},
 				new featureBindingDefinition {
@@ -38415,6 +38998,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "RadarStation",
 					},
 				},
 			];
@@ -38622,10 +39206,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "AnchorageArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "AnchorageArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => AnchorageArea.featureBindingsDefinitions;
@@ -38641,6 +39227,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "AnchorageArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -38653,6 +39240,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "AnchorageArea",
 					},
 				},
 			];
@@ -38871,10 +39459,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "MooringArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "MooringArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => MooringArea.featureBindingsDefinitions;
@@ -38890,6 +39480,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "MooringArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -38902,6 +39493,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "MooringArea",
 					},
 				},
 			];
@@ -39096,10 +39688,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "AnchorBerth",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "AnchorBerth",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => AnchorBerth.featureBindingsDefinitions;
@@ -39115,6 +39709,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "AnchorBerth",
 					},
 				},
 				new featureBindingDefinition {
@@ -39127,6 +39722,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "AnchorBerth",
 					},
 				},
 			];
@@ -39296,10 +39892,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SeaplaneLandingArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SeaplaneLandingArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SeaplaneLandingArea.featureBindingsDefinitions;
@@ -39315,6 +39913,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SeaplaneLandingArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -39327,6 +39926,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SeaplaneLandingArea",
 					},
 				},
 			];
@@ -39509,10 +40109,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "DumpingGround",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "DumpingGround",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => DumpingGround.featureBindingsDefinitions;
@@ -39528,6 +40130,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "DumpingGround",
 					},
 				},
 				new featureBindingDefinition {
@@ -39540,6 +40143,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "DumpingGround",
 					},
 				},
 			];
@@ -39746,10 +40350,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "MilitaryPracticeArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "MilitaryPracticeArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => MilitaryPracticeArea.featureBindingsDefinitions;
@@ -39765,6 +40371,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "MilitaryPracticeArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -39777,6 +40384,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "MilitaryPracticeArea",
 					},
 				},
 			];
@@ -39945,10 +40553,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "AdministrationArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "AdministrationArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => AdministrationArea.featureBindingsDefinitions;
@@ -39964,6 +40574,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "AdministrationArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -39976,6 +40587,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "AdministrationArea",
 					},
 				},
 			];
@@ -40157,10 +40769,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "CargoTranshipmentArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "CargoTranshipmentArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => CargoTranshipmentArea.featureBindingsDefinitions;
@@ -40176,6 +40790,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "CargoTranshipmentArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -40188,6 +40803,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "CargoTranshipmentArea",
 					},
 				},
 			];
@@ -40369,10 +40985,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "CautionArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "CautionArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => CautionArea.featureBindingsDefinitions;
@@ -40388,6 +41006,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.CautionAreaAssociation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "CautionArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -40400,6 +41019,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "CautionArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -40412,6 +41032,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "CautionArea",
 					},
 				},
 			];
@@ -40583,10 +41204,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "InformationArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "InformationArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => InformationArea.featureBindingsDefinitions;
@@ -40602,6 +41225,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "InformationArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -40614,6 +41238,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "InformationArea",
 					},
 				},
 			];
@@ -40757,10 +41382,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "ContiguousZone",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "ContiguousZone",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => ContiguousZone.featureBindingsDefinitions;
@@ -40776,6 +41403,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "ContiguousZone",
 					},
 				},
 			];
@@ -40903,10 +41531,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "ContinentalShelfArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "ContinentalShelfArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => ContinentalShelfArea.featureBindingsDefinitions;
@@ -40922,6 +41552,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "ContinentalShelfArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -40934,6 +41565,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "ContinentalShelfArea",
 					},
 				},
 			];
@@ -41053,10 +41685,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "CustomZone",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "CustomZone",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => CustomZone.featureBindingsDefinitions;
@@ -41072,6 +41706,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "CustomZone",
 					},
 				},
 			];
@@ -41199,10 +41834,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "ExclusiveEconomicZone",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "ExclusiveEconomicZone",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => ExclusiveEconomicZone.featureBindingsDefinitions;
@@ -41218,6 +41855,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "ExclusiveEconomicZone",
 					},
 				},
 			];
@@ -41358,10 +41996,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "FisheryZone",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "FisheryZone",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => FisheryZone.featureBindingsDefinitions;
@@ -41377,6 +42017,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "FisheryZone",
 					},
 				},
 				new featureBindingDefinition {
@@ -41389,6 +42030,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "FisheryZone",
 					},
 				},
 			];
@@ -41558,10 +42200,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "FishingGround",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "FishingGround",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => FishingGround.featureBindingsDefinitions;
@@ -41577,6 +42221,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "FishingGround",
 					},
 				},
 				new featureBindingDefinition {
@@ -41589,6 +42234,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "FishingGround",
 					},
 				},
 			];
@@ -41721,10 +42367,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "FreePortArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "FreePortArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => FreePortArea.featureBindingsDefinitions;
@@ -41740,6 +42388,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "FreePortArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -41752,6 +42401,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "FreePortArea",
 					},
 				},
 			];
@@ -41884,10 +42534,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "HarbourAreaAdministrative",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "HarbourAreaAdministrative",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => HarbourAreaAdministrative.featureBindingsDefinitions;
@@ -41903,6 +42555,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "HarbourAreaAdministrative",
 					},
 				},
 				new featureBindingDefinition {
@@ -41915,6 +42568,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "HarbourAreaAdministrative",
 					},
 				},
 			];
@@ -42059,10 +42713,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "LogPond",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "LogPond",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => LogPond.featureBindingsDefinitions;
@@ -42078,6 +42734,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "LogPond",
 					},
 				},
 				new featureBindingDefinition {
@@ -42090,6 +42747,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "LogPond",
 					},
 				},
 			];
@@ -42272,10 +42930,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "OilBarrier",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "OilBarrier",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => OilBarrier.featureBindingsDefinitions;
@@ -42291,6 +42951,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "OilBarrier",
 					},
 				},
 				new featureBindingDefinition {
@@ -42303,6 +42964,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "OilBarrier",
 					},
 				},
 			];
@@ -42422,10 +43084,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "StraightTerritorialSeaBaseline",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "StraightTerritorialSeaBaseline",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => StraightTerritorialSeaBaseline.featureBindingsDefinitions;
@@ -42441,6 +43105,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "StraightTerritorialSeaBaseline",
 					},
 				},
 			];
@@ -42593,10 +43258,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "TerritorialSeaArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "TerritorialSeaArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => TerritorialSeaArea.featureBindingsDefinitions;
@@ -42612,6 +43279,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "TerritorialSeaArea",
 					},
 				},
 			];
@@ -42764,10 +43432,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SubmarineTransitLane",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SubmarineTransitLane",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SubmarineTransitLane.featureBindingsDefinitions;
@@ -42783,6 +43453,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SubmarineTransitLane",
 					},
 				},
 				new featureBindingDefinition {
@@ -42795,6 +43466,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SubmarineTransitLane",
 					},
 				},
 			];
@@ -42926,10 +43598,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "PilotageDistrict",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "PilotageDistrict",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => PilotageDistrict.featureBindingsDefinitions;
@@ -42945,6 +43619,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.PilotageDistrictAssociation>() {
 						roleType = "association",
 						role = "theComponent",
+						featureType = "PilotageDistrict",
 					},
 				},
 				new featureBindingDefinition {
@@ -42957,6 +43632,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "PilotageDistrict",
 					},
 				},
 				new featureBindingDefinition {
@@ -42969,6 +43645,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "PilotageDistrict",
 					},
 				},
 			];
@@ -43128,10 +43805,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "CollisionRegulationsLimit",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "CollisionRegulationsLimit",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => CollisionRegulationsLimit.featureBindingsDefinitions;
@@ -43147,6 +43826,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "CollisionRegulationsLimit",
 					},
 				},
 				new featureBindingDefinition {
@@ -43159,6 +43839,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "CollisionRegulationsLimit",
 					},
 				},
 			];
@@ -43290,10 +43971,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "MarinePollutionRegulationsArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "MarinePollutionRegulationsArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => MarinePollutionRegulationsArea.featureBindingsDefinitions;
@@ -43309,6 +43992,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "MarinePollutionRegulationsArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -43321,6 +44005,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "MarinePollutionRegulationsArea",
 					},
 				},
 			];
@@ -43515,10 +44200,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "RestrictedArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "RestrictedArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => RestrictedArea.featureBindingsDefinitions;
@@ -43534,6 +44221,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "RestrictedArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -43546,6 +44234,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TrafficSeparationSchemeAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "RestrictedArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -43558,6 +44247,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "RestrictedArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -43570,6 +44260,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "RestrictedArea",
 					},
 				},
 			];
@@ -43909,10 +44600,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "LightAllAround",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "LightAllAround",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => LightAllAround.featureBindingsDefinitions;
@@ -43928,6 +44621,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "composition",
 						role = "theStructure",
+						featureType = "LightAllAround",
 					},
 				},
 				new featureBindingDefinition {
@@ -43940,6 +44634,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "LightAllAround",
 					},
 				},
 				new featureBindingDefinition {
@@ -43952,6 +44647,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "LightAllAround",
 					},
 				},
 				new featureBindingDefinition {
@@ -43964,6 +44660,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "LightAllAround",
 					},
 				},
 				new featureBindingDefinition {
@@ -43976,6 +44673,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "LightAllAround",
 					},
 				},
 			];
@@ -44241,10 +44939,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "LightSectored",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "LightSectored",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => LightSectored.featureBindingsDefinitions;
@@ -44260,6 +44960,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "LightSectored",
 					},
 				},
 				new featureBindingDefinition {
@@ -44272,6 +44973,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "composition",
 						role = "theStructure",
+						featureType = "LightSectored",
 					},
 				},
 				new featureBindingDefinition {
@@ -44284,6 +44986,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "LightSectored",
 					},
 				},
 				new featureBindingDefinition {
@@ -44296,6 +44999,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "LightSectored",
 					},
 				},
 				new featureBindingDefinition {
@@ -44308,6 +45012,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "LightSectored",
 					},
 				},
 			];
@@ -44559,10 +45264,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "LightFogDetector",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "LightFogDetector",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => LightFogDetector.featureBindingsDefinitions;
@@ -44578,6 +45285,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "composition",
 						role = "theStructure",
+						featureType = "LightFogDetector",
 					},
 				},
 				new featureBindingDefinition {
@@ -44590,6 +45298,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "LightFogDetector",
 					},
 				},
 				new featureBindingDefinition {
@@ -44602,6 +45311,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "LightFogDetector",
 					},
 				},
 			];
@@ -44874,10 +45584,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "LightAirObstruction",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "LightAirObstruction",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => LightAirObstruction.featureBindingsDefinitions;
@@ -44893,6 +45605,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "composition",
 						role = "theStructure",
+						featureType = "LightAirObstruction",
 					},
 				},
 				new featureBindingDefinition {
@@ -44905,6 +45618,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "LightAirObstruction",
 					},
 				},
 				new featureBindingDefinition {
@@ -44917,6 +45631,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "LightAirObstruction",
 					},
 				},
 			];
@@ -45203,10 +45918,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "LateralBuoy",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "LateralBuoy",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => LateralBuoy.featureBindingsDefinitions;
@@ -45222,6 +45939,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "LateralBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -45234,6 +45952,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "LateralBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -45246,6 +45965,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "LateralBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -45258,6 +45978,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "LateralBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -45270,6 +45991,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "LateralBuoy",
 					},
 				},
 			];
@@ -45564,10 +46286,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "CardinalBuoy",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "CardinalBuoy",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => CardinalBuoy.featureBindingsDefinitions;
@@ -45583,6 +46307,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "CardinalBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -45595,6 +46320,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "CardinalBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -45607,6 +46333,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "CardinalBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -45619,6 +46346,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "CardinalBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -45631,6 +46359,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "CardinalBuoy",
 					},
 				},
 			];
@@ -45912,10 +46641,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "IsolatedDangerBuoy",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "IsolatedDangerBuoy",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => IsolatedDangerBuoy.featureBindingsDefinitions;
@@ -45931,6 +46662,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "IsolatedDangerBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -45943,6 +46675,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "IsolatedDangerBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -45955,6 +46688,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "IsolatedDangerBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -45967,6 +46701,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "IsolatedDangerBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -45979,6 +46714,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "IsolatedDangerBuoy",
 					},
 				},
 			];
@@ -46260,10 +46996,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SafeWaterBuoy",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SafeWaterBuoy",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SafeWaterBuoy.featureBindingsDefinitions;
@@ -46279,6 +47017,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "SafeWaterBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -46291,6 +47030,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "SafeWaterBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -46303,6 +47043,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "SafeWaterBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -46315,6 +47056,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SafeWaterBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -46327,6 +47069,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SafeWaterBuoy",
 					},
 				},
 			];
@@ -46621,10 +47364,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SpecialPurposeGeneralBuoy",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SpecialPurposeGeneralBuoy",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SpecialPurposeGeneralBuoy.featureBindingsDefinitions;
@@ -46640,6 +47385,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "SpecialPurposeGeneralBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -46652,6 +47398,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "SpecialPurposeGeneralBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -46664,6 +47411,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "SpecialPurposeGeneralBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -46676,6 +47424,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SpecialPurposeGeneralBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -46688,6 +47437,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SpecialPurposeGeneralBuoy",
 					},
 				},
 			];
@@ -46944,10 +47694,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "EmergencyWreckMarkingBuoy",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "EmergencyWreckMarkingBuoy",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => EmergencyWreckMarkingBuoy.featureBindingsDefinitions;
@@ -46963,6 +47715,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "EmergencyWreckMarkingBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -46975,6 +47728,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "EmergencyWreckMarkingBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -46987,6 +47741,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "EmergencyWreckMarkingBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -46999,6 +47754,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "EmergencyWreckMarkingBuoy",
 					},
 				},
 			];
@@ -47278,10 +48034,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "InstallationBuoy",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "InstallationBuoy",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => InstallationBuoy.featureBindingsDefinitions;
@@ -47297,6 +48055,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "InstallationBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -47309,6 +48068,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "InstallationBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -47321,6 +48081,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "InstallationBuoy",
 					},
 				},
 			];
@@ -47593,10 +48354,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "MooringBuoy",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "MooringBuoy",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => MooringBuoy.featureBindingsDefinitions;
@@ -47612,6 +48375,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "MooringBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -47624,6 +48388,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "MooringBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -47636,6 +48401,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.MooringTrotAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "MooringBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -47648,6 +48414,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "MooringBuoy",
 					},
 				},
 				new featureBindingDefinition {
@@ -47660,6 +48427,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "MooringBuoy",
 					},
 				},
 			];
@@ -48016,10 +48784,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "LateralBeacon",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "LateralBeacon",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => LateralBeacon.featureBindingsDefinitions;
@@ -48035,6 +48805,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "LateralBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -48047,6 +48818,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "LateralBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -48059,6 +48831,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "LateralBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -48071,6 +48844,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "LateralBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -48083,6 +48857,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "LateralBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -48095,6 +48870,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "LateralBeacon",
 					},
 				},
 			];
@@ -48455,10 +49231,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "CardinalBeacon",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "CardinalBeacon",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => CardinalBeacon.featureBindingsDefinitions;
@@ -48474,6 +49252,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "CardinalBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -48486,6 +49265,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "CardinalBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -48498,6 +49278,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "CardinalBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -48510,6 +49291,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "CardinalBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -48522,6 +49304,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "CardinalBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -48534,6 +49317,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "CardinalBeacon",
 					},
 				},
 			];
@@ -48881,10 +49665,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "IsolatedDangerBeacon",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "IsolatedDangerBeacon",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => IsolatedDangerBeacon.featureBindingsDefinitions;
@@ -48900,6 +49686,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "IsolatedDangerBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -48912,6 +49699,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "IsolatedDangerBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -48924,6 +49712,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "IsolatedDangerBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -48936,6 +49725,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "IsolatedDangerBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -48948,6 +49738,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "IsolatedDangerBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -48960,6 +49751,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "IsolatedDangerBeacon",
 					},
 				},
 			];
@@ -49307,10 +50099,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SafeWaterBeacon",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SafeWaterBeacon",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SafeWaterBeacon.featureBindingsDefinitions;
@@ -49326,6 +50120,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "SafeWaterBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -49338,6 +50133,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "SafeWaterBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -49350,6 +50146,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "SafeWaterBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -49362,6 +50159,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "SafeWaterBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -49374,6 +50172,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SafeWaterBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -49386,6 +50185,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SafeWaterBeacon",
 					},
 				},
 			];
@@ -49746,10 +50546,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SpecialPurposeGeneralBeacon",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SpecialPurposeGeneralBeacon",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SpecialPurposeGeneralBeacon.featureBindingsDefinitions;
@@ -49765,6 +50567,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "SpecialPurposeGeneralBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -49777,6 +50580,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "SpecialPurposeGeneralBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -49789,6 +50593,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "SpecialPurposeGeneralBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -49801,6 +50606,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "SpecialPurposeGeneralBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -49813,6 +50619,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SpecialPurposeGeneralBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -49825,6 +50632,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SpecialPurposeGeneralBeacon",
 					},
 				},
 			];
@@ -50134,10 +50942,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Daymark",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Daymark",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Daymark.featureBindingsDefinitions;
@@ -50153,6 +50963,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "Daymark",
 					},
 				},
 				new featureBindingDefinition {
@@ -50165,6 +50976,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "composition",
 						role = "theStructure",
+						featureType = "Daymark",
 					},
 				},
 				new featureBindingDefinition {
@@ -50177,6 +50989,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Daymark",
 					},
 				},
 				new featureBindingDefinition {
@@ -50189,6 +51002,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "Daymark",
 					},
 				},
 				new featureBindingDefinition {
@@ -50201,6 +51015,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "Daymark",
 					},
 				},
 				new featureBindingDefinition {
@@ -50213,6 +51028,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Daymark",
 					},
 				},
 				new featureBindingDefinition {
@@ -50225,6 +51041,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Daymark",
 					},
 				},
 			];
@@ -50521,10 +51338,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "LightFloat",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "LightFloat",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => LightFloat.featureBindingsDefinitions;
@@ -50540,6 +51359,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "LightFloat",
 					},
 				},
 				new featureBindingDefinition {
@@ -50552,6 +51372,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "LightFloat",
 					},
 				},
 				new featureBindingDefinition {
@@ -50564,6 +51385,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "LightFloat",
 					},
 				},
 				new featureBindingDefinition {
@@ -50576,6 +51398,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "LightFloat",
 					},
 				},
 				new featureBindingDefinition {
@@ -50588,6 +51411,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "LightFloat",
 					},
 				},
 			];
@@ -50868,10 +51692,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "LightVessel",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "LightVessel",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => LightVessel.featureBindingsDefinitions;
@@ -50887,6 +51713,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "association",
 						role = "theEquipment",
+						featureType = "LightVessel",
 					},
 				},
 				new featureBindingDefinition {
@@ -50899,6 +51726,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.AidsToNavigationAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "LightVessel",
 					},
 				},
 				new featureBindingDefinition {
@@ -50911,6 +51739,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.FairwayAuxiliary>() {
 						roleType = "aggregation",
 						role = "thePrimaryFeature",
+						featureType = "LightVessel",
 					},
 				},
 				new featureBindingDefinition {
@@ -50923,6 +51752,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "LightVessel",
 					},
 				},
 				new featureBindingDefinition {
@@ -50935,6 +51765,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "LightVessel",
 					},
 				},
 			];
@@ -51129,10 +51960,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "Retroreflector",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Retroreflector",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Retroreflector.featureBindingsDefinitions;
@@ -51148,6 +51981,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "composition",
 						role = "theStructure",
+						featureType = "Retroreflector",
 					},
 				},
 				new featureBindingDefinition {
@@ -51160,6 +51994,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "Retroreflector",
 					},
 				},
 			];
@@ -51316,10 +52151,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "RadarReflector",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "RadarReflector",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => RadarReflector.featureBindingsDefinitions;
@@ -51335,6 +52172,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "composition",
 						role = "theStructure",
+						featureType = "RadarReflector",
 					},
 				},
 				new featureBindingDefinition {
@@ -51347,6 +52185,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "RadarReflector",
 					},
 				},
 			];
@@ -51589,10 +52428,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "FogSignal",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "FogSignal",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => FogSignal.featureBindingsDefinitions;
@@ -51608,6 +52449,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "composition",
 						role = "theStructure",
+						featureType = "FogSignal",
 					},
 				},
 				new featureBindingDefinition {
@@ -51620,6 +52462,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "FogSignal",
 					},
 				},
 				new featureBindingDefinition {
@@ -51632,6 +52475,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "FogSignal",
 					},
 				},
 			];
@@ -51816,10 +52660,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "PhysicalAISAidToNavigation",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "PhysicalAISAidToNavigation",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => PhysicalAISAidToNavigation.featureBindingsDefinitions;
@@ -51835,6 +52681,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "composition",
 						role = "theStructure",
+						featureType = "PhysicalAISAidToNavigation",
 					},
 				},
 				new featureBindingDefinition {
@@ -51847,6 +52694,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "PhysicalAISAidToNavigation",
 					},
 				},
 				new featureBindingDefinition {
@@ -51859,6 +52707,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "PhysicalAISAidToNavigation",
 					},
 				},
 			];
@@ -52056,10 +52905,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "VirtualAISAidToNavigation",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "VirtualAISAidToNavigation",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => VirtualAISAidToNavigation.featureBindingsDefinitions;
@@ -52075,6 +52926,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "VirtualAISAidToNavigation",
 					},
 				},
 				new featureBindingDefinition {
@@ -52087,6 +52939,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "VirtualAISAidToNavigation",
 					},
 				},
 			];
@@ -52304,10 +53157,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "RadioStation",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "RadioStation",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => RadioStation.featureBindingsDefinitions;
@@ -52323,6 +53178,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "RadioStation",
 					},
 				},
 				new featureBindingDefinition {
@@ -52335,6 +53191,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "RadioStation",
 					},
 				},
 			];
@@ -52564,10 +53421,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "RadarTransponderBeacon",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "RadarTransponderBeacon",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => RadarTransponderBeacon.featureBindingsDefinitions;
@@ -52583,6 +53442,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "composition",
 						role = "theStructure",
+						featureType = "RadarTransponderBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -52595,6 +53455,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "RadarTransponderBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -52607,6 +53468,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "RadarTransponderBeacon",
 					},
 				},
 				new featureBindingDefinition {
@@ -52619,6 +53481,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.RangeSystemAggregation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "RadarTransponderBeacon",
 					},
 				},
 			];
@@ -52846,10 +53709,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "PilotBoardingPlace",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "PilotBoardingPlace",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => PilotBoardingPlace.featureBindingsDefinitions;
@@ -52865,6 +53730,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.PilotageDistrictAssociation>() {
 						roleType = "aggregation",
 						role = "theCollection",
+						featureType = "PilotBoardingPlace",
 					},
 				},
 				new featureBindingDefinition {
@@ -52877,6 +53743,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "PilotBoardingPlace",
 					},
 				},
 				new featureBindingDefinition {
@@ -52889,6 +53756,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "PilotBoardingPlace",
 					},
 				},
 			];
@@ -53012,10 +53880,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "VesselTrafficServiceArea",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "VesselTrafficServiceArea",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => VesselTrafficServiceArea.featureBindingsDefinitions;
@@ -53031,6 +53901,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "VesselTrafficServiceArea",
 					},
 				},
 				new featureBindingDefinition {
@@ -53043,6 +53914,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "VesselTrafficServiceArea",
 					},
 				},
 			];
@@ -53223,10 +54095,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "CoastGuardStation",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "CoastGuardStation",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => CoastGuardStation.featureBindingsDefinitions;
@@ -53242,6 +54116,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "CoastGuardStation",
 					},
 				},
 				new featureBindingDefinition {
@@ -53254,6 +54129,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "CoastGuardStation",
 					},
 				},
 			];
@@ -53435,10 +54311,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SignalStationWarning",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SignalStationWarning",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SignalStationWarning.featureBindingsDefinitions;
@@ -53454,6 +54332,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "composition",
 						role = "theStructure",
+						featureType = "SignalStationWarning",
 					},
 				},
 				new featureBindingDefinition {
@@ -53466,6 +54345,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SignalStationWarning",
 					},
 				},
 				new featureBindingDefinition {
@@ -53478,6 +54358,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SignalStationWarning",
 					},
 				},
 			];
@@ -53663,10 +54544,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SignalStationTraffic",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SignalStationTraffic",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SignalStationTraffic.featureBindingsDefinitions;
@@ -53682,6 +54565,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.StructureEquipment>() {
 						roleType = "composition",
 						role = "theStructure",
+						featureType = "SignalStationTraffic",
 					},
 				},
 				new featureBindingDefinition {
@@ -53694,6 +54578,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SignalStationTraffic",
 					},
 				},
 				new featureBindingDefinition {
@@ -53706,6 +54591,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SignalStationTraffic",
 					},
 				},
 			];
@@ -53891,10 +54777,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "RescueStation",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "RescueStation",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => RescueStation.featureBindingsDefinitions;
@@ -53910,6 +54798,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "RescueStation",
 					},
 				},
 				new featureBindingDefinition {
@@ -53922,6 +54811,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "RescueStation",
 					},
 				},
 			];
@@ -54191,10 +55081,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "HarbourFacility",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "HarbourFacility",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => HarbourFacility.featureBindingsDefinitions;
@@ -54210,6 +55102,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "HarbourFacility",
 					},
 				},
 				new featureBindingDefinition {
@@ -54222,6 +55115,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "HarbourFacility",
 					},
 				},
 			];
@@ -54391,10 +55285,12 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.AdditionalInformation> AdditionalInformation => new informationBinding<InformationAssociation.AdditionalInformation> {
 			roleType = "association",
 			role = "theInformation",
+			informationType = "SmallCraftFacility",
 		};
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "SmallCraftFacility",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => SmallCraftFacility.featureBindingsDefinitions;
@@ -54410,6 +55306,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.UpdatedInformation>() {
 						roleType = "association",
 						role = "theUpdate",
+						featureType = "SmallCraftFacility",
 					},
 				},
 				new featureBindingDefinition {
@@ -54422,6 +55319,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "SmallCraftFacility",
 					},
 				},
 			];
@@ -54542,6 +55440,7 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "TextPlacement",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => TextPlacement.featureBindingsDefinitions;
@@ -54557,6 +55456,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "composition",
 						role = "thePositionProvider",
+						featureType = "TextPlacement",
 					},
 				},
 			];
@@ -54636,6 +55536,7 @@ namespace S100FC.S101.FeatureTypes
 		public static informationBinding<InformationAssociation.SpatialAssociation> SpatialAssociation => new informationBinding<InformationAssociation.SpatialAssociation> {
 			roleType = "association",
 			role = "theQualityInformation",
+			informationType = "Chart1Feature",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => Chart1Feature.featureBindingsDefinitions;
@@ -54651,6 +55552,7 @@ namespace S100FC.S101.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.TextAssociation>() {
 						roleType = "association",
 						role = "theCartographicText",
+						featureType = "Chart1Feature",
 					},
 				},
 			];

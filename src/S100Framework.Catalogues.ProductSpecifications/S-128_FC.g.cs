@@ -803,7 +803,7 @@ namespace S100FC.S128.SimpleAttributes
 	/// <summary>
 	/// Location (address) for online access using a URL/URI address or similar addressing scheme.
 	/// </summary>
-	public class linkage : S100FC.TextAttribute
+	public class linkage : S100FC.UriAttribute
 	{
 		[JsonIgnore]
 		public override string S100FC_code => nameof(linkage);
@@ -1777,6 +1777,7 @@ namespace S100FC.S128.SimpleAttributes
 				new listedValue("Sea Floor", "The bottom of the ocean and seas where there is a generally smooth gentle gradient. Also referred to as sea bed (sometimes seabed or sea-bed), and sea bottom.",47),
 				new listedValue("Sea Surface", "A two-dimensional (in the horizontal plane) field representing the air-sea interface, with high-frequency fluctuations such as wind waves and swell, but not astronomical tides, filtered out.",48),
 				new listedValue("Hydrographic Zero", "A vertical reference near the lowest astronomical tide (LAT), below which the sea level falls only very exceptionally.",49),
+				new listedValue("National Low Water Datum", "A low water datum defined by a National authority, from which levels, clearances and tidal heights are measured by this authority.",50),
 			];
 
 		public static implicit operator verticalDatum(int? value) => new verticalDatum { value = value };
@@ -1799,7 +1800,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Contact Address";
 		[JsonIgnore]
 		public override int sourceIdentifier => contactAddress._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 735;
 
 		#region Attributes
 		[JsonIgnore]
@@ -1883,7 +1884,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Custom Paper Size";
 		[JsonIgnore]
 		public override int sourceIdentifier => customPaperSize._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1261;
 
 		#region Attributes
 		[JsonIgnore]
@@ -1931,7 +1932,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Default Locale";
 		[JsonIgnore]
 		public override int sourceIdentifier => defaultLocale._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1307;
 
 		#region Attributes
 		[JsonIgnore]
@@ -1991,7 +1992,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Feature Name";
 		[JsonIgnore]
 		public override int sourceIdentifier => featureName._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1253;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2051,7 +2052,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Information";
 		[JsonIgnore]
 		public override int sourceIdentifier => information._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1130;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2135,7 +2136,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Online Resource";
 		[JsonIgnore]
 		public override int sourceIdentifier => onlineResource._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1321;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2231,7 +2232,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Periodic Date Range";
 		[JsonIgnore]
 		public override int sourceIdentifier => periodicDateRange._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 794;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2279,7 +2280,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Pricing";
 		[JsonIgnore]
 		public override int sourceIdentifier => pricing._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1310;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2339,7 +2340,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Print Size";
 		[JsonIgnore]
 		public override int sourceIdentifier => printSize._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1311;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2388,7 +2389,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Product Specification";
 		[JsonIgnore]
 		public override int sourceIdentifier => productSpecification._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1313;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2460,7 +2461,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Support File Specification";
 		[JsonIgnore]
 		public override int sourceIdentifier => supportFileSpecification._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1317;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2520,7 +2521,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Service Specification";
 		[JsonIgnore]
 		public override int sourceIdentifier => serviceSpecification._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1316;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2580,7 +2581,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Source Indication";
 		[JsonIgnore]
 		public override int sourceIdentifier => sourceIndication._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1320;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2678,7 +2679,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Telecommunications";
 		[JsonIgnore]
 		public override int sourceIdentifier => telecommunications._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 255;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2739,7 +2740,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Time Interval Of Cycle";
 		[JsonIgnore]
 		public override int sourceIdentifier => timeIntervalOfCycle._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1309;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2788,7 +2789,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Week Of Year";
 		[JsonIgnore]
 		public override int sourceIdentifier => weekOfYear._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1315;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2836,7 +2837,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Issuance Cycle";
 		[JsonIgnore]
 		public override int sourceIdentifier => issuanceCycle._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1308;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2884,7 +2885,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Print Information";
 		[JsonIgnore]
 		public override int sourceIdentifier => printInformation._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1312;
 
 		#region Attributes
 		[JsonIgnore]
@@ -2968,7 +2969,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Support File";
 		[JsonIgnore]
 		public override int sourceIdentifier => supportFile._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1317;
 
 		#region Attributes
 		[JsonIgnore]
@@ -3140,7 +3141,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Time Interval Of Product";
 		[JsonIgnore]
 		public override int sourceIdentifier => timeIntervalOfProduct._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1318;
 
 		#region Attributes
 		[JsonIgnore]
@@ -3200,7 +3201,7 @@ namespace S100FC.S128.ComplexAttributes
 		public override string S100FC_name => "Reference To NM";
 		[JsonIgnore]
 		public override int sourceIdentifier => referenceToNM._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 1314;
 
 		#region Attributes
 		[JsonIgnore]
@@ -3408,7 +3409,6 @@ namespace S100FC.S128.FeatureAssociation
 
 	/// <summary>
 	/// A supplementary or secondary part of the product, which may appear multiple times, offering control or display functionalities depending on its configuration.
-			
 	/// </summary>
 	public class Correlated : S100FC.association
 	{
@@ -3440,7 +3440,7 @@ namespace S100FC.S128.InformationTypes
 		public override string S100FC_name => "Catalogue Section Header";
 		[JsonIgnore]
 		public override int sourceIdentifier => CatalogueSectionHeader._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 9181;
 
 		#region Attributes
 		[JsonIgnore]
@@ -3530,14 +3530,17 @@ namespace S100FC.S128.InformationTypes
 		public static informationBinding<InformationAssociation.PriceOfNauticalProduct> PriceOfNauticalProduct => new informationBinding<InformationAssociation.PriceOfNauticalProduct> {
 			roleType = "association",
 			role = "thePriceInformation",
+			informationType = "CatalogueSectionHeader",
 		};
 		public static informationBinding<InformationAssociation.ProductionDetails> ProductionDetails => new informationBinding<InformationAssociation.ProductionDetails> {
 			roleType = "association",
 			role = "theProducer",
+			informationType = "CatalogueSectionHeader",
 		};
 		public static informationBinding<InformationAssociation.DistributionDetails> DistributionDetails => new informationBinding<InformationAssociation.DistributionDetails> {
 			roleType = "association",
 			role = "theDistributor",
+			informationType = "CatalogueSectionHeader",
 		};
 
 		#endregion
@@ -3554,7 +3557,7 @@ namespace S100FC.S128.InformationTypes
 		public override string S100FC_name => "Contact Details";
 		[JsonIgnore]
 		public override int sourceIdentifier => ContactDetails._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 27;
 
 		#region Attributes
 		[JsonIgnore]
@@ -3668,10 +3671,12 @@ namespace S100FC.S128.InformationTypes
 		public static informationBinding<InformationAssociation.ProducerContact> ProducerContact => new informationBinding<InformationAssociation.ProducerContact> {
 			roleType = "association",
 			role = "theProducer",
+			informationType = "ContactDetails",
 		};
 		public static informationBinding<InformationAssociation.DistributorContact> DistributorContact => new informationBinding<InformationAssociation.DistributorContact> {
 			roleType = "association",
 			role = "theDistributor",
+			informationType = "ContactDetails",
 		};
 
 		#endregion
@@ -3688,7 +3693,7 @@ namespace S100FC.S128.InformationTypes
 		public override string S100FC_name => "Indication of Carriage Requirement";
 		[JsonIgnore]
 		public override int sourceIdentifier => IndicationOfCarriageRequirement._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 9177;
 
 		#region Attributes
 		[JsonIgnore]
@@ -3753,7 +3758,7 @@ namespace S100FC.S128.InformationTypes
 		public override string S100FC_name => "Price Information";
 		[JsonIgnore]
 		public override int sourceIdentifier => PriceInformation._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 9180;
 
 		#region Attributes
 		[JsonIgnore]
@@ -3831,6 +3836,7 @@ namespace S100FC.S128.InformationTypes
 		public static informationBinding<InformationAssociation.PriceOfNauticalProduct> PriceOfNauticalProduct => new informationBinding<InformationAssociation.PriceOfNauticalProduct> {
 			roleType = "association",
 			role = "theCatalogueOfNauticalProduct",
+			informationType = "PriceInformation",
 		};
 
 		#endregion
@@ -3847,7 +3853,7 @@ namespace S100FC.S128.InformationTypes
 		public override string S100FC_name => "Producer Information";
 		[JsonIgnore]
 		public override int sourceIdentifier => ProducerInformation._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 9186;
 
 		#region Attributes
 		[JsonIgnore]
@@ -3913,10 +3919,12 @@ namespace S100FC.S128.InformationTypes
 		public static informationBinding<InformationAssociation.ProducerContact> ProducerContact => new informationBinding<InformationAssociation.ProducerContact> {
 			roleType = "association",
 			role = "theContactDetails",
+			informationType = "ProducerInformation",
 		};
 		public static informationBinding<InformationAssociation.ProductionDetails> ProductionDetails => new informationBinding<InformationAssociation.ProductionDetails> {
 			roleType = "association",
 			role = "catalogueHeader",
+			informationType = "ProducerInformation",
 		};
 
 		#endregion
@@ -3933,7 +3941,7 @@ namespace S100FC.S128.InformationTypes
 		public override string S100FC_name => "Distributor Information";
 		[JsonIgnore]
 		public override int sourceIdentifier => DistributorInformation._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 9159;
 
 		#region Attributes
 		[JsonIgnore]
@@ -3987,10 +3995,12 @@ namespace S100FC.S128.InformationTypes
 		public static informationBinding<InformationAssociation.DistributionDetails> DistributionDetails => new informationBinding<InformationAssociation.DistributionDetails> {
 			roleType = "association",
 			role = "catalogueHeader",
+			informationType = "DistributorInformation",
 		};
 		public static informationBinding<InformationAssociation.DistributorContact> DistributorContact => new informationBinding<InformationAssociation.DistributorContact> {
 			roleType = "association",
 			role = "theContactDetails",
+			informationType = "DistributorInformation",
 		};
 
 		#endregion
@@ -4210,14 +4220,17 @@ namespace S100FC.S128.FeatureTypes
 		public static informationBinding<InformationAssociation.CarriageRequirement> CarriageRequirement => new informationBinding<InformationAssociation.CarriageRequirement> {
 			roleType = "association",
 			role = "theRequirement",
+			informationType = "CatalogueElement",
 		};
 		public static informationBinding<InformationAssociation.PriceOfElement> PriceOfElement => new informationBinding<InformationAssociation.PriceOfElement> {
 			roleType = "association",
 			role = "thePriceInformation",
+			informationType = "CatalogueElement",
 		};
 		public static informationBinding<InformationAssociation.ProductPackage> ProductPackage => new informationBinding<InformationAssociation.ProductPackage> {
 			roleType = "association",
 			role = "elementContainer",
+			informationType = "CatalogueElement",
 		};
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => CatalogueElement.featureBindingsDefinitions;
@@ -4233,6 +4246,7 @@ namespace S100FC.S128.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.ProductMapping>() {
 						roleType = "association",
 						role = "theReference",
+						featureType = "CatalogueElement",
 					},
 				},
 			];
@@ -4457,19 +4471,19 @@ namespace S100FC.S128.FeatureTypes
 					lower = 0,
 					upper = 1,
 					order = 15,
-					permitedValues = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45],
+					permitedValues = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,43,44,45],
 					CreateInstance = () => new verticalDatum(),
 				},
 			];
 
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => NavigationalProduct.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. CatalogueElement.informationBindingsDefinitions,
 			];
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => NavigationalProduct.featureBindingsDefinitions;
 
-		public static featureBindingDefinition[] featureBindingsDefinitions => [
+		public static new featureBindingDefinition[] featureBindingsDefinitions => [.. CatalogueElement.featureBindingsDefinitions,
 				.. CatalogueElement.featureBindingsDefinitions,
 				new featureBindingDefinition {
 					roleType = "association",
@@ -4481,6 +4495,7 @@ namespace S100FC.S128.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.Correlated>() {
 						roleType = "association",
 						role = "theMain",
+						featureType = "NavigationalProduct",
 					},
 				},
 				new featureBindingDefinition {
@@ -4493,6 +4508,7 @@ namespace S100FC.S128.FeatureTypes
 					CreateInstance = () => new featureBinding<FeatureAssociation.Correlated>() {
 						roleType = "association",
 						role = "thePanel",
+						featureType = "NavigationalProduct",
 					},
 				},
 			];
@@ -4518,7 +4534,7 @@ namespace S100FC.S128.FeatureTypes
 		public override string S100FC_name => "Electronic Product";
 		[JsonIgnore]
 		public override int sourceIdentifier => ElectronicProduct._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 9160;
 
 		#region Attributes
 		[JsonIgnore]
@@ -4595,7 +4611,7 @@ namespace S100FC.S128.FeatureTypes
 				},
 				new attributeBindingDefinition {
 					attribute = nameof(productSpecification),
-					lower = 0,
+					lower = 1,
 					upper = 1,
 					order = 5,
 					CreateInstance = () => new productSpecification(),
@@ -4604,12 +4620,12 @@ namespace S100FC.S128.FeatureTypes
 
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => ElectronicProduct.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. NavigationalProduct.informationBindingsDefinitions,
 			];
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => ElectronicProduct.featureBindingsDefinitions;
 
-		public static featureBindingDefinition[] featureBindingsDefinitions => [
+		public static new featureBindingDefinition[] featureBindingsDefinitions => [.. NavigationalProduct.featureBindingsDefinitions,
 			];
 
 		#endregion
@@ -4629,7 +4645,7 @@ namespace S100FC.S128.FeatureTypes
 		public override string S100FC_name => "Physical Product";
 		[JsonIgnore]
 		public override int sourceIdentifier => PhysicalProduct._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 9179;
 
 		#region Attributes
 		[JsonIgnore]
@@ -4714,12 +4730,12 @@ namespace S100FC.S128.FeatureTypes
 
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => PhysicalProduct.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. NavigationalProduct.informationBindingsDefinitions,
 			];
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => PhysicalProduct.featureBindingsDefinitions;
 
-		public static featureBindingDefinition[] featureBindingsDefinitions => [
+		public static new featureBindingDefinition[] featureBindingsDefinitions => [.. NavigationalProduct.featureBindingsDefinitions,
 			];
 
 		#endregion
@@ -4739,7 +4755,7 @@ namespace S100FC.S128.FeatureTypes
 		public override string S100FC_name => "S100 Service";
 		[JsonIgnore]
 		public override int sourceIdentifier => S100Service._sourceIdentifier;
-		public const int _sourceIdentifier = 0;
+		public const int _sourceIdentifier = 9190;
 
 		#region Attributes
 		[JsonIgnore]
@@ -4826,12 +4842,12 @@ namespace S100FC.S128.FeatureTypes
 
 		public override informationBindingDefinition[] GetInformationBindingsDefinitions() => S100Service.informationBindingsDefinitions;
 
-		public static informationBindingDefinition[] informationBindingsDefinitions => [
+		public static new informationBindingDefinition[] informationBindingsDefinitions => [.. CatalogueElement.informationBindingsDefinitions,
 			];
 
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => S100Service.featureBindingsDefinitions;
 
-		public static featureBindingDefinition[] featureBindingsDefinitions => [
+		public static new featureBindingDefinition[] featureBindingsDefinitions => [.. CatalogueElement.featureBindingsDefinitions,
 			];
 
 		#endregion
@@ -4857,8 +4873,8 @@ namespace S100FC.S128
 		public static string Name => "S-128 Catalogue of Nautical Products";
 		public static string Scope => "Catalogue of Nautical Products";
 		public static string ProductId => "S-128";
-		public static Version Version => new Version("2.0.0");
-		public static DateOnly VersionDate => DateOnly.ParseExact("2025-04-30", "yyyy-MM-dd");
+		public static Version Version => new Version("2.1.0");
+		public static DateOnly VersionDate => DateOnly.ParseExact("2026-12-24", "yyyy-MM-dd");
 		public static string[] ComplexTypes => ["contactAddress","customPaperSize","defaultLocale","featureName","information","onlineResource","periodicDateRange","pricing","printSize","productSpecification","supportFileSpecification","serviceSpecification","sourceIndication","telecommunications","timeIntervalOfCycle","weekOfYear","issuanceCycle","printInformation","supportFile","timeIntervalOfProduct","referenceToNM"];
 		public static string[] InformationAssociationTypes => ["CarriageRequirement","DistributionDetails","DistributorContact","PriceOfElement","PriceOfNauticalProduct","ProducerContact","ProductionDetails","ProductPackage"];
 		public static string[] FeatureAssociationTypes => ["ProductMapping","Correlated"];
@@ -4873,8 +4889,19 @@ namespace S100FC.S128
 			_ => throw new InvalidOperationException(),
 		};
 		public static definitionReference[] definitionReferenceInformationTypes => [
+			new definitionReference(9181, "IHOREG", "CatalogueSectionHeader", "Catalogue Section Header", [], typeof(CatalogueSectionHeader)),
+			new definitionReference(27, "IHOREG", "ContactDetails", "Contact Details", [], typeof(ContactDetails)),
+			new definitionReference(9177, "IHOREG", "IndicationOfCarriageRequirement", "Indication of Carriage Requirement", [], typeof(IndicationOfCarriageRequirement)),
+			new definitionReference(9180, "IHOREG", "PriceInformation", "Price Information", [], typeof(PriceInformation)),
+			new definitionReference(9186, "IHOREG", "ProducerInformation", "Producer Information", [], typeof(ProducerInformation)),
+			new definitionReference(9159, "IHOREG", "DistributorInformation", "Distributor Information", [], typeof(DistributorInformation)),
 		];
 		public static definitionReference[] definitionReferenceFeatureTypes => [
+			new definitionReference(9154, "IHOREG", "CatalogueElement", "Catalogue Element", [Primitives.surface], typeof(CatalogueElement)),
+			new definitionReference(9178, "IHOREG", "NavigationalProduct", "Navigational Product", [Primitives.surface], typeof(NavigationalProduct)),
+			new definitionReference(9160, "IHOREG", "ElectronicProduct", "Electronic Product", [Primitives.surface], typeof(ElectronicProduct)),
+			new definitionReference(9179, "IHOREG", "PhysicalProduct", "Physical Product", [Primitives.surface], typeof(PhysicalProduct)),
+			new definitionReference(9190, "IHOREG", "S100Service", "S100 Service", [Primitives.surface], typeof(S100Service)),
 		];
 	}
 
