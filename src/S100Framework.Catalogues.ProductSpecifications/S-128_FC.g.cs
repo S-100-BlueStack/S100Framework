@@ -4484,7 +4484,6 @@ namespace S100FC.S128.FeatureTypes
 		public override featureBindingDefinition[] GetFeatureBindingsDefinitions() => NavigationalProduct.featureBindingsDefinitions;
 
 		public static new featureBindingDefinition[] featureBindingsDefinitions => [.. CatalogueElement.featureBindingsDefinitions,
-				.. CatalogueElement.featureBindingsDefinitions,
 				new featureBindingDefinition {
 					roleType = "association",
 					role = "theMain",

@@ -1167,9 +1167,9 @@ namespace TestAttributes
                     //roslyn.AppendLine("\t\t[JsonIgnore]");
                     //roslyn.AppendLine($"\t\tpublic override informationBindingDefinition[] informationBindingsCatalogue => {code}.informationBindingsCatalogue;");
 
-                    if (superType != null) {
-                        roslyn.AppendLine($"\t\t\t\t.. {superType.Value!}.informationBindingsDefinitions,");
-                    }
+                    //if (superType != null) {
+                    //    roslyn.AppendLine($"\t\t\t\t.. {superType.Value!}.informationBindingsDefinitions,");
+                    //}
 
                     foreach (var informationBinding in informationBindings) {
                         var association = informationBinding.Element(XName.Get("association", scopes["S100FC"]))!.Attribute("ref")!.Value!;
@@ -1231,9 +1231,9 @@ namespace TestAttributes
                     //roslyn.AppendLine("\t\t[JsonIgnore]");
                     //roslyn.AppendLine($"\t\tpublic override featureBindingDefinition[] featureBindingsCatalogue => [");
 
-                    if (superType != null) {
-                        roslyn.AppendLine($"\t\t\t\t.. {superType.Value!}.featureBindingsDefinitions,");
-                    }
+                    //if (superType != null) {
+                    //    roslyn.AppendLine($"\t\t\t\t.. {superType.Value!}.featureBindingsDefinitions,");
+                    //}
 
                     foreach (var featureBinding in featureBindings) {
                         var association = featureBinding.Element(XName.Get("association", scopes["S100FC"]))!.Attribute("ref")!.Value!;
