@@ -53,71 +53,71 @@ namespace S100FC.Catalogues
                     WriteIndented = false,
                 })
             },
-            new("S-122", S100FC.S122.Summary.Version) {
-                Assembly = typeof(S100FC.S122.Summary).Assembly,
-                FeatureTypes = ImmutableArray.Create<FeatureType>(S100FC.S122.Summary.FeatureTypes.Select(e=>new FeatureType(e)).ToArray()),
-                FeatureAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S122.Summary.FeatureAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
-                InformationTypes = ImmutableArray.Create<InformationType>(S100FC.S122.Summary.InformationTypes.Select(e=>new InformationType(e)).ToArray()),
-                InformationAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S122.Summary.InformationAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
-                FeatureTypesByPrimitive = (p) => ImmutableArray.Create<FeatureType>(S100FC.S122.Summary.PrimitiveFeatures(p).Select(e=> new FeatureType(e)).ToArray()),
-                DefaultJsonOptions = S100FC.S122.Extensions.AppendTypeInfoResolver(new JsonSerializerOptions {
-                    Encoder =System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
-                    PropertyNameCaseInsensitive = true,
-                    WriteIndented = false,
-                })
-            },
-            new("S-123", S100FC.S123.Summary.Version) {
-                Assembly = typeof(S100FC.S123.Summary).Assembly,
-                FeatureTypes = ImmutableArray.Create<FeatureType>(S100FC.S123.Summary.FeatureTypes.Select(e=>new FeatureType(e)).ToArray()),
-                FeatureAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S123.Summary.FeatureAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
-                InformationTypes = ImmutableArray.Create<InformationType>(S100FC.S123.Summary.InformationTypes.Select(e=>new InformationType(e)).ToArray()),
-                InformationAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S123.Summary.InformationAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
-                FeatureTypesByPrimitive = (p) => ImmutableArray.Create<FeatureType>(S100FC.S123.Summary.PrimitiveFeatures(p).Select(e=> new FeatureType(e)).ToArray()),
-                DefaultJsonOptions = S100FC.S123.Extensions.AppendTypeInfoResolver(new JsonSerializerOptions {
-                    Encoder =System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
-                    PropertyNameCaseInsensitive = true,
-                    WriteIndented = false,
-                })
-            },
-            new("S-124", S100FC.S124.Summary.Version) {
-                Assembly = typeof(S100FC.S124.Summary).Assembly,
-                FeatureTypes = ImmutableArray.Create<FeatureType>(S100FC.S124.Summary.FeatureTypes.Select(e=>new FeatureType(e)).ToArray()),
-                FeatureAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S124.Summary.FeatureAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
-                InformationTypes = ImmutableArray.Create<InformationType>(S100FC.S124.Summary.InformationTypes.Select(e=>new InformationType(e)).ToArray()),
-                InformationAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S124.Summary.InformationAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
-                FeatureTypesByPrimitive = (p) => ImmutableArray.Create<FeatureType>(S100FC.S124.Summary.PrimitiveFeatures(p).Select(e=> new FeatureType(e)).ToArray()),
-                DefaultJsonOptions = S100FC.S124.Extensions.AppendTypeInfoResolver(new JsonSerializerOptions {
-                    Encoder =System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
-                    PropertyNameCaseInsensitive = true,
-                    WriteIndented = false,
-                })
-            },
-            new("S-125", S100FC.S125.Summary.Version) {
-                Assembly = typeof(S100FC.S125.Summary).Assembly,
-                FeatureTypes = ImmutableArray.Create<FeatureType>(S100FC.S125.Summary.FeatureTypes.Select(e=>new FeatureType(e)).ToArray()),
-                FeatureAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S125.Summary.FeatureAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
-                InformationTypes = ImmutableArray.Create<InformationType>(S100FC.S125.Summary.InformationTypes.Select(e=>new InformationType(e)).ToArray()),
-                InformationAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S125.Summary.InformationAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
-                FeatureTypesByPrimitive = (p) => ImmutableArray.Create<FeatureType>(S100FC.S125.Summary.PrimitiveFeatures(p).Select(e=> new FeatureType(e)).ToArray()),
-                DefaultJsonOptions = S100FC.S125.Extensions.AppendTypeInfoResolver(new JsonSerializerOptions {
-                    Encoder =System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
-                    PropertyNameCaseInsensitive = true,
-                    WriteIndented = false,
-                })
-            },
-            new("S-127", S100FC.S127.Summary.Version) {
-                Assembly = typeof(S100FC.S127.Summary).Assembly,
-                FeatureTypes = ImmutableArray.Create<FeatureType>(S100FC.S127.Summary.FeatureTypes.Select(e=>new FeatureType(e)).ToArray()),
-                FeatureAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S127.Summary.FeatureAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
-                InformationTypes = ImmutableArray.Create<InformationType>(S100FC.S127.Summary.InformationTypes.Select(e=>new InformationType(e)).ToArray()),
-                InformationAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S127.Summary.InformationAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
-                FeatureTypesByPrimitive = (p) => ImmutableArray.Create<FeatureType>(S100FC.S127.Summary.PrimitiveFeatures(p).Select(e=> new FeatureType(e)).ToArray()),
-                DefaultJsonOptions = S100FC.S127.Extensions.AppendTypeInfoResolver(new JsonSerializerOptions {
-                    Encoder =System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
-                    PropertyNameCaseInsensitive = true,
-                    WriteIndented = false,
-                })
-            },
+            //new("S-122", S100FC.S122.Summary.Version) {
+            //    Assembly = typeof(S100FC.S122.Summary).Assembly,
+            //    FeatureTypes = ImmutableArray.Create<FeatureType>(S100FC.S122.Summary.FeatureTypes.Select(e=>new FeatureType(e)).ToArray()),
+            //    FeatureAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S122.Summary.FeatureAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
+            //    InformationTypes = ImmutableArray.Create<InformationType>(S100FC.S122.Summary.InformationTypes.Select(e=>new InformationType(e)).ToArray()),
+            //    InformationAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S122.Summary.InformationAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
+            //    FeatureTypesByPrimitive = (p) => ImmutableArray.Create<FeatureType>(S100FC.S122.Summary.PrimitiveFeatures(p).Select(e=> new FeatureType(e)).ToArray()),
+            //    DefaultJsonOptions = S100FC.S122.Extensions.AppendTypeInfoResolver(new JsonSerializerOptions {
+            //        Encoder =System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
+            //        PropertyNameCaseInsensitive = true,
+            //        WriteIndented = false,
+            //    })
+            //},
+            //new("S-123", S100FC.S123.Summary.Version) {
+            //    Assembly = typeof(S100FC.S123.Summary).Assembly,
+            //    FeatureTypes = ImmutableArray.Create<FeatureType>(S100FC.S123.Summary.FeatureTypes.Select(e=>new FeatureType(e)).ToArray()),
+            //    FeatureAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S123.Summary.FeatureAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
+            //    InformationTypes = ImmutableArray.Create<InformationType>(S100FC.S123.Summary.InformationTypes.Select(e=>new InformationType(e)).ToArray()),
+            //    InformationAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S123.Summary.InformationAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
+            //    FeatureTypesByPrimitive = (p) => ImmutableArray.Create<FeatureType>(S100FC.S123.Summary.PrimitiveFeatures(p).Select(e=> new FeatureType(e)).ToArray()),
+            //    DefaultJsonOptions = S100FC.S123.Extensions.AppendTypeInfoResolver(new JsonSerializerOptions {
+            //        Encoder =System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
+            //        PropertyNameCaseInsensitive = true,
+            //        WriteIndented = false,
+            //    })
+            //},
+            //new("S-124", S100FC.S124.Summary.Version) {
+            //    Assembly = typeof(S100FC.S124.Summary).Assembly,
+            //    FeatureTypes = ImmutableArray.Create<FeatureType>(S100FC.S124.Summary.FeatureTypes.Select(e=>new FeatureType(e)).ToArray()),
+            //    FeatureAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S124.Summary.FeatureAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
+            //    InformationTypes = ImmutableArray.Create<InformationType>(S100FC.S124.Summary.InformationTypes.Select(e=>new InformationType(e)).ToArray()),
+            //    InformationAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S124.Summary.InformationAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
+            //    FeatureTypesByPrimitive = (p) => ImmutableArray.Create<FeatureType>(S100FC.S124.Summary.PrimitiveFeatures(p).Select(e=> new FeatureType(e)).ToArray()),
+            //    DefaultJsonOptions = S100FC.S124.Extensions.AppendTypeInfoResolver(new JsonSerializerOptions {
+            //        Encoder =System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
+            //        PropertyNameCaseInsensitive = true,
+            //        WriteIndented = false,
+            //    })
+            //},
+            //new("S-125", S100FC.S125.Summary.Version) {
+            //    Assembly = typeof(S100FC.S125.Summary).Assembly,
+            //    FeatureTypes = ImmutableArray.Create<FeatureType>(S100FC.S125.Summary.FeatureTypes.Select(e=>new FeatureType(e)).ToArray()),
+            //    FeatureAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S125.Summary.FeatureAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
+            //    InformationTypes = ImmutableArray.Create<InformationType>(S100FC.S125.Summary.InformationTypes.Select(e=>new InformationType(e)).ToArray()),
+            //    InformationAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S125.Summary.InformationAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
+            //    FeatureTypesByPrimitive = (p) => ImmutableArray.Create<FeatureType>(S100FC.S125.Summary.PrimitiveFeatures(p).Select(e=> new FeatureType(e)).ToArray()),
+            //    DefaultJsonOptions = S100FC.S125.Extensions.AppendTypeInfoResolver(new JsonSerializerOptions {
+            //        Encoder =System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
+            //        PropertyNameCaseInsensitive = true,
+            //        WriteIndented = false,
+            //    })
+            //},
+            //new("S-127", S100FC.S127.Summary.Version) {
+            //    Assembly = typeof(S100FC.S127.Summary).Assembly,
+            //    FeatureTypes = ImmutableArray.Create<FeatureType>(S100FC.S127.Summary.FeatureTypes.Select(e=>new FeatureType(e)).ToArray()),
+            //    FeatureAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S127.Summary.FeatureAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
+            //    InformationTypes = ImmutableArray.Create<InformationType>(S100FC.S127.Summary.InformationTypes.Select(e=>new InformationType(e)).ToArray()),
+            //    InformationAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S127.Summary.InformationAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
+            //    FeatureTypesByPrimitive = (p) => ImmutableArray.Create<FeatureType>(S100FC.S127.Summary.PrimitiveFeatures(p).Select(e=> new FeatureType(e)).ToArray()),
+            //    DefaultJsonOptions = S100FC.S127.Extensions.AppendTypeInfoResolver(new JsonSerializerOptions {
+            //        Encoder =System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
+            //        PropertyNameCaseInsensitive = true,
+            //        WriteIndented = false,
+            //    })
+            //},
             new("S-128", S100FC.S128.Summary.Version) {
                 Assembly = typeof(S100FC.S128.Summary).Assembly,
                 FeatureTypes = ImmutableArray.Create<FeatureType>(S100FC.S128.Summary.FeatureTypes.Select(e=>new FeatureType(e)).ToArray()),
@@ -131,19 +131,19 @@ namespace S100FC.Catalogues
                     WriteIndented = false,
                 })
             },
-            new("S-131", S100FC.S131.Summary.Version) {
-                Assembly = typeof(S100FC.S131.Summary).Assembly,
-                FeatureTypes = ImmutableArray.Create<FeatureType>(S100FC.S131.Summary.FeatureTypes.Select(e=>new FeatureType(e)).ToArray()),
-                FeatureAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S131.Summary.FeatureAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
-                InformationTypes = ImmutableArray.Create<InformationType>(S100FC.S131.Summary.InformationTypes.Select(e=>new InformationType(e)).ToArray()),
-                InformationAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S131.Summary.InformationAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
-                FeatureTypesByPrimitive = (p) => ImmutableArray.Create<FeatureType>(S100FC.S131.Summary.PrimitiveFeatures(p).Select(e=> new FeatureType(e)).ToArray()),
-                DefaultJsonOptions = S100FC.S131.Extensions.AppendTypeInfoResolver(new JsonSerializerOptions {
-                    Encoder =System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
-                    PropertyNameCaseInsensitive = true,
-                    WriteIndented = false,
-                })
-            },
+            //new("S-131", S100FC.S131.Summary.Version) {
+            //    Assembly = typeof(S100FC.S131.Summary).Assembly,
+            //    FeatureTypes = ImmutableArray.Create<FeatureType>(S100FC.S131.Summary.FeatureTypes.Select(e=>new FeatureType(e)).ToArray()),
+            //    FeatureAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S131.Summary.FeatureAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
+            //    InformationTypes = ImmutableArray.Create<InformationType>(S100FC.S131.Summary.InformationTypes.Select(e=>new InformationType(e)).ToArray()),
+            //    InformationAssociationTypes = ImmutableArray.Create<AssociationType>(S100FC.S131.Summary.InformationAssociationTypes.Select(e=>new AssociationType(e)).ToArray()),
+            //    FeatureTypesByPrimitive = (p) => ImmutableArray.Create<FeatureType>(S100FC.S131.Summary.PrimitiveFeatures(p).Select(e=> new FeatureType(e)).ToArray()),
+            //    DefaultJsonOptions = S100FC.S131.Extensions.AppendTypeInfoResolver(new JsonSerializerOptions {
+            //        Encoder =System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
+            //        PropertyNameCaseInsensitive = true,
+            //        WriteIndented = false,
+            //    })
+            //},
             //new("S-201", S100FC.S201.Summary.Version) {
             //    Assembly = typeof(S100FC.S201.Summary).Assembly,
             //    FeatureTypes = ImmutableArray.Create<FeatureType>(S100FC.S201.Summary.FeatureTypes.Select(e=>new FeatureType(e)).ToArray()),
