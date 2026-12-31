@@ -300,7 +300,8 @@ namespace S100FC
                 ["role"] = role,
                 ["featureType"] = featureType,
                 ["featureId"] = featureId,
-                ["association"] = ParseAssociation(attributeBindings),
+                //["association"] = ParseAssociation(attributeBindings),
+                ["association"] = string.IsNullOrEmpty(attributeBindings) ? null : JsonUnflattener.Unflatten(attributeBindings),
             };
             var binding = new featureBinding { Primitive = primitive };
             PopulateObject(binding, json, associationType);
