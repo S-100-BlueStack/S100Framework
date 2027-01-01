@@ -26,9 +26,9 @@ namespace ArcGIS.Core.Data
                     var role = Convert.ToString(search.Current["role"])!;
                     var featureType = Convert.ToString(search.Current["featureType"]);
                     var featureId = Convert.ToString(search.Current["featureId"])!;
-                    var association = Convert.ToString(search.Current["association"]);
+                    var attributebindings = Convert.ToString(search.Current["attributebindings"]);
                     var primitive = (Primitives)Convert.ToInt32(search.Current["primitive"]);
-                    var featurebidning = AttributeFlattenExtensions.UnflattenFeatureBinding(roleType, role, featureType, featureId, association, primitive);
+                    var featurebidning = AttributeFlattenExtensions.UnflattenFeatureBinding(roleType, role, featureType, featureId, attributebindings, primitive);
 
                     yield return featurebidning;
                 }
@@ -54,8 +54,8 @@ namespace ArcGIS.Core.Data
                     var role = Convert.ToString(search.Current["role"])!;
                     var informationType = Convert.ToString(search.Current["informationType"]);
                     var informationId = Convert.ToString(search.Current["informationId"])!;
-                    var association = Convert.ToString(search.Current["association"]);                    
-                    var informationbidning = AttributeFlattenExtensions.UnflattenInformationBinding(roleType, role, informationType, informationId, association);
+                    var attributebindings = Convert.ToString(search.Current["attributebindings"]);                    
+                    var informationbidning = AttributeFlattenExtensions.UnflattenInformationBinding(roleType, role, informationType, informationId, attributebindings);
 
                     yield return informationbidning;
                 }
