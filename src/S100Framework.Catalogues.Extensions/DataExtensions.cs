@@ -8,7 +8,7 @@ namespace ArcGIS.Core.Data
 {
     public static class S100Extensions
     {
-        public static IEnumerable<featureBinding> FeatureBindings(this Feature feature) {
+        public static IEnumerable<featureBinding> FeatureBindings(this Row feature) {
             var geodatabase = (Geodatabase)feature.GetTable().GetDatastore();
 
             using var featurebindings = geodatabase.OpenDataset<Table>(geodatabase.GetDefinitions<TableDefinition>().Single(e => e.GetName().EndsWith("featurebinding")).GetName());
